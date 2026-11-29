@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-29",
+  "headline": {
+    "eyebrow": "Net closure",
+    "text": "L3 cleared *2 quality flags* on truffle line by mid-shift; one late-shift check variance still open"
+  },
+  "per_plant_summary": {
+    "L1": "No activity in the last 24 hours.",
+    "L2": "No activity in the last 24 hours.",
+    "L3": "Truffle line ran 1st and 2nd shifts with early quality monitoring on Certelines 3 that cleared by 16:11. Operator fixed a leaking issue by tightening enrober lids at 15:29, confirmed resolved at 18:40. Line completed level 2 cleaning overnight and passed ATP by 05:03. A second Certelines 3 variance flagged at 22:26 has no resolution."
+  },
+  "notes": [
+    {
+      "plant": "L3",
+      "text": "ML1 hoppers were found turned off during Monday prep; Estefan\u00eda turned them back on and set to 120\u00b0F at 14:27"
+    },
+    {
+      "plant": "L3",
+      "text": "3rd shift completed safety huddle at 22:54 covering pinch points, table safety, sensor handling, and cleaning procedures"
+    }
+  ],
+  "resolved": [
+    {
+      "plant": "L3",
+      "title": "Certelines 3 inspection mismatch on truffle line",
+      "summary": "Quality inspection system Certelines 3 showed mismatched readings requiring troubleshooting and monitoring through early shift.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "TruffleLine FW",
+        "time_utc": "2026-11-28T21:55:32.668Z"
+      },
+      "resolution": "Cleared at 16:11 \u2014 Angel Cabrera confirmed \"Truffle Ratio is within specs\" after piece weight and appearance checks passed at 15:38"
+    },
+    {
+      "plant": "L3",
+      "title": "Leaking down side of truffles from enrober",
+      "summary": "Cool air escaping from enrober lids caused leaking appearance defects on truffle coating.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Shane Olsen",
+        "time_utc": "2026-11-28T22:29:24.073Z"
+      },
+      "resolution": "Cleared at 18:40 \u2014 operator tightened enrober lid handles to compress seals; Shane Olsen confirmed \"No more leaks\""
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 hoppers found turned off",
+      "summary": "Hoppers on ML1 were discovered turned off during Monday startup prep instead of maintained at 120\u00b0F.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Grey Boscan",
+        "time_utc": "2026-11-28T21:27:28.792Z"
+      },
+      "resolution": "Cleared at 14:27 \u2014 Estefan\u00eda turned hoppers back on and set to 120\u00b0F during prep check"
+    }
+  ],
+  "needs_attention": [
+    {
+      "plant": "L3",
+      "title": "Certelines 3 inspection mismatch (second occurrence)",
+      "summary": "Quality inspection system Certelines 3 flagged mismatched readings late in 2nd shift with no documented resolution.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "TruffleLine FW",
+        "time_utc": "2026-11-29T05:26:51.167Z"
+      },
+      "status": "Flagged at 22:26 with supporting images; line continued to level 2 cleaning and passed ATP at 05:03, but no explicit clearance for the Certelines variance."
+    }
+  ]
+}
