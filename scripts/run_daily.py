@@ -505,7 +505,7 @@ def call_claude(client: anthropic.Anthropic, system_prompt: str, tool: dict,
         f"TODAY: {messages['window'].get('end_utc', '')}\n\n"
         f"MESSAGES (last 24h):\n```json\n{json.dumps(messages, indent=2)}\n```"
     )
-    # Extended thinking budget (5000) counts toward max_tokens. Busy days
+    # Thinking tokens count toward max_tokens. Busy days
     # produce 50+ resolved items × dozens of chars each; we've seen production
     # output alone hit ~7K tokens. 24000 leaves comfortable headroom.
     #
@@ -516,7 +516,9 @@ def call_claude(client: anthropic.Anthropic, system_prompt: str, tool: dict,
     with client.messages.stream(
         model=MODEL,
         max_tokens=24000,
-        thinking={"type": "enabled", "budget_tokens": 5000},
+        # Sonnet 5.5 only supports adaptive thinking; effort replaces budget_tokens.
+        thinking={"type": "adaptive"},
+        extra_body={"output_config": {"effort": "high"}},
         system=[
             {
                 "type": "text",
