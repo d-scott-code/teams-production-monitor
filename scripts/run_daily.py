@@ -29,7 +29,7 @@ from zoneinfo import ZoneInfo
 import anthropic
 
 ROOT = Path(__file__).resolve().parent.parent
-MODEL = "claude-sonnet-4-5-20250929"
+MODEL = "claude-sonnet-5-5"
 
 PLANTS = ["L1", "L2", "L3"]
 CATEGORIES = ["Machine", "Quality", "Safety", "Materials", "Staffing", "Other"]
