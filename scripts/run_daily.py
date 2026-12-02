@@ -507,7 +507,8 @@ def call_claude(client: anthropic.Anthropic, system_prompt: str, tool: dict,
     )
     # Thinking tokens count toward max_tokens. Busy days
     # produce 50+ resolved items × dozens of chars each; we've seen production
-    # output alone hit ~7K tokens. 24000 leaves comfortable headroom.
+    # output alone hit ~7K tokens. 32000 leaves headroom for adaptive
+    # thinking (12-02 production run used 20.3K of the old 24K cap).
     #
     # Streaming is required at this max_tokens level — the SDK refuses
     # non-streaming above its 10-minute heuristic threshold. Using the
@@ -515,7 +516,7 @@ def call_claude(client: anthropic.Anthropic, system_prompt: str, tool: dict,
     # gives us the same Message shape we'd get from create().
     with client.messages.stream(
         model=MODEL,
-        max_tokens=24000,
+        max_tokens=32000,
         # Sonnet 5.5 only supports adaptive thinking; effort replaces budget_tokens.
         thinking={"type": "adaptive"},
         extra_body={"output_config": {"effort": "high"}},
