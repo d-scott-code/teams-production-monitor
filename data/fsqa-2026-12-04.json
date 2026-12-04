@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-04",
+  "headline": {
+    "eyebrow": "Detection change",
+    "text": "L2 FFS X-ray sensitivity was adjusted *7-8 points* to stop about 55 rejects an hour. Test cards passed, but the cause of the false rejects is still open."
+  },
+  "summary": "L2 FFS had a food-safety equipment day: the X-ray setting was changed, and the check-weigher blew off 352 low and 352 high bags, of which only 7 were actually low and 110 actually high. L1 also has two pallets of mixed underweight product labeled for rework and three missing-part finds (S3 pistons, S1 clamp, L3 lid pin).",
+  "holds": [
+    {
+      "plant": "L1",
+      "title": "S4 wrinkly-edge wrap and held labels",
+      "summary": "Wrap film item 41273 (Sea Salt 11.3g, lot 11052026, R474884, qty 251) was reported with a wrinkly edge, and held labels were asked about at 13:46 MT.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Charity Young",
+        "time_utc": "2026-12-04T17:14:05.582Z"
+      },
+      "status": "The held labels were confirmed in the hold area at 14:20 MT, after production said at 13:48 MT it had not found them; no trial or disposition is recorded and the chat does not say whether the wrap and the labels are the same material."
+    },
+    {
+      "plant": "L1",
+      "title": "S4 pallets with mixed underweight product",
+      "summary": "QA found 2 pallets with low-weight product mixed in with good-weight product on the S4 order meant for a customer, and low weights cannot be approved.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Charity Young",
+        "time_utc": "2026-12-04T17:58:50.357Z"
+      },
+      "status": "Both pallets are labeled for rework (confirmed 11:49 MT); rework into item 21167 is proposed and no approval is recorded yet."
+    }
+  ],
+  "food_safety": [
+    {
+      "plant": "L2",
+      "title": "FFS X-ray rejecting at about 55 an hour, sensitivity adjusted",
+      "summary": "3rd shift logged 18 QA blow-offs, about 55 an hour, kicked as foreign object; QA and maintenance raised the Level 1 and Level 3 sensitivity by 7-8 points and blow-offs dropped sharply.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-04T10:03:16.656Z"
+      },
+      "status": "All X-ray test cards were rejected after the change (03:46 MT), but blow-offs continue and day shift was asked to keep troubleshooting; the root cause of the false rejects and the change documentation are open."
+    },
+    {
+      "plant": "L1",
+      "title": "Two pistons missing from S3 caramel depositor",
+      "summary": "Two pistons were not installed in the S3 caramel depositor and were put back by Dakota Adair's team, which points to a gap in reassembly checks after cleaning.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Dakota Adair",
+        "time_utc": "2026-12-04T01:25:34.862Z"
+      },
+      "status": "Pistons reinstalled; no sticking on the belt was seen, and no check of product made before the find is recorded."
+    },
+    {
+      "plant": "L1",
+      "title": "S4 blue belt broke before THG",
+      "summary": "The blue belt before the THG broke on S4 and was replaced, and the chat does not say whether broken belt pieces were checked for.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-04T06:53:51.114Z"
+      },
+      "status": "New belt installed and ATP passed at 00:11 MT; resolved on shift."
+    },
+    {
+      "plant": "L1",
+      "title": "Missing clamp on Sollich 1 enrober return pipe",
+      "summary": "The operator found the return pipe on the Sollich 1 enrober missing a clamp during cleaning, and where the clamp went is not stated.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Victor Romero Sr.",
+        "time_utc": "2026-12-04T20:24:59.114Z"
+      },
+      "status": "A new clamp was installed; no record that the original clamp was located or that product was checked."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS check-weigher blowing off good bags",
+      "summary": "The check-weigher blew off about 352 bags as low (only 7 actually low) and about 352 as high (110 actually overweight), and the first cause given was pitch errors.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Gustavo Rodas",
+        "time_utc": "2026-12-04T03:27:02.461Z"
+      },
+      "status": "Bag length and nominal weight were adjusted and maintenance was called, but blow-offs were still occurring at 04:54 MT; open."
+    },
+    {
+      "plant": "L2",
+      "title": "QA blow-off bin not kept locked",
+      "summary": "Production had to ask QA staff to keep the QA blow-off bin locked per QA protocol, so rejected product was not secured.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-04T07:11:55.146Z"
+      },
+      "status": "Acknowledged with a 'Yes' at 00:12 MT; no check that the bin stayed locked is recorded."
+    },
+    {
+      "plant": "L3",
+      "title": "Melting tank lid pin missing on truffle line",
+      "summary": "The pin for the melting tank lid on the truffle line was reported missing at 00:25 MT, which raises a foreign-material question.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "TruffleLine Enrober",
+        "time_utc": "2026-12-04T07:25:04.936Z"
+      },
+      "status": "Dark tank hatch pin replaced at 12:17 MT; no record that the missing pin was found or product checked."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L1",
+      "title": "S2 corner board item number differs from spec",
+      "summary": "Production was using corner board item 40658 where the spec and BoM call for 40725, and the spec may be wrong or the boards were mislabeled.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Constanza Araya",
+        "time_utc": "2026-12-04T13:14:44.641Z"
+      },
+      "status": "Open; product in the tunnels was paused to avoid rework while the corner boards are addressed."
+    },
+    {
+      "plant": "L1",
+      "title": "Mock audit walk-through found systemic issues",
+      "summary": "Charity Young posted photos from the mock audit walk-through and said most show systemic items that need long-term corrections; the findings themselves are not described in chat.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Charity Young",
+        "time_utc": "2026-12-04T21:02:47.532Z"
+      },
+      "status": "Photos shared with plant leadership; no corrective action owners or dates posted."
+    },
+    {
+      "plant": "L3",
+      "title": "Truffle line centerlines out of spec",
+      "summary": "Centerlines ran out of spec throughout the day: 10-11 different overnight, 9 out at 07:02 MT, 3 outside at 06:47 MT and 2 still out at 14:12 MT, and belt speeds were slipping.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "TruffleLine Enrober",
+        "time_utc": "2026-12-04T05:08:58.606Z"
+      },
+      "status": "Open; chicanes M3 and M4 are not settling chocolate and the M6 belt sensors are rejecting a large amount, with maintenance on the line at 10:34 MT."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 out-of-spec centerlines",
+      "summary": "ML1 reported 4 out-of-spec centerlines at 22:12 MT, 3 at 05:31 MT and 2 at 06:47 MT, and glycol was low at 22:13 MT.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-04T05:12:34.931Z"
+      },
+      "status": "Glycol reported good at 14:29 MT, and 07:31 MT QA checks were within spec; the pre-14:00 centerline count was not updated."
+    },
+    {
+      "plant": "L3",
+      "title": "Truffle line: incomplete shells and temper drift",
+      "summary": "Truffles came out with incomplete shells and holes, and the kitchen butter temper and enrober temper dropped below standard (22.9) despite adjustments.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Nathan Gevenois",
+        "time_utc": "2026-12-04T09:21:22.596Z"
+      },
+      "status": "Line was paused at 04:45 MT, the kitchen temper was reheated and the enrober cleaned; appearance was rated 'could use improvement' at 04:15 MT, with an employee removing bad truffles after the metal detector."
+    },
+    {
+      "plant": "L1",
+      "title": "Boxes crushed by pallet wrap tension and stacking",
+      "summary": "QA asked S4 to reduce stretch wrap tension to stop boxes being crushed, and S3 reported pallets stacked so tightly that boxes and components deform.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-04T15:39:48.237Z"
+      },
+      "status": "Open; corrective request sent to pack lines, with no verification that deformation has stopped."
+    },
+    {
+      "plant": "L1",
+      "title": "Air bubbles in S4 caramel",
+      "summary": "S4 is working on air bubbles in the caramel and lowered the precooling drum temps (upper 9 to 8, lower 25 to 24).",
+      "severity": "low",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-04T16:56:54.674Z"
+      },
+      "status": "Adjustment in progress; no result recorded."
+    },
+    {
+      "plant": "L1",
+      "title": "S1 kitchen mixer lost calibration after pipe repair",
+      "summary": "The S1 kitchen mixer lost calibration when maintenance repaired the pipe, and cooking was announced as starting at 13:03 MT before calibration finished.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Victor Romero Sr.",
+        "time_utc": "2026-12-04T20:28:24.624Z"
+      },
+      "status": "Calibration still in progress at 14:25 MT; confirm no batches ran before it completes."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS gusset seal failures and separating gussets",
+      "summary": "The FFS was down for gusset seal problems and gussets were separating, with the gusset marked blue front and back as a control.",
+      "severity": "low",
+      "first_raised": {
+        "author": "VFFS",
+        "time_utc": "2026-12-03T21:56:34.598Z"
+      },
+      "status": "Resolved: running continuously from 16:33 MT and gussets looked good at 18:12 MT."
+    },
+    {
+      "plant": "L3",
+      "title": "Wrong boxes received for item 40945",
+      "summary": "A pallet of boxes for item 40945 arrived that were not the ones currently in use.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-04T20:33:24.755Z"
+      },
+      "status": "IMS notified to assign the correct item number; confirm the pallet is segregated from the line."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L1",
+      "title": "Dirty barrels stored next to S4 line",
+      "summary": "QA asked supervisors to remove dirty barrels stored next to the S4 line, which cannot be stored there.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Ashlee Davis",
+        "time_utc": "2026-12-04T18:32:21.831Z"
+      },
+      "status": "Open; no removal confirmation, and L1 had no clean barrels to wash with 21 more needed (40 arriving)."
+    },
+    {
+      "plant": "L3",
+      "title": "Caramel barrels cleaned for reuse on ML1 chocolate",
+      "summary": "The team asked whether barrels previously used for caramel can be cleaned and reused for ML1, L2 uses new barrels, and 3 barrels have since passed ATP, which does not test for allergens.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Tyson Fausett",
+        "time_utc": "2026-12-04T08:39:48.249Z"
+      },
+      "status": "Open; no QA ruling on reuse is recorded, and 3 barrels passed ATP and are on the line."
+    },
+    {
+      "plant": "L3",
+      "title": "Damaged bay door 3 until Monday",
+      "summary": "Bay door 3 is damaged and will not be swapped until Monday morning, so the opening stays a pest and sanitation exposure through the weekend.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "William  Lopez",
+        "time_utc": "2026-12-04T18:57:45.08Z"
+      },
+      "status": "Open; Advance Door Specialist on site Monday to swap in a production-area door."
+    },
+    {
+      "plant": "L1",
+      "title": "Drain drill control introduced",
+      "summary": "Brandon Hernandez set up a purple-taped drain-only drill kept in the drain cabinet, with a supervisor sign-out sheet and nightly battery and location review.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Brandon Hernandez",
+        "time_utc": "2026-12-04T09:30:40.138Z"
+      },
+      "status": "In place; supervisors asked to request cabinet access if they need it."
+    },
+    {
+      "plant": "L2",
+      "title": "Grinding cleaning verification passed",
+      "summary": "Jose Cabrera reported all ATP and allergen tests passed after the grinder was disassembled and the ramp and z-conveyor cleaned.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Jose Cabrera",
+        "time_utc": "2026-12-04T05:58:09.388Z"
+      },
+      "status": "Resolved; all results PASS."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 peppermint cups reused without ATP",
+      "summary": "Quality confirmed ML3 peppermint cups can be washed and reused between lots with no ATP test, using blank labels for product name and lot.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-04T07:38:56.551Z"
+      },
+      "status": "Answered by Maria Caldera at 05:16 MT; practice stands."
+    },
+    {
+      "plant": "L2",
+      "title": "Water leaking by dock door 7",
+      "summary": "Water is leaking in by dock door 7.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Troy Furbush",
+        "time_utc": "2026-12-04T19:27:15.331Z"
+      },
+      "status": "Open; maintenance (Dave Ruff) notified, no fix recorded."
+    }
+  ],
+  "allergen": [
+    {
+      "plant": "L1",
+      "title": "S4 gluten-free status test result unclear",
+      "summary": "QA posted 'negative test for gluten-free status' without detail, which is ambiguous: it could mean no gluten was detected (pass) or that gluten-free status failed.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-04T17:51:59.909Z"
+      },
+      "status": "Result posted with no product, lot or follow-up; confirm the result and the lot."
+    }
+  ],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider adding a parts-count or reassembly sign-off to depositor and enrober post-cleaning checks \u2014 based on 2 pistons missing from the S3 caramel depositor and a missing clamp on the Sollich 1 enrober return pipe."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider a barrel flow plan with a trigger to reorder before clean barrels run out and a marked dirty-barrel staging area away from the lines \u2014 based on 0 clean barrels left (21 needed) and dirty barrels found next to the S4 line."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider a pallet stacking and stretch wrap tension standard for S3 and S4 \u2014 based on crushed or deformed boxes reported on both lines today."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a documented change-control and verification step for X-ray and check-weigher setting changes, with a re-test on the next shift \u2014 based on today's X-ray sensitivity change after about 55 rejects an hour and the 352 low and 352 high blow-offs with only 7 and 110 true failures."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a locked-bin check on the start-of-shift QA list for the FFS blow-off bin \u2014 based on QA having to ask for the bin to be kept locked."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider aligning L3 with the L2 new-barrel practice, or setting an allergen-aware cleaning and verification standard for reused barrels \u2014 based on the caramel-barrel reuse question and barrels passing ATP only."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider adding lid pin and hatch fastener checks to melting tank startup \u2014 based on the missing melting tank lid pin on the truffle line."
+    }
+  ]
+}
