@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-07",
+  "headline": {
+    "eyebrow": "Quarantine breach",
+    "text": "L1 S2 melting tanks were partially loaded with LP R476343 that was queried as *quarantine-status* chocolate, and the IMS status conflict is unresolved."
+  },
+  "summary": "You have 3 open holds or traceability checks: possible quarantine chocolate in the L1 S2 tanks, 5 boxes set aside on L2 ML3, and a possible L2 lot 73A/73B mix. L1 also had 3 belt failures (S4 THG, S2 C8, S1 hopper), and L2 ML3 centerline records have a gap.",
+  "holds": [
+    {
+      "plant": "L1",
+      "title": "Quarantine-status chocolate loaded to S2 melting tanks",
+      "summary": "Katya Farnsworth found LP R476343 partially loaded into the S2 melting tanks, with other LPs staged, and asked how IMS scanned chocolate that was in Quarantine status.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-07T22:20:11.989Z"
+      },
+      "status": "Open: Nidia Lopez Corea says the LP status was OK when it was moved to the line, and Conner Boyd is investigating the IMS lot switch from 10257 to 10227 and is finding unassigned 10227 lots."
+    },
+    {
+      "plant": "L2",
+      "title": "5 boxes set aside from printing line batch",
+      "summary": "Marlenis Fernandez inspected the pallet in process and set aside 5 boxes for batch issues (details were in attachments), and the line lead was notified.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Marlenis Fernandez",
+        "time_utc": "2026-12-07T22:13:01.34Z"
+      },
+      "status": "The 5 boxes are set aside; disposition is not stated in chat. Later checks of weight, texture, appearance and the water test conformed."
+    },
+    {
+      "plant": "L2",
+      "title": "Possible lot 73A/73B mix-up at FFS",
+      "summary": "A 7,500-piece partial of lot 73B is not listed as consumed and has not been located, so it may have been used with lot 73A and the lots mixed.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Wilson Amaris Cabrera",
+        "time_utc": "2026-12-08T00:48:12.904Z"
+      },
+      "status": "Investigation ongoing: IMS is reviewing when the label was loaded to identify and inspect the related pallets."
+    }
+  ],
+  "food_safety": [
+    {
+      "plant": "L1",
+      "title": "S2 C8 belt tearing down the middle",
+      "summary": "An operator found the C8 belt tearing down the middle during cleaning, which is a risk of belt fragments entering product.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Victor Romero Sr.",
+        "time_utc": "2026-12-07T20:57:00.776Z"
+      },
+      "status": "Open: maintenance was notified at 13:57 MT, and Chad Stone's question on the cause has no answer in chat."
+    },
+    {
+      "plant": "L1",
+      "title": "S4 blue belt shredded again, THG stopped",
+      "summary": "The blue belt shredded itself on the THG; Dakota Adair counts 3 shredded belts in 7 days, and the holes sit close together with only 1-2 mm webbing between them.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Caleb York",
+        "time_utc": "2026-12-08T00:39:06.809Z"
+      },
+      "status": "Belt replaced and line running at 18:01 MT; no fragment check is noted, and the cause is open (hole pattern differs from OEM, cold storage possible). A call with the vendor is proposed for the morning."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 flashlight and small brush missing from shadow board",
+      "summary": "The flashlight and small brush have been missing from the ML3 pack shadow board since the start of the turn, which is a tool-control and foreign-material risk.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Molding Line 3 Pack",
+        "time_utc": "2026-12-07T20:54:32.032Z"
+      },
+      "status": "Open: no one has reported finding the tools, and nothing says they were located or product checked."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 Dep 3 ingredient tank ran without filter",
+      "summary": "The Dep 3 ingredient tank filter was not installed (the original is broken and on order), and chat does not say whether product ran unfiltered.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Shane Olsen",
+        "time_utc": "2026-12-07T22:17:33.336Z"
+      },
+      "status": "Resolved at 18:15 MT, when a spare filter from the maintenance shop was installed in ingredient tank 2 on Dep 3."
+    },
+    {
+      "plant": "L1",
+      "title": "S1 hopper belt damaged by slide set too tight",
+      "summary": "The hopper belt was damaged because the slide was installed too tight against it, and a new belt was installed and cleaned.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Justin Garner",
+        "time_utc": "2026-12-07T13:50:39.795Z"
+      },
+      "status": "Resolved: new belt installed, and a slide-position check is being added to the start-up checklist."
+    },
+    {
+      "plant": "L3",
+      "title": "Cavanna infeed roller missing during changeover",
+      "summary": "The Cavanna infeed roller was reported missing during the ML1 changeover.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Nathan Ruiz",
+        "time_utc": "2026-12-07T17:00:58.179Z"
+      },
+      "status": "Resolved: Bojana McLeod reported at 14:33 MT that the roller is not missing anymore."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L1",
+      "title": "S1 caramel runny from water in Sucrotherm",
+      "summary": "The first two kettle batches came out runny because the Sucrotherm held water from blown seals and a clogged drain pipe, and the spoiled caramel was flushed out.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Victor Romero Sr.",
+        "time_utc": "2026-12-07T14:04:55.159Z"
+      },
+      "status": "Seals replaced and line restarted at 12:53 MT; the earlier first batch was reported good and put in reserve, but chat does not confirm whether it was checked or kept."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 MM3 scale reads wrong weight",
+      "summary": "The scale read 8800 when empty and 4000 g with much more product on it, so the C20/C21 bands won't close and MM3 is down.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Troy Baxter",
+        "time_utc": "2026-12-07T15:13:46.922Z"
+      },
+      "status": "Open: reboots, a re-seat of loose plates 7-11 and a re-zero did not fix it, and Eaglestone found nothing wrong on their end."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 chiller second compressor failed to start",
+      "summary": "The second chiller compressor was not turning on and temperatures were climbing before it was started manually.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-07T22:10:37.983Z"
+      },
+      "status": "Running manually; no root cause or temperature check is reported."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 FW broken label recurring",
+      "summary": "ML2 FW stopped for a broken label 5 times between 14:25 and 19:33 MT.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "ML2 FW",
+        "time_utc": "2026-12-07T21:25:40.215Z"
+      },
+      "status": "Open: the line restarted each time, and no cause or fix is posted."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 blade splitting product",
+      "summary": "The pack operators reported a blade problem that was splitting product, once at 15:05 MT and again at 16:00 MT.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Molding Line 3 Pack",
+        "time_utc": "2026-12-07T22:05:07.071Z"
+      },
+      "status": "Line running after maintenance adjustments, but the cause is not reported."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 centerlines not recorded in QiSoft",
+      "summary": "Operators did not post centerlines, and one said they cannot remember how to use QiSoft; a password question for the FW line is also open.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Alan Todd",
+        "time_utc": "2026-12-08T00:52:43.658Z"
+      },
+      "status": "Interim: operators fill out a paper sheet, and Mathew Draper is asking Robert for follow-up training."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 bars showing minor blooming",
+      "summary": "Shane Olsen saw very minor blooming on ML4 bars; QA says an EE is removing those bars and none has been seen recently.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Shane Olsen",
+        "time_utc": "2026-12-07T21:58:03.389Z"
+      },
+      "status": "Monitored: weights are within spec and lot and best-by dates are legible."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 cooler fan #3 bypassed",
+      "summary": "The cooler fan #3 motor burned out with no spare, and WDS bypassed it and raised the control value from 80% to 100%.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-07T11:57:03.091Z"
+      },
+      "status": "Running; temps held at 09:37 MT, but they still need watching with the cooler full of product."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 Depositor 4 mass supply moved off centerline",
+      "summary": "All Depositor 4 mass supply values were changed from centerline with no stated reason.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Shawn Jewkes",
+        "time_utc": "2026-12-07T19:27:14.473Z"
+      },
+      "status": "Resolved: Rich Brierley said he was returning the values to centerline at 14:23 MT."
+    },
+    {
+      "plant": "L3",
+      "title": "PTL 3 grid not changed for bar chocolate",
+      "summary": "The grid was not changed when PTL 3 switched to bars, so large chunks fell through and clogged the pump.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Shane Olsen",
+        "time_utc": "2026-12-07T22:43:55.796Z"
+      },
+      "status": "Feedback given that the shift doing the chocolate changeover owns the grid change; no further impact is reported."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L1",
+      "title": "S3 belt washers left against belts",
+      "summary": "The belt washers on both cooling tunnels were left up against the belt but not running, despite a signed OPL.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-07T22:12:18.036Z"
+      },
+      "status": "Open: team leads Karla Uribe and Luis Falcon were asked to remind their crews to lower the washers when not in use."
+    },
+    {
+      "plant": "L2",
+      "title": "Rain seeping through wall at gas line opening",
+      "summary": "Rain water is seeping through the wall at the gas line opening, which is a water-ingress and pest-entry concern.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "William  Lopez",
+        "time_utc": "2026-12-07T15:12:56.021Z"
+      },
+      "status": "William Lopez is sealing the piping; completion is not confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 flush not circulating chocolate out of pipes",
+      "summary": "Chocolate is not circulating out of the pipes during the ML1 oil flush even with the temper unit on, and the valve is not plugged.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-07T23:12:28.129Z"
+      },
+      "status": "Open: more oil was added at 17:57 MT and the push started, but flow is only consistent with no significant effect, and Chad Stone is reviewing the video."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 splicing roller heavy buildup",
+      "summary": "The splicing roller had heavy buildup and the line was stopped to clean it.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-07T15:41:56.155Z"
+      },
+      "status": "Resolved: cleaned and line back up at 08:47 MT."
+    },
+    {
+      "plant": "L3",
+      "title": "Cookie butter hose cleaned, swabs pending",
+      "summary": "The cookie butter hose was cleaned and all 3 phases of environmentals were completed, with samples to go out in the morning.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Ray Garcia",
+        "time_utc": "2026-12-07T21:48:04.795Z"
+      },
+      "status": "Cleaning done and swabbed; lab results pending."
+    },
+    {
+      "plant": "L3",
+      "title": "Warm room wall struck by warehouse",
+      "summary": "The warm room wall above the rollup door was hit by the warehouse, which is a building-integrity issue, though the door still works.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Shane Olsen",
+        "time_utc": "2026-12-08T00:44:51.414Z"
+      },
+      "status": "Andrea Diaz is filling out the report; repair is not yet scheduled."
+    }
+  ],
+  "allergen": [
+    {
+      "plant": "L3",
+      "title": "ML1 nut allergen changeover verified",
+      "summary": "Cavanna changeover cleaning passed visual and ATP on the Imperial, shaker, PTL, Sweco and flow wrap jaws and rails (8.5 g and 60 g), and the filters were swapped to nut allergen filters.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Mirella Mamani",
+        "time_utc": "2026-12-07T17:31:34.393Z"
+      },
+      "status": "Equipment verification passed, but the ML1 pipe flush was still not circulating at window close."
+    }
+  ],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider a belt-failure protocol that adds a fragment check on the belt line and a hole-pattern and material check against OEM on replacement belts \u2014 based on the S4 blue belt shredding for the 3rd time in 7 days, the S2 C8 belt tear, and the S1 hopper belt damage."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider an IMS hard-stop that blocks scanning or issue of Quarantine-status lots to the melting tanks, plus a status check at lot switches \u2014 based on LP R476343 being partially loaded into the S2 tanks after the 10257 to 10227 switch."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider adding a Sucrotherm drain-clear and water-free check to the S1 kitchen start-up checklist \u2014 based on the clogged drain and blown seals that put water in the first two caramel batches."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a lot-consumption reconciliation at each film or label lot change, with the 73B partial confirmed in the warehouse \u2014 based on the unlocated 7,500-piece lot 73B partial and possible 73A/73B mixing at FFS."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a QiSoft refresher and a shared login for every ML3 position, backed by a start-of-shift shadow board audit \u2014 based on the unposted ML3 centerlines and the flashlight and brush missing since the start of the turn."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider adding a strainer and filter presence check, and a PTL grid check at chocolate changeovers, to ML4 start-up checklists \u2014 based on the Dep 3 ingredient tank filter missing and the PTL 3 grid not being changed for bars."
+    }
+  ]
+}
