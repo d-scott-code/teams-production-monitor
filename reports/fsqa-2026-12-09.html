@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSQA briefing — 2026-12-09 · CandyCo</title>
+<link rel="stylesheet" href="../assets/design-system/colors_and_type.css">
+<link rel="stylesheet" href="../assets/design-system/report-template/report.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+/* All cards are neutral — meaning lives in the data, not the chrome.
+   No top/left accent stripes per the CandyCo design system. */
+
+/* ---------- FSQA cover band (logo lockup at 42px) ---------- */
+.fsqa-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 16pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 10pt; margin-bottom: 12pt;
+}
+.fsqa-head h1 {
+  font-family: var(--font-display);
+  font-size: 22pt;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--fg-1);
+}
+.fsqa-head .sub {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em;
+  margin: 4pt 0 0 0;
+  text-transform: uppercase;
+}
+.fsqa-head .meta {
+  text-align: right;
+  font-size: 8.5pt; color: var(--fg-2);
+  line-height: 1.4;
+}
+.fsqa-head .meta img {
+  height: 42px; width: auto; display: block;
+  margin: -2px 0 4pt auto;
+}
+
+/* ---------- Summary block ---------- */
+.fsqa-summary {
+  font-family: var(--font-serif);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: var(--fg-1);
+  margin: 0 0 14pt 0;
+  text-wrap: pretty;
+}
+
+/* ---------- Stats strip ---------- */
+.fsqa-stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8pt;
+  margin: 0 0 14pt 0;
+}
+.fsqa-stats .stat {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8pt 10pt;
+  text-align: left;
+}
+.fsqa-stats .stat .eyebrow {
+  font-size: 7pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.fsqa-stats .stat .num {
+  font-family: var(--font-display);
+  font-size: 18pt; line-height: 1;
+  color: var(--fg-1);
+  font-variant-numeric: tabular-nums;
+  margin-top: 2pt;
+}
+
+/* ---------- Section blocks ---------- */
+.fsqa-section {
+  margin: 16pt 0 12pt 0;
+  page-break-inside: avoid;
+}
+.fsqa-section .sec-head {
+  display: flex; align-items: center; gap: 6pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 4pt; margin-bottom: 6pt;
+}
+.fsqa-section .sec-head h3 {
+  font-size: 10.5pt; font-weight: 700;
+  margin: 0; color: var(--fg-1);
+}
+.fsqa-section .sec-head .sec-icon {
+  width: 14px; height: 14px; color: var(--fg-2);
+}
+.fsqa-section .sec-head .sec-count {
+  margin-left: auto;
+  font-size: 8pt; color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Entry rows ---------- */
+.fsqa-entry {
+  display: grid;
+  grid-template-columns: 26pt 1fr auto;
+  gap: 8pt;
+  align-items: start;
+  padding: 6pt 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.fsqa-entry:last-child { border-bottom: 0; }
+.fsqa-entry .sev-col { text-align: center; padding-top: 1pt; }
+.fsqa-entry .body { min-width: 0; }
+.fsqa-entry .title-line {
+  font-weight: 600; color: var(--fg-1);
+  font-size: 9.5pt; line-height: 1.3;
+}
+.fsqa-entry .plant-tag {
+  display: inline-block;
+  font-size: 7pt; font-weight: 700;
+  color: var(--fg-2);
+  background: var(--shadow-grey-50);
+  border-radius: var(--radius-sm);
+  padding: 1pt 6pt;
+  margin-right: 6pt;
+  vertical-align: 1pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.fsqa-entry .summary {
+  display: block; font-size: 8.5pt; color: var(--fg-2);
+  margin-top: 2pt; line-height: 1.35;
+  text-wrap: pretty;
+}
+.fsqa-entry .status {
+  display: block;
+  font-family: var(--font-serif); font-style: italic;
+  font-size: 8pt; color: var(--fg-2);
+  margin-top: 3pt; line-height: 1.4;
+  text-wrap: pretty;
+}
+.fsqa-entry .status::before {
+  content: "→ "; font-style: normal; color: var(--fg-3);
+}
+.fsqa-entry .raised {
+  font-size: 7.5pt; color: var(--fg-3);
+  text-align: right; white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+.fsqa-entry .raised .author { color: var(--fg-2); font-weight: 600; display: block; }
+
+/* ---------- Empty state ---------- */
+.fsqa-section .empty {
+  padding: 6pt 0 4pt 0;
+  font-style: italic; font-size: 9pt;
+  color: var(--fg-3);
+}
+
+/* ---------- Opportunities (per-plant boxes — neutral cards) ---------- */
+.opportunities-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10pt;
+  margin: 18pt 0 12pt 0;
+  page-break-inside: avoid;
+}
+.opp-box {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 9pt 11pt 10pt 11pt;
+}
+.opp-box .eyebrow {
+  font-size: 7pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  margin-bottom: 4pt;
+}
+.opp-box h4 {
+  font-size: 9.5pt; font-weight: 700;
+  margin: 0 0 5pt 0; color: var(--fg-1);
+}
+.opp-box ul { margin: 0; padding-left: 12pt; }
+.opp-box li {
+  font-size: 8.5pt; line-height: 1.4;
+  color: var(--fg-1);
+  padding: 2pt 0;
+  text-wrap: pretty;
+}
+.opp-box .empty {
+  font-style: italic; font-size: 8.5pt;
+  color: var(--fg-3); margin: 0;
+}
+.opportunities-eyebrow {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  margin: 18pt 0 2pt 0;
+}
+
+/* ---------- Misc ---------- */
+.archive-link { color: var(--steel-blue); }
+.section-label { margin-top: 14pt; }
+</style>
+</head>
+<body>
+<div class="doc-frame">
+
+<section class="sheet">
+  <div class="fsqa-head">
+    <div>
+      <h1>FSQA briefing</h1>
+      <div class="sub">Food safety · Quality · Sanitation · Allergen</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 9, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <div class="meta-strip">
+    <div class="item"><div class="eyebrow">Window</div><div class="v">Dec 8 21:09 MT → Dec 9 21:09 MT</div></div>
+    <div class="item"><div class="eyebrow">Plants in scope</div><div class="v">L1 · L2 · L3</div></div>
+    <div class="item"><div class="eyebrow">Audience</div><div class="v">FSQA Manager</div></div>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">FM event</div>
+    <p class="headline">L3 Truffle Line found a <span class="accent">wire fragment</span> on the tunnel 1 belt at 19:49 — source unknown, metal detector rejects it, no product hold placed.</p>
+  </div>
+
+  <p class="fsqa-summary">Three foreign-material or missing-part events today: wire on the L3 truffle tunnel 1 belt, a missing roller on L1 Sollich 3 (found), and two missing scissors on L3 ML1 (still unaccounted for). One low-weight rework transfer at L1 S4 and two sanitation re-cleans at L1 kitchens.</p>
+
+  <div class="fsqa-stats"><div class="stat"><div class="eyebrow">Holds</div><div class="num">1</div></div><div class="stat"><div class="eyebrow">Food safety</div><div class="num">5</div></div><div class="stat"><div class="eyebrow">Quality</div><div class="num">8</div></div><div class="stat"><div class="eyebrow">Sanitation</div><div class="num">5</div></div><div class="stat"><div class="eyebrow">Allergen</div><div class="num">1</div></div><div class="stat"><div class="eyebrow">High severity</div><div class="num">2</div></div></div>
+
+  <section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="package"></i><h3>Active holds</h3><span class="sec-count">1</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>30 boxes low-weight finished jars moved to WIP</div><span class="summary">Production transferred 30 boxes of low-weight finished jars on S4 to WIP for rework, and QA chose not to leave anything on hold.</span><span class="status">Resolved on shift — transferred to WIP, no product left on hold.</span></div><div class="raised"><span class="author">Mary Montilla</span><span>15:15 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="shield-alert"></i><h3>Food safety</h3><span class="sec-count">5</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap error">HIGH</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Cavanna and Bosch scissors missing on ML1</div><span class="summary">Flow-wrap reported at 14:17 that the scissors from both the Cavanna and the Bosch went missing during the shift, with no recovery posted.</span><span class="status">Open — no confirmation in chat that the scissors were found or that product was checked.</span></div><div class="raised"><span class="author">Molding Line 1 Flow-Wrap</span><span>14:17 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap error">HIGH</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Wire found on truffle tunnel 1 belt</div><span class="summary">Cleaning crew found a small piece of wire on the tunnel 1 belt at 19:49, bagged it, and QA ran the FM procedure; the metal detector read and rejected the wire, but brushes and the strainer were not used and a cleaning towel is only a guess as the source.</span><span class="status">Investigation open — source unidentified, no formal hold placed, QA will monitor the next product run.</span></div><div class="raised"><span class="author">Tyson Fausett</span><span>19:49 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>S4 conveyor belt tearing</div><span class="summary">The S4 conveyor belt has a known tearing issue, which is a potential source of belt fragments in product, and Theegarten has only two replacement belts in stock.</span><span class="status">Open — vendor is reviewing and expediting belts, with no interim FM control posted.</span></div><div class="raised"><span class="author">Jorge Carrillo</span><span>09:09 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Roller fell off C19 belt on Sollich 3</div><span class="summary">A roller missing from the C19 belt kept the scraper off the belt, and maintenance later found it had been installed improperly and was rolling on the belt.</span><span class="status">Resolved — roller located, reinstalled with the scraper, temper confirmed, line running again at 21:08; no product disposition posted.</span></div><div class="raised"><span class="author">William Beattie</span><span>20:25 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>Lantern missing from ML3 shadow board</div><span class="summary">The ML3 pack lead reported at end of first shift that the lantern is still missing from the shadow board.</span><span class="status">Open — no recovery posted.</span></div><div class="raised"><span class="author">Molding Line 3 Pack</span><span>13:52 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="shield-check"></i><h3>Quality flags</h3><span class="sec-count">8</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Truffle line centerlines out of range</div><span class="summary">Truffle line reported centerline items out of range three times (4 not matching at 22:28, 7 out of range at 06:53, 3 outside at 10:43), with low-weight scrap also noted.</span><span class="status">Open — adjustments made and a system match confirmed at 08:14, but recurring through the day.</span></div><div class="raised"><span class="author">TruffleLine FW</span><span>22:28 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Broken bars in ML4 gondola</div><span class="summary">Shane Olsen reported broken bars in the ML4 gondola, which he attributes to caramel on trays making bars stick and break as they are forced to move.</span><span class="status">Open — bars are broken inside the gondola, not the back-edge breakage seen last month; whether broken bars reach TG is unanswered.</span></div><div class="raised"><span class="author">Shane Olsen</span><span>20:09 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>Centerlines recorded on paper and QISoft on ML3</div><span class="summary">Alan Todd asked why an ML3 operator is not using QISoft for centerlines, and at least 2 areas were entering data in both QISoft and on paper.</span><span class="status">Open — operators told to use tablets only, but a shift supervisor reports miscommunication on the paperwork change.</span></div><div class="raised"><span class="author">Alan Todd</span><span>06:52 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>Open pieces found in ML2 count</div><span class="summary">A count of 854 pieces found 2 opened pieces.</span><span class="status">Informational — no action posted.</span></div><div class="raised"><span class="author">Eva Perez</span><span>08:48 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Liquid center on truffle line A south side</div><span class="summary">QA saw a little liquid in the center of pieces on the south side of line A, and the operator is adjusting.</span><span class="status">Operator adjusting; QA posted an updated appearance check at 12:05 without a stated result.</span></div><div class="raised"><span class="author">Mirella Mamani</span><span>07:15 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>ML1 flow-wrap set up for 60g milk</div><span class="summary">Shawn Jewkes noted ML1 flow-wrap still appeared set up for 60g milk while an almond bar was being run.</span><span class="status">Open — no confirmation of correction in chat; later packaging checks reported good.</span></div><div class="raised"><span class="author">Shawn Jewkes</span><span>11:28 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Lot code smearing on ML1 Cavanna</div><span class="summary">Lot code print was smearing on the Cavanna, a traceability legibility issue.</span><span class="status">Resolved on shift — Cavanna fixed and print verified legible; later packaging check also good.</span></div><div class="raised"><span class="author">Angel Cabrera</span><span>12:09 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Curved out-of-spec bars on ML1</div><span class="summary">The team is removing curved out-of-spec bars after the demolder; filling adjustments made by Ray Garcia improved the bars slightly.</span><span class="status">Improving but still being sorted at the demolder.</span></div><div class="raised"><span class="author">Angel Cabrera</span><span>12:19 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="spray-can"></i><h3>Sanitation</h3><span class="sec-count">5</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>S2 kitchen kettles need second caustic clean</div><span class="summary">All four S2 kettles were caustic cleaned at 13:46, and Katya Farnsworth then judged they need another caustic pass; L1 also had no caustic in the building at 09:27.</span><span class="status">Open — second caustic clean planned, with no re-inspection posted.</span></div><div class="raised"><span class="author">Katya Farnsworth</span><span>13:48 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 2 walkthrough findings</div><span class="summary">Curt Willis&#x27;s walkthrough found condensate dripping near cooling tunnels, salt residue, cords on floor, spare parts and tools left out, fingers and a wire guide touching the belt (could cut it), and dirty rollers and containers.</span><span class="status">Partly closed — containers and dirty roller cleaned, pipes insulated except the fitting/clamp; no final sign-off posted.</span></div><div class="raised"><span class="author">Curt Willis</span><span>17:06 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Tunnel 2 covers not cleaned or installed</div><span class="summary">While searching for the missing roller, the team found Tunnel 2 covers that had not been cleaned or installed, and Charity Young noted earlier that tunnel 2 and 3 scrapers and rollers are in the MDLZ sanitation verification swabs.</span><span class="status">Resolved on shift — covers put back in place at 20:44; no cleaning verification posted.</span></div><div class="raised"><span class="author">William Beattie</span><span>20:38 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>S4 kettles needed second caustic cycle</div><span class="summary">S4 kettles washed with caustic were judged to need another cycle before cooking.</span><span class="status">Resolved — re-washed, inspected, and approved to start cooking at 11:19.</span></div><div class="raised"><span class="author">S4 Kitchen Tablet</span><span>09:00 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Exterior door left open</div><span class="summary">Benjamin Hicks reported a door still open after several minutes outside, a pest-ingress risk.</span><span class="status">Curt Willis said he would check it; closure not confirmed.</span></div><div class="raised"><span class="author">Benjamin Hicks</span><span>12:52 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="triangle-alert"></i><h3>Allergen</h3><span class="sec-count">1</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>White fingers substituted for blue on ML1 chain</div><span class="summary">Several blue fingers have worn lock pins and will not stay on the chain, so white fingers will replace them and must be discarded after the run or permanently labeled as allergen fingers.</span><span class="status">Open — Preston Tregaskis asked for an action tracker entry so the discard or designation is not missed; blue and white finger inventory replenishment is pending.</span></div><div class="raised"><span class="author">Shawn Jewkes</span><span>15:41 MT</span></div></div></section>
+
+  <div class="opportunities-eyebrow">Opportunities — by plant</div><div class="opportunities-row"><div class="opp-box"><div class="eyebrow">L1</div><h4>L1 Caramel</h4><ul><li>Consider adding a scraper, roller, and cover install check to the Sollich tunnel post-clean sign-off — based on the roller found loose on the C19 belt and the Tunnel 2 covers found uncleaned and uninstalled.</li><li>Consider a caustic stock check before scheduled kettle cleans and a QA verification step after the first wash — based on S2 and S4 kettles both needing a second caustic cycle while caustic was out of the building.</li></ul></div><div class="opp-box"><div class="eyebrow">L2</div><h4>L2 Moulding</h4><ul><li>Consider confirming one centerline record method in QISoft across all ML3 shifts — based on operators logging centerlines on both paper and tablets.</li></ul></div><div class="opp-box"><div class="eyebrow">L3</div><h4>L3 Chocolate</h4><ul><li>Consider adding a cleaning-towel and tool check-in and check-out to tunnel cleaning, so loose wire can be traced to a source — based on the wire fragment found on the truffle tunnel 1 belt with no brushes or strainer used.</li><li>Consider a shadow-board count of cutting tools at ML1 shift handover — based on the Cavanna and Bosch scissors reported missing during second shift.</li><li>Consider a dated allergen-finger tracker entry with a named owner and a discard-by date — based on the white finger substitution on the ML1 chain.</li></ul></div></div>
+
+  <p style="font-size: 7.5pt; color: var(--fg-3); margin-top: 18pt;">
+    Production briefing for the same day:
+    <a class="archive-link" href="2026-12-09.html">reports/2026-12-09.html</a> ·
+    <a class="archive-link" href="../index.html">Archive of past briefings</a>
+  </p>
+
+  <div class="sheet-footer">
+    <span class="doc">FSQA briefing · 2026-12-09</span>
+    <span class="page-no">Page 1 of 1</span>
+  </div>
+</section>
+
+</div>
+<script>if (window.lucide) window.lucide.createIcons();</script>
+</body>
+</html>
