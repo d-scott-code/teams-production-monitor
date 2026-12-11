@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSQA briefing — 2026-12-10 · CandyCo</title>
+<link rel="stylesheet" href="../assets/design-system/colors_and_type.css">
+<link rel="stylesheet" href="../assets/design-system/report-template/report.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+/* All cards are neutral — meaning lives in the data, not the chrome.
+   No top/left accent stripes per the CandyCo design system. */
+
+/* ---------- FSQA cover band (logo lockup at 42px) ---------- */
+.fsqa-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 16pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 10pt; margin-bottom: 12pt;
+}
+.fsqa-head h1 {
+  font-family: var(--font-display);
+  font-size: 22pt;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--fg-1);
+}
+.fsqa-head .sub {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em;
+  margin: 4pt 0 0 0;
+  text-transform: uppercase;
+}
+.fsqa-head .meta {
+  text-align: right;
+  font-size: 8.5pt; color: var(--fg-2);
+  line-height: 1.4;
+}
+.fsqa-head .meta img {
+  height: 42px; width: auto; display: block;
+  margin: -2px 0 4pt auto;
+}
+
+/* ---------- Summary block ---------- */
+.fsqa-summary {
+  font-family: var(--font-serif);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: var(--fg-1);
+  margin: 0 0 14pt 0;
+  text-wrap: pretty;
+}
+
+/* ---------- Stats strip ---------- */
+.fsqa-stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8pt;
+  margin: 0 0 14pt 0;
+}
+.fsqa-stats .stat {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8pt 10pt;
+  text-align: left;
+}
+.fsqa-stats .stat .eyebrow {
+  font-size: 7pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.fsqa-stats .stat .num {
+  font-family: var(--font-display);
+  font-size: 18pt; line-height: 1;
+  color: var(--fg-1);
+  font-variant-numeric: tabular-nums;
+  margin-top: 2pt;
+}
+
+/* ---------- Section blocks ---------- */
+.fsqa-section {
+  margin: 16pt 0 12pt 0;
+  page-break-inside: avoid;
+}
+.fsqa-section .sec-head {
+  display: flex; align-items: center; gap: 6pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 4pt; margin-bottom: 6pt;
+}
+.fsqa-section .sec-head h3 {
+  font-size: 10.5pt; font-weight: 700;
+  margin: 0; color: var(--fg-1);
+}
+.fsqa-section .sec-head .sec-icon {
+  width: 14px; height: 14px; color: var(--fg-2);
+}
+.fsqa-section .sec-head .sec-count {
+  margin-left: auto;
+  font-size: 8pt; color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Entry rows ---------- */
+.fsqa-entry {
+  display: grid;
+  grid-template-columns: 26pt 1fr auto;
+  gap: 8pt;
+  align-items: start;
+  padding: 6pt 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.fsqa-entry:last-child { border-bottom: 0; }
+.fsqa-entry .sev-col { text-align: center; padding-top: 1pt; }
+.fsqa-entry .body { min-width: 0; }
+.fsqa-entry .title-line {
+  font-weight: 600; color: var(--fg-1);
+  font-size: 9.5pt; line-height: 1.3;
+}
+.fsqa-entry .plant-tag {
+  display: inline-block;
+  font-size: 7pt; font-weight: 700;
+  color: var(--fg-2);
+  background: var(--shadow-grey-50);
+  border-radius: var(--radius-sm);
+  padding: 1pt 6pt;
+  margin-right: 6pt;
+  vertical-align: 1pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.fsqa-entry .summary {
+  display: block; font-size: 8.5pt; color: var(--fg-2);
+  margin-top: 2pt; line-height: 1.35;
+  text-wrap: pretty;
+}
+.fsqa-entry .status {
+  display: block;
+  font-family: var(--font-serif); font-style: italic;
+  font-size: 8pt; color: var(--fg-2);
+  margin-top: 3pt; line-height: 1.4;
+  text-wrap: pretty;
+}
+.fsqa-entry .status::before {
+  content: "→ "; font-style: normal; color: var(--fg-3);
+}
+.fsqa-entry .raised {
+  font-size: 7.5pt; color: var(--fg-3);
+  text-align: right; white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+.fsqa-entry .raised .author { color: var(--fg-2); font-weight: 600; display: block; }
+
+/* ---------- Empty state ---------- */
+.fsqa-section .empty {
+  padding: 6pt 0 4pt 0;
+  font-style: italic; font-size: 9pt;
+  color: var(--fg-3);
+}
+
+/* ---------- Opportunities (per-plant boxes — neutral cards) ---------- */
+.opportunities-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10pt;
+  margin: 18pt 0 12pt 0;
+  page-break-inside: avoid;
+}
+.opp-box {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 9pt 11pt 10pt 11pt;
+}
+.opp-box .eyebrow {
+  font-size: 7pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  margin-bottom: 4pt;
+}
+.opp-box h4 {
+  font-size: 9.5pt; font-weight: 700;
+  margin: 0 0 5pt 0; color: var(--fg-1);
+}
+.opp-box ul { margin: 0; padding-left: 12pt; }
+.opp-box li {
+  font-size: 8.5pt; line-height: 1.4;
+  color: var(--fg-1);
+  padding: 2pt 0;
+  text-wrap: pretty;
+}
+.opp-box .empty {
+  font-style: italic; font-size: 8.5pt;
+  color: var(--fg-3); margin: 0;
+}
+.opportunities-eyebrow {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  margin: 18pt 0 2pt 0;
+}
+
+/* ---------- Misc ---------- */
+.archive-link { color: var(--steel-blue); }
+.section-label { margin-top: 14pt; }
+</style>
+</head>
+<body>
+<div class="doc-frame">
+
+<section class="sheet">
+  <div class="fsqa-head">
+    <div>
+      <h1>FSQA briefing</h1>
+      <div class="sub">Food safety · Quality · Sanitation · Allergen</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 10, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <div class="meta-strip">
+    <div class="item"><div class="eyebrow">Window</div><div class="v">Dec 9 23:35 MT → Dec 10 23:35 MT</div></div>
+    <div class="item"><div class="eyebrow">Plants in scope</div><div class="v">L1 · L2 · L3</div></div>
+    <div class="item"><div class="eyebrow">Audience</div><div class="v">FSQA Manager</div></div>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">FM event</div>
+    <p class="headline">L2 ML2 cooler: a black part that was <span class="accent">never reinstalled</span> ended up on the floor, 8 rails bent, and no product hold is recorded.</p>
+  </div>
+
+  <p class="fsqa-summary">Two active holds at L1: MDLZ weight (11:18-11:42) and one pallet with the wrong best-by date. L1 also has a C7 belt signed off as clean but found dirty, and the L2 ML2 cooler incident is open with no product disposition stated.</p>
+
+  <div class="fsqa-stats"><div class="stat"><div class="eyebrow">Holds</div><div class="num">2</div></div><div class="stat"><div class="eyebrow">Food safety</div><div class="num">10</div></div><div class="stat"><div class="eyebrow">Quality</div><div class="num">11</div></div><div class="stat"><div class="eyebrow">Sanitation</div><div class="num">3</div></div><div class="stat"><div class="eyebrow">Allergen</div><div class="num">2</div></div><div class="stat"><div class="eyebrow">High severity</div><div class="num">3</div></div></div>
+
+  <section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="package"></i><h3>Active holds</h3><span class="sec-count">2</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap error">HIGH</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>MDLZ product on hold for weight, 11:18-11:42</div><span class="summary">Product run 11:18-11:42 was held for weight and must be rerun today; 3 LPNs were flagged to pass back through the check weigher.</span><span class="status">On hold pending recheck; no release or completed re-pass of the 3 LPNs is confirmed in chat.</span></div><div class="raised"><span class="author">Kathleen Gilbert</span><span>12:35 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Pallet held for wrong best-by date from QA</div><span class="summary">One pallet on Sollich 2 was set aside after production received the wrong best-by date from QA.</span><span class="status">Set aside on hold; correct date and disposition (relabel or rework) not confirmed.</span></div><div class="raised"><span class="author">Dakota Adair</span><span>16:20 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="shield-alert"></i><h3>Food safety</h3><span class="sec-count">10</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap error">HIGH</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>ML2 cooler: black part found on floor, mold jam, 8 rails bent</div><span class="summary">Operators heard a loud noise in the cooler (19:03), found a black piece on the floor and a mold jam, and the part was reported as never installed; molds on the affected rails were pulled by hand and the cooler emptied.</span><span class="status">Cooler empty and maintenance replacing rails (spares borrowed from L3); disposition of product on the affected molds and the missing-part cause are not stated.</span></div><div class="raised"><span class="author">Gustavo Rodas</span><span>19:03 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 3 enrober belt damage and decorator drop</div><span class="summary">The enrober belt kept stopping from chocolate buildup and was to be inspected for damage; the decorator later fell and the wire mesh was left hanging over a belt already damaged once today.</span><span class="status">Maintenance says the belt will be replaced; no record of inspecting product made during the damage.</span></div><div class="raised"><span class="author">Karla Uribe</span><span>10:27 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Wood pieces on pallet of pouch boxes</div><span class="summary">QA found wood pieces on a pallet of pouch boxes and asked that pallets be cleaned before moving to the line.</span><span class="status">Flagged to line leads; no confirmation that the pallet was cleaned or other pallets checked.</span></div><div class="raised"><span class="author">Ashlee Davis</span><span>11:18 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Ishida check weigher rounds MDLZ target 141.7 to 141.8</div><span class="summary">The check weigher cannot accept odd-decimal targets and changes 141.7 to 141.8, which affects the high/low limits for the MDLZ weight fix.</span><span class="status">Open; Troy will email vendor support but says no fix today, and it is unclear what target is now loaded.</span></div><div class="raised"><span class="author">Troy Baxter</span><span>13:01 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 3 Russell Finex pin broke, later stopped purging</div><span class="summary">A pin broke on the Russell Finex sieve (13:17), and at 22:47 the sieve had not purged for 30 minutes; the broken pin&#x27;s recovery is not mentioned.</span><span class="status">Sieve cleaned and reassembled at 14:39; the non-purging at 22:47 has no recorded resolution.</span></div><div class="raised"><span class="author">Karla Uribe</span><span>13:17 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>Tape stuck inside FFS forming shoulder</div><span class="summary">Tape got stuck inside the shoulder with product and tape inside, so the shoulder was taken apart for cleaning; an earlier message noted adhesive tape stuck to tweezers.</span><span class="status">Disassembly and cleaning under way; no record of inspecting or holding pouches run before the find.</span></div><div class="raised"><span class="author">Fernando Flores</span><span>15:45 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>ML1 C7 infeed belt torn at Cavanna</div><span class="summary">A failed bearing shifted the C7 belt and tore it (22:18), a possible fragment source in the food path.</span><span class="status">Resolved on shift: bearing and belt replaced, and the replacement passed visual and ATP; product run before the tear was not discussed.</span></div><div class="raised"><span class="author">Imperial</span><span>22:18 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>ML1 capture test skipped by production</div><span class="summary">Production did not want to stop for a capture test before finishing a supersack, so no production-side test was recorded (22:58).</span><span class="status">Resolved: the QA-side capture test was completed within specification at 23:19.</span></div><div class="raised"><span class="author">Nathan Gevenois</span><span>22:58 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>X-ray clock reading one hour fast</div><span class="summary">The X-ray time was reading an hour fast, which can misalign reject and check records.</span><span class="status">Troy Baxter acknowledged; completion not confirmed.</span></div><div class="raised"><span class="author">Jorel Gourdin</span><span>11:37 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Truffle line loose and broken wires removed</div><span class="summary">Loose and broken wires were found and removed from the Truffle line area before run.</span><span class="status">Resolved: area declared ready to run.</span></div><div class="raised"><span class="author">Daniel McCarty</span><span>22:04 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="shield-check"></i><h3>Quality flags</h3><span class="sec-count">11</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 2 cookie bark: no posted standards, paperwork missing</div><span class="summary">Product standards for Mandel&#x27;s cookie bark were not posted, and the cookie manufacturing paper for a loaded pallet could not be found.</span><span class="status">Visual standards are now in the spec; the missing cookie paper is not confirmed found.</span></div><div class="raised"><span class="author">Katya Farnsworth</span><span>07:28 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 2 pouch-check compliance gaps</div><span class="summary">QA reminded the line that hourly pouch checks must continue (logged as line down) and be pulled after the X-ray, and that net-content weights go on the small scale, not the check weigher.</span><span class="status">Reminders issued twice (09:32 and 20:42); compliance not confirmed.</span></div><div class="raised"><span class="author">Charity Young</span><span>09:32 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>ML3 batch discarded for high water activity</div><span class="summary">A batch tested outside the water activity range and was discarded; adding water to correct it was ruled out because it would raise aw further.</span><span class="status">Resolved: batch discarded on the floor&#x27;s and QA&#x27;s agreement.</span></div><div class="raised"><span class="author">Claudio Tovar</span><span>08:04 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>ML3 pack: one side not printing lot and BB</div><span class="summary">One side was not printing lot and best-by (23:02), and Zack Kurtz was asked to fix it urgently.</span><span class="status">Fixed per Victor Mejia by 23:16; boxes judged good, but whether unmarked boxes were isolated is not stated.</span></div><div class="raised"><span class="author">Victor Mejia</span><span>23:02 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>MF Matrix date-code errors</div><span class="summary">A wrong date printed on pouches stopped the line for 38 minutes, and lot 26323 was logged with date 11/29/2027 but later verified as 11/19/2027.</span><span class="status">Open: confirm which date is correct and whether any wrong-dated pouches left the line.</span></div><div class="raised"><span class="author">Phillip Perez</span><span>01:36 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>MF Matrix pouches failing to seal at jaw 4</div><span class="summary">Pouches were not closing because the jaw at position 4 was no longer gripping.</span><span class="status">Maintenance adjusting; no record of checking or holding pouches made before the fix.</span></div><div class="raised"><span class="author">Melissa Zavala</span><span>20:08 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Pallet wrap too tight, bending boxes</div><span class="summary">Over-tight pallet wrap bent boxes, and a new employee was the one wrapping.</span><span class="status">Employee coached; replacement of bent boxes requested, not confirmed.</span></div><div class="raised"><span class="author">Alfonsina Gil</span><span>21:05 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 3: larger boxes arrived under same item number 40827</div><span class="summary">Two pallets of larger boxes arrived with the same item number as the current box and were said to be approved.</span><span class="status">Passed to next shift for awareness; approval record not seen.</span></div><div class="raised"><span class="author">Delia Zambrano</span><span>22:48 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>ML3 small tears on 1 in 10 molded parts</div><span class="summary">QA saw a small tear on the part in about 1 of every 10 molds and asked the team lead for an employee to remove defective parts.</span><span class="status">Manual sorting requested; no confirmation it started.</span></div><div class="raised"><span class="author">Claudio Tovar</span><span>13:53 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>FFS pouch print not centered, doubles and triples after adjustment</div><span class="summary">Pouch image was off-center (15:05); a cut-mark adjustment centered the front but left a white line on the back and caused doubles and triples, so settings were reverted.</span><span class="status">QA later judged pouch, piece count and box within spec; seal bars cleaned after the doubles.</span></div><div class="raised"><span class="author">Marlenis Fernandez</span><span>15:05 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>MF Matrix low weights, piece count raised to 9</div><span class="summary">Low weights led to a piece-count increase to 9, which then threw weight over, so maintenance retuned to spec.</span><span class="status">Resolved: machine dialed in and restarted at 16:34.</span></div><div class="raised"><span class="author">Shane Olsen</span><span>16:22 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="spray-can"></i><h3>Sanitation</h3><span class="sec-count">3</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap error">HIGH</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 2 C7 belt signed off clean but still dirty</div><span class="summary">The C7 belt was signed off as cleaned Monday 12/7 at 14:50 but was visibly dirty on 12/10, which is a sign-off integrity gap.</span><span class="status">Belt being recleaned; the earlier sign-off has not been investigated.</span></div><div class="raised"><span class="author">Joseph Scott</span><span>04:14 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 2 standards walk findings</div><span class="summary">Findings included dirty bark-breaker roller, dirty trays and zip ties, unbagged filters, a leaking hose with standing water, bolts stored in a glove, a trash bag on the floor by the check weigher, and improperly stored vacuums.</span><span class="status">Roller was cleaned and vacuums reorganized; other items not confirmed closed, and the leak was called condensation.</span></div><div class="raised"><span class="author">Kathleen Gilbert</span><span>07:36 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Tablet left on conveyor, spotted by customer</div><span class="summary">A tablet was left on the conveyor and the customer, not our team, spotted it.</span><span class="status">Tablet placed where standards belong; no corrective action recorded.</span></div><div class="raised"><span class="author">Ashlee Davis</span><span>11:17 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="triangle-alert"></i><h3>Allergen</h3><span class="sec-count">2</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Sollich 2 allergen filter shortage (wheat vs wheat+egg)</div><span class="summary">Sol 2 had no allergen-coded wheat+egg filters and asked whether wheat-only filters could be used while Sol 3 was using the wheat+egg ones.</span><span class="status">Open: maintenance has no new filters and no decision on which filters ran is recorded.</span></div><div class="raised"><span class="author">Joseph Scott</span><span>06:17 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Wheat allergens stored above non-allergen</div><span class="summary">Wheat-containing material was found stored above non-allergen items.</span><span class="status">Flagged to Tiffanee Taylor; correction not confirmed in chat.</span></div><div class="raised"><span class="author">Ashlee Davis</span><span>07:36 MT</span></div></div></section>
+
+  <div class="opportunities-eyebrow">Opportunities — by plant</div><div class="opportunities-row"><div class="opp-box"><div class="eyebrow">L1</div><h4>L1 Caramel</h4><ul><li>Consider a QA spot-verification of high-risk pre-op sign-offs against actual equipment condition — based on the C7 belt signed off as cleaned Monday 14:50 but found dirty on Thursday.</li><li>Consider a second-person check of QA-issued best-by dates before they reach the line — based on the Sollich 2 pallet held after QA gave the wrong best-by date.</li><li>Consider setting check-weigher targets in even decimals ahead of changeover and raising the Ishida decimal limitation with the vendor — based on the MDLZ target 141.7 being forced to 141.8 during the weight hold.</li></ul></div><div class="opp-box"><div class="eyebrow">L2</div><h4>L2 Moulding</h4><ul><li>Consider a post-maintenance reassembly sign-off before loading molds into coolers — based on the ML2 cooler jam, where a part was found on the floor and later confirmed never installed.</li><li>Consider restricting adhesive tape use near FFS forming parts or adding a tape-removal check at changeovers — based on tape stuck inside the shoulder and on the tweezers.</li><li>Consider adding a both-sides coder check at ML3 pack startup and after any print-head work — based on the side that stopped printing lot and best-by on ML3.</li></ul></div><div class="opp-box"><div class="eyebrow">L3</div><h4>L3 Chocolate</h4><ul><li>Consider a two-person verification of lot and best-by on every MF Matrix lot change — based on the wrong-date line stop and the 11/29 vs 11/19/2027 mismatch on lot 26323.</li><li>Consider scheduling capture tests at supersack changeovers so production does not skip them — based on ML1 finishing a supersack without a production-side capture test.</li></ul></div></div>
+
+  <p style="font-size: 7.5pt; color: var(--fg-3); margin-top: 18pt;">
+    Production briefing for the same day:
+    <a class="archive-link" href="2026-12-10.html">reports/2026-12-10.html</a> ·
+    <a class="archive-link" href="../index.html">Archive of past briefings</a>
+  </p>
+
+  <div class="sheet-footer">
+    <span class="doc">FSQA briefing · 2026-12-10</span>
+    <span class="page-no">Page 1 of 1</span>
+  </div>
+</section>
+
+</div>
+<script>if (window.lucide) window.lucide.createIcons();</script>
+</body>
+</html>

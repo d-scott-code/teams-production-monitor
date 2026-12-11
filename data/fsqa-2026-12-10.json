@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-10",
+  "headline": {
+    "eyebrow": "FM event",
+    "text": "L2 ML2 cooler: a black part that was *never reinstalled* ended up on the floor, 8 rails bent, and no product hold is recorded."
+  },
+  "summary": "Two active holds at L1: MDLZ weight (11:18-11:42) and one pallet with the wrong best-by date. L1 also has a C7 belt signed off as clean but found dirty, and the L2 ML2 cooler incident is open with no product disposition stated.",
+  "holds": [
+    {
+      "plant": "L1",
+      "title": "MDLZ product on hold for weight, 11:18-11:42",
+      "summary": "Product run 11:18-11:42 was held for weight and must be rerun today; 3 LPNs were flagged to pass back through the check weigher.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Kathleen Gilbert",
+        "time_utc": "2026-12-10T19:35:39.464Z"
+      },
+      "status": "On hold pending recheck; no release or completed re-pass of the 3 LPNs is confirmed in chat."
+    },
+    {
+      "plant": "L1",
+      "title": "Pallet held for wrong best-by date from QA",
+      "summary": "One pallet on Sollich 2 was set aside after production received the wrong best-by date from QA.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Dakota Adair",
+        "time_utc": "2026-12-10T23:20:16.171Z"
+      },
+      "status": "Set aside on hold; correct date and disposition (relabel or rework) not confirmed."
+    }
+  ],
+  "food_safety": [
+    {
+      "plant": "L2",
+      "title": "ML2 cooler: black part found on floor, mold jam, 8 rails bent",
+      "summary": "Operators heard a loud noise in the cooler (19:03), found a black piece on the floor and a mold jam, and the part was reported as never installed; molds on the affected rails were pulled by hand and the cooler emptied.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Gustavo Rodas",
+        "time_utc": "2026-12-11T02:03:12.182Z"
+      },
+      "status": "Cooler empty and maintenance replacing rails (spares borrowed from L3); disposition of product on the affected molds and the missing-part cause are not stated."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 enrober belt damage and decorator drop",
+      "summary": "The enrober belt kept stopping from chocolate buildup and was to be inspected for damage; the decorator later fell and the wire mesh was left hanging over a belt already damaged once today.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Karla Uribe",
+        "time_utc": "2026-12-10T17:27:31.899Z"
+      },
+      "status": "Maintenance says the belt will be replaced; no record of inspecting product made during the damage."
+    },
+    {
+      "plant": "L1",
+      "title": "Wood pieces on pallet of pouch boxes",
+      "summary": "QA found wood pieces on a pallet of pouch boxes and asked that pallets be cleaned before moving to the line.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Ashlee Davis",
+        "time_utc": "2026-12-10T18:18:55.425Z"
+      },
+      "status": "Flagged to line leads; no confirmation that the pallet was cleaned or other pallets checked."
+    },
+    {
+      "plant": "L1",
+      "title": "Ishida check weigher rounds MDLZ target 141.7 to 141.8",
+      "summary": "The check weigher cannot accept odd-decimal targets and changes 141.7 to 141.8, which affects the high/low limits for the MDLZ weight fix.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Troy Baxter",
+        "time_utc": "2026-12-10T20:01:49.842Z"
+      },
+      "status": "Open; Troy will email vendor support but says no fix today, and it is unclear what target is now loaded."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 Russell Finex pin broke, later stopped purging",
+      "summary": "A pin broke on the Russell Finex sieve (13:17), and at 22:47 the sieve had not purged for 30 minutes; the broken pin's recovery is not mentioned.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Karla Uribe",
+        "time_utc": "2026-12-10T20:17:11.544Z"
+      },
+      "status": "Sieve cleaned and reassembled at 14:39; the non-purging at 22:47 has no recorded resolution."
+    },
+    {
+      "plant": "L2",
+      "title": "Tape stuck inside FFS forming shoulder",
+      "summary": "Tape got stuck inside the shoulder with product and tape inside, so the shoulder was taken apart for cleaning; an earlier message noted adhesive tape stuck to tweezers.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Fernando Flores",
+        "time_utc": "2026-12-10T22:45:59.361Z"
+      },
+      "status": "Disassembly and cleaning under way; no record of inspecting or holding pouches run before the find."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 C7 infeed belt torn at Cavanna",
+      "summary": "A failed bearing shifted the C7 belt and tore it (22:18), a possible fragment source in the food path.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-11T05:18:13.836Z"
+      },
+      "status": "Resolved on shift: bearing and belt replaced, and the replacement passed visual and ATP; product run before the tear was not discussed."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 capture test skipped by production",
+      "summary": "Production did not want to stop for a capture test before finishing a supersack, so no production-side test was recorded (22:58).",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Nathan Gevenois",
+        "time_utc": "2026-12-11T05:58:27.001Z"
+      },
+      "status": "Resolved: the QA-side capture test was completed within specification at 23:19."
+    },
+    {
+      "plant": "L1",
+      "title": "X-ray clock reading one hour fast",
+      "summary": "The X-ray time was reading an hour fast, which can misalign reject and check records.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Jorel Gourdin",
+        "time_utc": "2026-12-10T18:37:07.157Z"
+      },
+      "status": "Troy Baxter acknowledged; completion not confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "Truffle line loose and broken wires removed",
+      "summary": "Loose and broken wires were found and removed from the Truffle line area before run.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Daniel McCarty",
+        "time_utc": "2026-12-11T05:04:59.454Z"
+      },
+      "status": "Resolved: area declared ready to run."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L1",
+      "title": "Sollich 2 cookie bark: no posted standards, paperwork missing",
+      "summary": "Product standards for Mandel's cookie bark were not posted, and the cookie manufacturing paper for a loaded pallet could not be found.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-10T14:28:33.52Z"
+      },
+      "status": "Visual standards are now in the spec; the missing cookie paper is not confirmed found."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 pouch-check compliance gaps",
+      "summary": "QA reminded the line that hourly pouch checks must continue (logged as line down) and be pulled after the X-ray, and that net-content weights go on the small scale, not the check weigher.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Charity Young",
+        "time_utc": "2026-12-10T16:32:56.152Z"
+      },
+      "status": "Reminders issued twice (09:32 and 20:42); compliance not confirmed."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 batch discarded for high water activity",
+      "summary": "A batch tested outside the water activity range and was discarded; adding water to correct it was ruled out because it would raise aw further.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Claudio Tovar",
+        "time_utc": "2026-12-10T15:04:46.476Z"
+      },
+      "status": "Resolved: batch discarded on the floor's and QA's agreement."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 pack: one side not printing lot and BB",
+      "summary": "One side was not printing lot and best-by (23:02), and Zack Kurtz was asked to fix it urgently.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Victor Mejia",
+        "time_utc": "2026-12-11T06:02:21.574Z"
+      },
+      "status": "Fixed per Victor Mejia by 23:16; boxes judged good, but whether unmarked boxes were isolated is not stated."
+    },
+    {
+      "plant": "L3",
+      "title": "MF Matrix date-code errors",
+      "summary": "A wrong date printed on pouches stopped the line for 38 minutes, and lot 26323 was logged with date 11/29/2027 but later verified as 11/19/2027.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Phillip Perez",
+        "time_utc": "2026-12-10T08:36:42.432Z"
+      },
+      "status": "Open: confirm which date is correct and whether any wrong-dated pouches left the line."
+    },
+    {
+      "plant": "L3",
+      "title": "MF Matrix pouches failing to seal at jaw 4",
+      "summary": "Pouches were not closing because the jaw at position 4 was no longer gripping.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Melissa Zavala",
+        "time_utc": "2026-12-11T03:08:08.266Z"
+      },
+      "status": "Maintenance adjusting; no record of checking or holding pouches made before the fix."
+    },
+    {
+      "plant": "L1",
+      "title": "Pallet wrap too tight, bending boxes",
+      "summary": "Over-tight pallet wrap bent boxes, and a new employee was the one wrapping.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Alfonsina Gil",
+        "time_utc": "2026-12-11T04:05:58.083Z"
+      },
+      "status": "Employee coached; replacement of bent boxes requested, not confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3: larger boxes arrived under same item number 40827",
+      "summary": "Two pallets of larger boxes arrived with the same item number as the current box and were said to be approved.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Delia Zambrano",
+        "time_utc": "2026-12-11T05:48:25.075Z"
+      },
+      "status": "Passed to next shift for awareness; approval record not seen."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 small tears on 1 in 10 molded parts",
+      "summary": "QA saw a small tear on the part in about 1 of every 10 molds and asked the team lead for an employee to remove defective parts.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Claudio Tovar",
+        "time_utc": "2026-12-10T20:53:19.562Z"
+      },
+      "status": "Manual sorting requested; no confirmation it started."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS pouch print not centered, doubles and triples after adjustment",
+      "summary": "Pouch image was off-center (15:05); a cut-mark adjustment centered the front but left a white line on the back and caused doubles and triples, so settings were reverted.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Marlenis Fernandez",
+        "time_utc": "2026-12-10T22:05:22.365Z"
+      },
+      "status": "QA later judged pouch, piece count and box within spec; seal bars cleaned after the doubles."
+    },
+    {
+      "plant": "L3",
+      "title": "MF Matrix low weights, piece count raised to 9",
+      "summary": "Low weights led to a piece-count increase to 9, which then threw weight over, so maintenance retuned to spec.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Shane Olsen",
+        "time_utc": "2026-12-10T23:22:47.592Z"
+      },
+      "status": "Resolved: machine dialed in and restarted at 16:34."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L1",
+      "title": "Sollich 2 C7 belt signed off clean but still dirty",
+      "summary": "The C7 belt was signed off as cleaned Monday 12/7 at 14:50 but was visibly dirty on 12/10, which is a sign-off integrity gap.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Joseph Scott",
+        "time_utc": "2026-12-10T11:14:15.154Z"
+      },
+      "status": "Belt being recleaned; the earlier sign-off has not been investigated."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 standards walk findings",
+      "summary": "Findings included dirty bark-breaker roller, dirty trays and zip ties, unbagged filters, a leaking hose with standing water, bolts stored in a glove, a trash bag on the floor by the check weigher, and improperly stored vacuums.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Kathleen Gilbert",
+        "time_utc": "2026-12-10T14:36:53.924Z"
+      },
+      "status": "Roller was cleaned and vacuums reorganized; other items not confirmed closed, and the leak was called condensation."
+    },
+    {
+      "plant": "L1",
+      "title": "Tablet left on conveyor, spotted by customer",
+      "summary": "A tablet was left on the conveyor and the customer, not our team, spotted it.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Ashlee Davis",
+        "time_utc": "2026-12-10T18:17:55.917Z"
+      },
+      "status": "Tablet placed where standards belong; no corrective action recorded."
+    }
+  ],
+  "allergen": [
+    {
+      "plant": "L1",
+      "title": "Sollich 2 allergen filter shortage (wheat vs wheat+egg)",
+      "summary": "Sol 2 had no allergen-coded wheat+egg filters and asked whether wheat-only filters could be used while Sol 3 was using the wheat+egg ones.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Joseph Scott",
+        "time_utc": "2026-12-10T13:17:06.27Z"
+      },
+      "status": "Open: maintenance has no new filters and no decision on which filters ran is recorded."
+    },
+    {
+      "plant": "L1",
+      "title": "Wheat allergens stored above non-allergen",
+      "summary": "Wheat-containing material was found stored above non-allergen items.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Ashlee Davis",
+        "time_utc": "2026-12-10T14:36:20.896Z"
+      },
+      "status": "Flagged to Tiffanee Taylor; correction not confirmed in chat."
+    }
+  ],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider a QA spot-verification of high-risk pre-op sign-offs against actual equipment condition \u2014 based on the C7 belt signed off as cleaned Monday 14:50 but found dirty on Thursday."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider a second-person check of QA-issued best-by dates before they reach the line \u2014 based on the Sollich 2 pallet held after QA gave the wrong best-by date."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider setting check-weigher targets in even decimals ahead of changeover and raising the Ishida decimal limitation with the vendor \u2014 based on the MDLZ target 141.7 being forced to 141.8 during the weight hold."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a post-maintenance reassembly sign-off before loading molds into coolers \u2014 based on the ML2 cooler jam, where a part was found on the floor and later confirmed never installed."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider restricting adhesive tape use near FFS forming parts or adding a tape-removal check at changeovers \u2014 based on tape stuck inside the shoulder and on the tweezers."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider adding a both-sides coder check at ML3 pack startup and after any print-head work \u2014 based on the side that stopped printing lot and best-by on ML3."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider a two-person verification of lot and best-by on every MF Matrix lot change \u2014 based on the wrong-date line stop and the 11/29 vs 11/19/2027 mismatch on lot 26323."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider scheduling capture tests at supersack changeovers so production does not skip them \u2014 based on ML1 finishing a supersack without a production-side capture test."
+    }
+  ]
+}
