@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-11",
+  "headline": {
+    "eyebrow": "Line down",
+    "text": "*3 lines* were stopped or faulting at close: L3 MF matrix arm #4 down since 21:52, L2 ML2 servo fault back at 22:34, and L1 Sollich 3 stopped depositing caramel at 22:22."
+  },
+  "per_plant_summary": {
+    "L1": "Sollich 1 finished the 24-pallet Canada order at 01:32 and moved to Mexico s'mores. Sollich 2 lost belt C6 from 07:49 until it restarted at 11:20 and finished its order at 17:08, while Sollich 3 reported 93-minute cooks on C1 and stopped depositing caramel at 22:22.",
+    "L2": "ML2 replaced 8 rails and loaded molds again at 03:03, then lost time to a servo fault that returned at 22:34 and ran out of warm caramel at 23:04. The sorter has not booted since 00:13 and ML3 is still being re-cleaned after failed QA checks.",
+    "L3": "ML1 ran the Hershey zero-sugar almond bar after Imperial installed the mold twist upgrade and new demolding cylinders at 07:07, but the right rotary valve clogged four times. MF matrix arm #4 stopped gripping bags at 14:52 and the machine was still down at 22:35 waiting on maintenance."
+  },
+  "notes": [
+    {
+      "plant": "L1",
+      "text": "Sollich 2 stopped the line at 17:08 with the order complete and starts a level 4 clean once materials are returned."
+    },
+    {
+      "plant": "L1",
+      "text": "Sollich 1 switches S'mores Mexico from pouch V1 to V2 on 12/11, and mixing both versions in one tray or pallet is approved."
+    },
+    {
+      "plant": "L1",
+      "text": "Katya Farnsworth asked teams to check the BOM before loading chocolate on small orders because we melted double the amount needed for MDLZ milk chocolate with drizzle, which risks creating barrels."
+    },
+    {
+      "plant": "L2",
+      "text": "FFS is changing over to snack size, and maintenance was about halfway done at 19:44."
+    },
+    {
+      "plant": "L2",
+      "text": "Panning and sorting will not run Saturday; we need 3,000 lbs panned on Monday."
+    },
+    {
+      "plant": "L2",
+      "text": "Monday Feastables run starts on EU One Shot caramel (item 21143) until on-hand inventory is gone, then switches to item 21203."
+    },
+    {
+      "plant": "L3",
+      "text": "ML1 started the level 2 weekend clean at 18:26, and the Sweco, metal detector belt, plate and rotary valve, long belt, demolder and hopper have passed visual and ATP."
+    },
+    {
+      "plant": "L3",
+      "text": "Hershey visit is next week, and the temper unit install on ML4 is planned for this weekend; the HER Gen2 cookie butter trial on ML4 is Tuesday 12/15 with materials already staged."
+    }
+  ],
+  "resolved": [
+    {
+      "plant": "L1",
+      "title": "Sollich 2 belt C6 not working",
+      "summary": "Belt C6 stopped at 07:49 and maintenance found a faulty overload protector to replace; the line was down until it restarted.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Victor Romero Sr.",
+        "time_utc": "2026-12-11T14:49:59.141Z"
+      },
+      "resolution": "Cleared at 11:20 \u2014 \"Sollich 2 started running at 11:20 AM\" (Victor Romero Sr.); a later C6 issue at 15:05 was reset and \"started working again\" with no accumulation."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 larger shipping boxes not QA-approved",
+      "summary": "QA said they had not approved the new, larger boxes that production had started using on the same item.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Angelica Perez",
+        "time_utc": "2026-12-11T06:43:32.243Z"
+      },
+      "resolution": "Charity Young allowed the new boxes once current boxes are used up with clear LPN segregation; the switch was made at 05:34 and the first LPN was posted at 06:37 (S3 Pack)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 MM5 pouches not opening",
+      "summary": "Pouch opening problems on MM5 were causing accumulation on the line.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-11T10:28:19.784Z"
+      },
+      "resolution": "Cleared by 03:28 \u2014 \"Some issues opening pouches on MM5, causing accumulation, maintenance fixed\" (Luis Falcon)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 return pump overpressure and frozen enrober pipe",
+      "summary": "The return pump faulted on high pressure and the pipe feeding the enrober froze, forcing a reheat and a high temper reading before restart.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-11T20:38:29.419Z"
+      },
+      "resolution": "Cleared at 15:45 \u2014 \"Temper is good. Line is running.\" (William Beattie)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 paused for lack of bins",
+      "summary": "The line paused at 20:28 to pass accumulation because we ran out of bins.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-12T03:28:45.878Z"
+      },
+      "resolution": "Cleared at 20:48 \u2014 \"Line running again\" (S3 Enrober)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 boxes on hold from batch problem",
+      "summary": "About 25 boxes (later counted as 40) were set aside for a batch problem and had to be reworked while running.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Joseph Scott",
+        "time_utc": "2026-12-11T08:43:58.429Z"
+      },
+      "resolution": "Cleared at 04:40 \u2014 \"40 boxes that were set aside due to a problem with the batch have been fixed; there is nothing on hold\" (Mary Montilla)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 4 chocolate caramel weights light",
+      "summary": "Chocolate caramels entering tunnel 2 ran light with many layers, and adjustments were made during the trial.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-11T16:27:07.741Z"
+      },
+      "resolution": "Cleared at 12:07 \u2014 \"All the necessary adjustments were made for this trial, and everything went very well\" (Marcos Jimenez)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 4 ATP tests ran out",
+      "summary": "QA had no ATP tests left for the weekend clean, which delayed testing on all L1 lines by about 30 minutes.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-12T04:48:29.111Z"
+      },
+      "resolution": "Cleared at 22:30 \u2014 \"We now have L2 available\" (Angelica Perez)."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 rails replaced and metal shavings cleaned",
+      "summary": "Maintenance fought stripped bolts to replace 8 rails, and QA found metal shavings that forced a rail clean and a dry run of the chain.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Gustavo Rodas",
+        "time_utc": "2026-12-11T07:12:40.138Z"
+      },
+      "resolution": "Cleared at 03:03 \u2014 \"QA has approved to load molds\" (Gustavo Rodas) after the 15-minute chain dry run."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 conveyor tracking and kick-offs",
+      "summary": "Chocolate had many kick-offs at the first cross conveyor and maintenance was tracking M270, the metal detector belt, belts and nose bars.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Gustavo Rodas",
+        "time_utc": "2026-12-11T11:56:20.079Z"
+      },
+      "resolution": "Cleared at 08:27 \u2014 \"Line is dialed in. We will begin depositing with caramel.\" (Alex Mendoza)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 Bosch and Cavanna startup faults",
+      "summary": "The Bosch threw an error on startup and a Cavanna sensor alarm (WSQ514) blocked the machine from starting.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 1 Flow-Wrap",
+        "time_utc": "2026-12-11T12:42:30.177Z"
+      },
+      "resolution": "Cleared at 06:32 \u2014 maintenance replaced the WSQ514 sensor, adjusted belts C5 and C7 and \"adjusted the fingers on the Bosch chain to ensure it functioned correctly\" (Molding Line 1 Flow-Wrap)."
+    },
+    {
+      "plant": "L3",
+      "title": "MF matrix loose gripper",
+      "summary": "One gripper was loose and maintenance was called to the line.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Phillip Perez",
+        "time_utc": "2026-12-11T08:32:25.907Z"
+      },
+      "resolution": "Cleared at 01:38 \u2014 \"okay we are fixed and back to running\" (Phillip Perez)."
+    },
+    {
+      "plant": "L3",
+      "title": "MF matrix late start, wrong program and blurry date print",
+      "summary": "The line started late on a 6.8 oz program while running 4 oz SRS, causing re-injected bags, and the dirty printer smeared the date.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "mfmatrix",
+        "time_utc": "2026-12-11T14:14:15.793Z"
+      },
+      "resolution": "Cleared at 07:33 \u2014 \"even though it had the 3-line program, it only marked 2; maintenance has already fixed the problem\" (mfmatrix)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 right rotary valve clogging repeatedly",
+      "summary": "The rotary valve stopped or clogged four times (07:58, 13:52, 15:04, 16:37), each time cleared within about 5 to 15 minutes.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-11T14:58:54.017Z"
+      },
+      "resolution": "Last clog cleared at 16:46 \u2014 \"It's fixed\" (Imperial); no further clogs reported before window close."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 supersack count mismatch",
+      "summary": "The whiteboard, NetSuite and physical inventory disagreed on completed supersacks (4.9 versus 5).",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Angel Lucero",
+        "time_utc": "2026-12-11T15:19:27.435Z"
+      },
+      "resolution": "Cleared at 11:59 \u2014 Fredy Montalvan confirmed 12 full supersacks and Grey Boscan updated the whiteboard to 8 remaining; systems \"match\" at 15:01 and 22:17."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 temper reading 0.6",
+      "summary": "A 0.6 temper reading forced an adjustment on the line.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-11T21:42:58.634Z"
+      },
+      "resolution": "Cleared at 14:58 \u2014 \"Temper is good now\" (Imperial)."
+    }
+  ],
+  "needs_attention": [
+    {
+      "plant": "L1",
+      "title": "Sollich 3 stopped depositing caramel",
+      "summary": "Sollich 3 stopped depositing caramel at 22:22 after cook times of 93 minutes on C1.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-12T05:22:46.436Z"
+      },
+      "status": "Last message at 22:22 reports the stop and no restart was posted by window close."
+    },
+    {
+      "plant": "L1",
+      "title": "Item 40401 shipping boxes short for Tuesday",
+      "summary": "We need 13,332 boxes for Tuesday and only 5,186 are available.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Jazmin Vazquez",
+        "time_utc": "2026-12-11T16:33:15.477Z"
+      },
+      "status": "Ethan Bean said at 11:07 more should arrive today and he is following up; no delivery confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 1 kitchen cook times slow",
+      "summary": "Kitchen 1 pot 1 took 55 minutes and pot 2 took 62 minutes to cook.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S1 Kitchen",
+        "time_utc": "2026-12-11T16:48:29.439Z"
+      },
+      "status": "Justin Garner said at 09:50 we will keep running and slow down if needed, with no fix reported."
+    },
+    {
+      "plant": "L1",
+      "title": "BEQ twist wrap shipment delayed to Tuesday",
+      "summary": "BEQ made a mistake on the twist wrap shipment (41273), which now arrives Tuesday and puts the schedule at risk.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Ethan Bean",
+        "time_utc": "2026-12-11T18:22:56.95Z"
+      },
+      "status": "Ethan Bean confirmed at 11:25 the schedule is at risk; no mitigation posted."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 1 craters and uneven bottom coverage",
+      "summary": "Visual inspection found pieces with craters, exposed areas and uneven chocolate on the bottom, possibly tied to a negative temper reading.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-11T21:20:37.788Z"
+      },
+      "status": "Operator was adjusting chocolate at 14:23 and further bottom-coverage verification was still needed; no confirmation of a fix."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 kitchen cook times too long",
+      "summary": "C1 cooked for 93 minutes and C2 for 40 minutes, and the kitchen expects a pause to wait for caramel.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-12T01:24:28.729Z"
+      },
+      "status": "Still open at 18:25; the line was later paused for bins and then stopped depositing at 22:22."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 big pieces found during reheat",
+      "summary": "Large pieces appeared during the reheat and no one has identified their source.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Karla Uribe",
+        "time_utc": "2026-12-11T21:32:44.872Z"
+      },
+      "status": "Katya Farnsworth asked \"Where did this came from?\" at 14:52 and no answer was posted."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 4 post-trial clean not finished",
+      "summary": "The Conbar upper elbow holds caramel mixed with chocolate and must be removed and cleaned on site because water does not flow through it.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Marcos Jimenez",
+        "time_utc": "2026-12-11T21:44:33.305Z"
+      },
+      "status": "At 21:48 the conbar tower, slitter, guillotine and THG belt had passed ATP but tunnel 1 was still being cleaned, with the rest awaiting ATP."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 1 metal detector belt product cannot be removed",
+      "summary": "The belt was cleaned in the level 2 clean, but product cannot be removed from that area because the equipment cannot be disassembled.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Elsie Mckay",
+        "time_utc": "2026-12-12T06:00:35.594Z"
+      },
+      "status": "Angelica Perez asked at 23:00 whether the plastic cover can be removed; no answer by window close."
+    },
+    {
+      "plant": "L2",
+      "title": "Sorter will not boot",
+      "summary": "Sorting is down because the sorter would not boot up.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-11T07:13:26.31Z"
+      },
+      "status": "Alan Todd asked Candon Watt for ideas at 04:15 and no fix was reported; sorting and panning are off Saturday."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 servo controller fault and sensor B19 downtime",
+      "summary": "Sensor B19 blow-offs and a servo controller fault kept stopping ML2, and the run was projected to finish around 23:00 to 23:30 after the downtime.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Fernando Flores",
+        "time_utc": "2026-12-11T21:53:08.005Z"
+      },
+      "status": "The line was running at 21:15 after maintenance powered it down, but Zack Kurtz reported the servo motor fault returned at 22:34 and Gustavo Rodas was troubleshooting."
+    },
+    {
+      "plant": "L2",
+      "title": "Item 21143 has 4 pallets on hold",
+      "summary": "Four pallets of item 21143 are in hold status and the plan is to mix them in with good product while running.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Luis Pino",
+        "time_utc": "2026-12-11T17:57:01.701Z"
+      },
+      "status": "Hervin Herrera said at 11:00 \"We will mix them and release them while they run with the good ones\"; no release or QA decision confirmed."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 flow-wrap stops on T134 sensor",
+      "summary": "ML2 FW had multiple stops caused by the T134 sensor.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "ML2 FW",
+        "time_utc": "2026-12-11T23:29:36.668Z"
+      },
+      "status": "Reported at 16:29 with no fix or follow-up posted."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 line re-clean not QA approved",
+      "summary": "We are recleaning from the mold turner to the depositor and shakers per QA, the demolder roller, belt and turning arm were dirty, and the nozzle plate was installed wet.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Mathew Draper",
+        "time_utc": "2026-12-12T03:12:49.448Z"
+      },
+      "status": "At 23:23 Victor Mejia said the demolding area is still yellow (cleaning in progress) and not QA approved, and power is still needed for programming plates and molds."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 out of warm caramel",
+      "summary": "The warming cabinet is empty and all remaining caramel is cold in the racking, so we will run out what we have.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Gustavo Rodas",
+        "time_utc": "2026-12-12T06:04:20.029Z"
+      },
+      "status": "Reported at 23:04 with no resupply or plan posted."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 curtain down at pallet entry",
+      "summary": "A curtain came down while a pallet of chocolate was brought in and needs replacing.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Gustavo Rodas",
+        "time_utc": "2026-12-11T11:45:01.644Z"
+      },
+      "status": "Gustavo Rodas asked Dave Ruff to have someone replace it at 04:45; no confirmation."
+    },
+    {
+      "plant": "L3",
+      "title": "MF matrix arm #4 not gripping bags",
+      "summary": "Arm #4 stopped picking up bags at 14:52 and maintenance pulled the part; the machine was later down again and 15-20 WIP boxes remain.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "mfmatrix",
+        "time_utc": "2026-12-11T21:52:18.945Z"
+      },
+      "status": "At 22:35 Shane Olsen said the machine is down and maintenance, busy elsewhere, said it would be a minute; WIP will finish once it is fixed."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 defective flow-wrap rolls",
+      "summary": "Rolls had glue in the wrong position or missing on the edge, giving open or poor seals, and some had an incorrect address print.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Grey Boscan",
+        "time_utc": "2026-12-11T15:32:46.12Z"
+      },
+      "status": "A good roll fixed the seals at 08:32 with no open-seal product packed, but at 13:37 more defective rolls were reported, a customer complaint is to be filed and Jenny Medina was asked to hold the rolls."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 Cavanna part found broken",
+      "summary": "A broken Cavanna part was found and the team asked whether a replacement is available.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 1 Flow-Wrap",
+        "time_utc": "2026-12-11T18:42:28.248Z"
+      },
+      "status": "Asked at 11:42 with no replacement confirmed; Kevin Del Valle asked for an operator to cover the flow wrap at 12:23."
+    },
+    {
+      "plant": "L3",
+      "title": "MF matrix SRS milk start waiting on case labels",
+      "summary": "The line was ready to start SRS milk but waited on case labels amid confusion over three jobs on first shift.",
+      "priority": "P2",
+      "category": "Other",
+      "first_raised": {
+        "author": "mfmatrix",
+        "time_utc": "2026-12-11T20:36:04.158Z"
+      },
+      "status": "At 13:45 labels were still being worked on and Itzel Chavez said Cesar was told the next product; no confirmation labels arrived."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 almond box too deep to reach",
+      "summary": "Operators can no longer reach the bottom of the almond box and asked what to do.",
+      "priority": "P3",
+      "category": "Safety",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-11T12:47:55.407Z"
+      },
+      "status": "Asked at 05:47 and no answer was posted."
+    },
+    {
+      "plant": "L3",
+      "title": "Wood with nails against curtain outside ML1",
+      "summary": "A piece of wood with nails was left on the rack against the curtain outside ML1 and can damage it.",
+      "priority": "P3",
+      "category": "Safety",
+      "first_raised": {
+        "author": "Kevin Del Valle",
+        "time_utc": "2026-12-11T21:56:59.281Z"
+      },
+      "status": "Teams were asked at 14:56 to dispose of wood properly; removal not confirmed."
+    }
+  ]
+}
