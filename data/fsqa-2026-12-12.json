@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-12",
+  "headline": {
+    "eyebrow": "Sanitation gap",
+    "text": "L2 had *two* cleaning verification failures \u2014 FFS line not cleared after York, and ML3 depositor installed wet and dirty."
+  },
+  "summary": "No formal food-safety holds, but L2 failed cleaning verification on FFS and ML3, and L3 found a cut C6 belt during ML1 teardown. L2 also lost scrap recording in QiSoft and had repeated FFS seal failures, with affected product pulled for rework.",
+  "holds": [
+    {
+      "plant": "L2",
+      "title": "FFS product pulled from line for rework",
+      "summary": "Claudio Tovar reported all affected product removed from the line for rework (06:41 MT) while the line was down for gusset holes not punching; quantity and lot not stated.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Claudio Tovar",
+        "time_utc": "2026-12-12T13:41:37.802Z"
+      },
+      "status": "Isolated for rework; no disposition posted by window close."
+    }
+  ],
+  "food_safety": [
+    {
+      "plant": "L3",
+      "title": "ML1 C6 belt cut; C2 and C1 reassembly errors",
+      "summary": "A large cut was found on the C6 belt during Level 2 disassembly, and C2's nose bar was installed upside down and C1's belt was fully loose, because third shift had not worked those belts.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Jose Vasquez",
+        "time_utc": "2026-12-12T06:34:08.315Z"
+      },
+      "status": "C6 belt replaced; Level 2 clean and post-op ATP reported passed (06:24 MT), but no confirmation that C2 and C1 were corrected or that missing belt fragments were ruled out."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L2",
+      "title": "FFS seal and gusset failures, repeated",
+      "summary": "Bags failed to seal at 02:51 MT, gusset holes stopped punching at 06:38 MT (incorrect seal bars installed), and bottom and left-side sealing failed at 16:48 and 17:26 MT, with doubles and triples causing blowoffs.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-12T09:51:29.671Z"
+      },
+      "status": "Line running at window close; blowoffs being counted on the board and doubles/triples checked every 30 minutes."
+    },
+    {
+      "plant": "L2",
+      "title": "QiSoft scrap form unavailable",
+      "summary": "Operators could not enter scrap in QiSoft because the correct scrap form was not loaded, with SafetyChain also not working at 09:08 MT, so scrap records may be missing or on paper.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "VFFS",
+        "time_utc": "2026-12-12T16:08:35.404Z"
+      },
+      "status": "Open at 14:15 MT \u2014 Robert Villarreal says scrap should be available but it is not showing; no launch date confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "SafetyChain login failures, intermittent",
+      "summary": "SafetyChain failed to log in around 03:42 MT, then worked on and off, while checks (pouch, pallet, metal detector, post-op) must be logged in both SafetyChain and QiSoft.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Nathan Gevenois",
+        "time_utc": "2026-12-12T10:42:21.986Z"
+      },
+      "status": "Working again at 04:35 MT but flagged as unstable at 05:22 MT; no root cause posted."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L1",
+      "title": "Sollich 1 metal detector belt under plastic cover",
+      "summary": "The metal detector belt was cleaned under Level 2, but product cannot be removed from the area without disassembly, and Angelica Perez asked whether the plastic cover can be removed.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Elsie Mckay",
+        "time_utc": "2026-12-12T06:00:35.594Z"
+      },
+      "status": "Open \u2014 no answer posted on cover removal or residue verification."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 Level 3 clean not passing QA",
+      "summary": "At 22:51 MT the demolder station, blue roller, belt and turning arm were still dirty, the mold warmer was rejected by QA, and the depositor nozzle plate was installed wet and dripping dirty water.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-12T05:51:58.244Z"
+      },
+      "status": "Re-cleaning, and nozzle plate pulled to dry and retest; shifts disagreed on Quick View accuracy, and no final QA sign-off posted."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS failed pre-op after York",
+      "summary": "QA failed the FFS pre-op inspection because the line was not cleared or cleaned when York finished, and a Level 1 clean was required before snack size started.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-12T08:24:17.173Z"
+      },
+      "status": "Line produced first case at 02:05 MT with lot number verified, but the Level 1 re-clean and QA pass were not explicitly confirmed in chat."
+    },
+    {
+      "plant": "L1",
+      "title": "ATP test supply ran out",
+      "summary": "L1 ran out of ATP tests at 22:21 MT and waited for QA to bring more from L2, delaying testing about 30 minutes across all lines.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Curt Willis",
+        "time_utc": "2026-12-12T05:21:01.958Z"
+      },
+      "status": "Resolved at 22:30 MT when L2 supply arrived."
+    }
+  ],
+  "allergen": [],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider setting a minimum on-hand ATP swab level, or a restock trigger, per plant \u2014 based on Sollich 4 running out and delaying testing about 30 minutes across all lines while L2 supplied more."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider defining in the Level 2 procedure how to verify the metal detector belt is clean under covers that cannot be removed \u2014 based on Sollich 1, where the belt was cleaned but product could not be removed from that area."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider requiring a signed line-clearance and pre-op sign-off at every product changeover before the line is staffed \u2014 based on FFS failing pre-op because the line was not cleared or cleaned after York."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a shift-handover check that Quick View status matches signed Quality and Production pre-start paperwork \u2014 based on ML3, where Quick View showed the same status across shifts while QA rejected the mold warmer and the depositor was installed wet."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider verifying that every QiSoft form (scrap included) is loaded and tested before a line moves to it, with a paper fallback \u2014 based on FFS being unable to record scrap during a day of seal failures and blowoffs."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider adding a reassembly check of belts, nose bars and tension to the Level 2 sign-off for ML1 \u2014 based on the cut C6 belt, C2 nose bar installed upside down, and loose C1 belt found at startup."
+    }
+  ]
+}
