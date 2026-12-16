@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-16",
+  "headline": {
+    "eyebrow": "Line down",
+    "text": "L3 ML1 hopper teardown ran *7 hours* (05:32 to 12:54), and no one has confirmed the line is running again."
+  },
+  "per_plant_summary": {
+    "L1": "S3 caramel C1 was contaminated with caustic at 02:12 and the line was running again by 05:11. S3 jars also ran 36-40 pieces against a 45 minimum, leaving 7 pallets and 1 partial on hold. S4 stopped at 18:59 for a separated THG belt and resumed around 19:20, but intermittent infeed stoppages were still being inspected at 06:51.",
+    "L2": "FFS stopped at 11:43 because on-hold product was loaded and was cleared to run again at 12:03. At 13:28 FFS was waiting on maintenance with no reason posted, and the metal detector had heavy blow-offs and heavy bins at 11:02. Changeover to CNC 3oz Case12 started at 07:20.",
+    "L3": "ML1 lost the morning to a hopper stirrer failure that became a full teardown and cleaning, and the lifter needed a new hydraulic hose before the hopper could go back on. ML4 ended the Hershey trial at 21:05, started up on Affogato at 09:30, then lost about 2 hours to back off plow faults between 10:46 and 13:19 and scrapped bad-bottom bars."
+  },
+  "notes": [
+    {
+      "plant": "L1",
+      "text": "FDA GMP audit was announced at 10:54 and cancelled at 11:26; the floor is still prepping for tomorrow's Hershey CEO tour."
+    },
+    {
+      "plant": "L1",
+      "text": "Rework R26-0693-2 completed with 360 cases (8 pallets) reprocessed and 0 defective; it is awaiting NetSuite release approval."
+    },
+    {
+      "plant": "L2",
+      "text": "VFFS first run needed only 769 cases (8.54 pallets) before changeover to CNC 3oz Case12; changeover started at 07:20."
+    },
+    {
+      "plant": "L2",
+      "text": "Panning had just over 1,300 lbs left at 07:02 before going down for a level 2 clean; Zack Kurtz reminded both teams about washroom and allergen contamination."
+    },
+    {
+      "plant": "L3",
+      "text": "The ML4 Hershey 62g Cookie Butter Creme trial stopped depositing at 21:05 with 70 cases (10,080 bars on the pallet) and 8,976 bars in WIP boxes; bars still coming off the line were scrapped."
+    },
+    {
+      "plant": "L3",
+      "text": "Hershey CEO tours tomorrow; pipework installs on ML4 should wait until after 17:00, and hand sanitizer stands are now on each line."
+    },
+    {
+      "plant": "L3",
+      "text": "The PTL signage was cut back to four critical instructions: authorization before adding chocolate, no remelting allergen chocolate, material verification, and door closed when not adding chocolate."
+    },
+    {
+      "plant": "L3",
+      "text": "ML4 ingredient storage tank 1 water circulation pump was replaced at 06:06."
+    }
+  ],
+  "resolved": [
+    {
+      "plant": "L1",
+      "title": "S4 stopped, blue THG belt separated",
+      "summary": "S4 stopped at 18:59 because the blue THG belt separated again; Curt Willis said to use the conveyor and equipment belt, not the OEM belt, with a visual check and ATP before install.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Conner Boyd",
+        "time_utc": "2026-12-16T01:59:39.916Z"
+      },
+      "resolution": "Cleared at 20:06 \u2014 \"Production resumed around 7:20pm.\" (William Beattie)"
+    },
+    {
+      "plant": "L1",
+      "title": "S3 C1 contaminated with caustic from C2 clean",
+      "summary": "After 4 caramel batches on C2, the caustic clean on C2 leaked into C1 at 170\u00b0F, so the C1 product was dropped to the reserve tank and drained to scrap barrels.",
+      "priority": "P1",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-16T09:12:12.356Z"
+      },
+      "resolution": "Cleared at 05:11 \u2014 \"Line is running right now\" (Luis Falcon); C1 and the reserve tank were cleaned and maintenance found the thermometer reading accurately, so the cause of the over-200\u00b0F reading is not identified."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 MacNut pallets held for cap sealer fault",
+      "summary": "The first 2 pallets of the MacNut order on 3rd shift went on hold because the cap sealer was not sealing jars.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Charity Young",
+        "time_utc": "2026-12-16T12:39:01.11Z"
+      },
+      "resolution": "Cleared at 13:08 \u2014 the sealer was fixed and the 2 pallets were run through sealer and x-ray and \"released to OK status this morning\" (Charity Young)."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 water activity high on repeat samples",
+      "summary": "Water activity read high on 3 consecutive samples; maintenance checked the exhaust, then steam traps.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Constanza Araya",
+        "time_utc": "2026-12-16T18:42:26.574Z"
+      },
+      "resolution": "Cleared at 13:45 \u2014 \"Last result, satisfactory\" (Mary Montilla)."
+    },
+    {
+      "plant": "L1",
+      "title": "S1 rework R26-688 wrong lot on case labels",
+      "summary": "Case labels carried lot 26309 while the pouches were lot 26302, affecting 600 cases (4 pallets).",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-16T20:41:13.57Z"
+      },
+      "resolution": "Cleared at 13:41 \u2014 \"All labels were corrected with the appropriate lot number (26302)\" with 0 defective cases and 0 waste (Ingrid Moreno Angarita); NetSuite release approval is still pending."
+    },
+    {
+      "plant": "L1",
+      "title": "Front office water bottle filler not working",
+      "summary": "Aubrey Howe asked for the filler by the front office bathrooms to be working by Thursday.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Aubrey Howe",
+        "time_utc": "2026-12-16T00:14:42.047Z"
+      },
+      "resolution": "Cleared at 18:07 \u2014 it had been unplugged; \"After plugging the cord back in the lights for the water bottle dispenser was on\" and \"It is working\" (William Lopez)."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 out of V2 labels",
+      "summary": "Warehouse had no V2 labels left but had V3, and the line needed to know whether V3 could be used.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-16T03:58:39.392Z"
+      },
+      "resolution": "Cleared at 21:01 \u2014 \"Yes, V3 labels can be used, but V2 and V3 versions must not be mixed\" (Angelica Perez); the spec is already updated to V3."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 jar piece count 44 on first-shift check",
+      "summary": "A first-shift pack check showed 44 pieces per jar against a 45 minimum.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "S3 Pack",
+        "time_utc": "2026-12-16T14:15:22.281Z"
+      },
+      "resolution": "Cleared by 08:35 (pack check: Weight 934, Pieces 45) and confirmed at 11:56 \u2014 \"We are now getting 45 pieces per jar.\" (S3 Enrober)"
+    },
+    {
+      "plant": "L1",
+      "title": "Tour-prep clutter at front of S3",
+      "summary": "Glycol, pipework cleaning supplies and pallets were left near the S3 enrober ahead of the tour.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-16T15:19:57.68Z"
+      },
+      "resolution": "Cleared at 11:37 \u2014 \"All areas in the front of S3 have been addressed.\" (S3 Enrober)"
+    },
+    {
+      "plant": "L1",
+      "title": "S3 line speed set to 55 instead of 62",
+      "summary": "The line speed was found at 55 against the work order standard of 62 with no communication explaining the change.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "S3 Enrober",
+        "time_utc": "2026-12-16T15:23:34.684Z"
+      },
+      "resolution": "Cleared at 08:23 \u2014 \"I set the speed back to 62.\" (S3 Enrober)"
+    },
+    {
+      "plant": "L1",
+      "title": "Curtain needed taping before tour",
+      "summary": "A curtain in the tour path needed to be taped.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-16T19:07:56.31Z"
+      },
+      "resolution": "Cleared at 12:58 \u2014 \"Curtain has been replaced and sign is back on.\" (William Lopez)"
+    },
+    {
+      "plant": "L2",
+      "title": "FFS stopped, on-hold product loaded",
+      "summary": "FFS was stopped at 11:43 because the operator used product that was on hold, and the product was pulled from the line for inspection.",
+      "priority": "P1",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Hervin Herrera",
+        "time_utc": "2026-12-16T18:43:51.988Z"
+      },
+      "resolution": "Cleared at 12:03 \u2014 \"The line has been cleared out to start running again\" (Hervin Herrera), about 20 minutes after the stop."
+    },
+    {
+      "plant": "L2",
+      "title": "VFFS stopped for blade cleaning",
+      "summary": "VFFS stopped at 02:08 for a blade cleaning.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "VFFS",
+        "time_utc": "2026-12-16T09:08:00.824Z"
+      },
+      "resolution": "Cleared at 02:16 \u2014 \"Clean machine and running\" (VFFS), 8 minutes after the stop."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 lifter hydraulic line busted",
+      "summary": "The lifter used to install the inclusion hopper had a busted hydraulic line and was unplugged and locked out; the new hose then leaked at the return line and the hopper was removed for access.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Nathan Ruiz",
+        "time_utc": "2026-12-16T14:32:02.312Z"
+      },
+      "resolution": "Cleared at 12:31 \u2014 \"No more leaks on the hopper lift and it's good to go now\" (Nathan Ruiz), about 5 hours after it was reported."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 cream viscosity high on tank 2",
+      "summary": "A viscosity retest on tank 2 was still high with the sample temperature too low, so the team resampled directly from the tank.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-15T22:04:15.438Z"
+      },
+      "resolution": "Cleared at 15:33 \u2014 a new viscosity test gave \"a favorable result\" (Lorena Abreu) and \"Hershey is ok with this result.\" (Jorel Gourdin)"
+    },
+    {
+      "plant": "L3",
+      "title": "Almond on ML1 PTL filter basket",
+      "summary": "Almond was found on the PTL filter basket at 22:51, so the basket was pulled for washing and the Sweco screen was cleaned.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Raoul Lubain",
+        "time_utc": "2026-12-16T05:51:38.927Z"
+      },
+      "resolution": "Cleared at 06:57 \u2014 \"The PTL filter basket has been washed and installed\" (Imperial); the filter and Sweco screen \"passed off ATP\" and Mirella Mamani's visual check found no almond."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 startup delayed, WDS full of chocolate",
+      "summary": "WDS was still full of chocolate with 6 pallets of scrap on the line at 23:00, so the line could not start at the morning goal of 08:30.",
+      "priority": "P2",
+      "category": "Other",
+      "first_raised": {
+        "author": "Tyson Fausett",
+        "time_utc": "2026-12-16T06:00:04.847Z"
+      },
+      "resolution": "Cleared at 09:30 \u2014 \"9:30-Depositing on depositor #1\" and \"Level 2 clean is completed.\" (Itzel Chavez)"
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 depositor 1 false drip pan sensor",
+      "summary": "Depositor 1 read the drip pan as inserted when it was not, blocking depositing at 09:26.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Itzel Chavez",
+        "time_utc": "2026-12-16T16:26:27.165Z"
+      },
+      "resolution": "Cleared at 09:30 \u2014 \"9:30-Depositing on depositor #1\"; Itzel Chavez confirmed \"it was a sensor issue.\""
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 ingredient tank 1 assembled incorrectly",
+      "summary": "Tank 1 was assembled incorrectly after the clean and the line paused at 09:51 for maintenance.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Itzel Chavez",
+        "time_utc": "2026-12-16T16:37:13.01Z"
+      },
+      "resolution": "Cleared at 10:02 \u2014 \"Line is running\" (Itzel Chavez), about 11 minutes after the pause."
+    }
+  ],
+  "needs_attention": [
+    {
+      "plant": "L1",
+      "title": "S3 jars out of piece count, 7 pallets on hold",
+      "summary": "Jars ran 36-40 pieces against a 45 minimum because caramel, nut and chocolate weights drifted high after about 18:00 while QiSoft still showed green; 7 pallets and 1 partial in packaging were put on hold.",
+      "priority": "P1",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Angelica Perez",
+        "time_utc": "2026-12-16T04:49:57.759Z"
+      },
+      "status": "Six jars counted 45 pieces at 00:01 and current product is not hold product, but no one has posted a disposition for the held pallets."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 missing bolt or nut damaged product",
+      "summary": "The line paused at 22:34 to find or replace a missing bolt or nut that had begun damaging product, so a foreign-material check matters.",
+      "priority": "P1",
+      "category": "Quality",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-16T05:34:31.993Z"
+      },
+      "status": "Maintenance replaced the bolt or nut and the line was ready to resume at 23:02, but Angelica Perez's 23:12 question \"Did the bolt/nut appear?\" went unanswered."
+    },
+    {
+      "plant": "L1",
+      "title": "S4 infeed belt intermittent stoppages",
+      "summary": "S4 had intermittent stoppages at the infeed belt, and caramel was being removed from the end of Tunnel 1 while maintenance inspected.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-16T13:51:58.728Z"
+      },
+      "status": "Maintenance was inspecting at 06:51 and caramel was sent to the conbar at 07:45; no root cause or fix is posted."
+    },
+    {
+      "plant": "L1",
+      "title": "S2 end-of-run shutdown left undone",
+      "summary": "EEs left MM printers on and the end-of-run checklist undone, with everything left in the pack area.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-16T14:30:47.976Z"
+      },
+      "status": "Joseph Scott was asked at 07:30 to coach his EEs; no reply is posted."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 cooling tunnel 1 water table left on",
+      "summary": "The water table for cooling tunnel 1 was on while running nuts, which is not allowed.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "S3 Enrober",
+        "time_utc": "2026-12-16T15:00:02.372Z"
+      },
+      "status": "Asked Luis Falcon at 08:00 who turned it on; no reply is posted."
+    },
+    {
+      "plant": "L1",
+      "title": "Coconut cashews 31,123 short of 60,096",
+      "summary": "Item 10311 stock is 31,123 against 60,096 needed for the run starting Friday.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Jazmin Vazquez",
+        "time_utc": "2026-12-16T19:03:05.309Z"
+      },
+      "status": "Kirk Nickel expects another 31-32k lbs tomorrow and 10-15k lbs next Tuesday; nothing has arrived yet."
+    },
+    {
+      "plant": "L1",
+      "title": "Warehouse and door cleanliness gaps before tour",
+      "summary": "Curt Willis saw many warehouse improvement areas, the maintenance door needs paint, and a seam needs re-caulking before the Hershey tour.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Curt Willis",
+        "time_utc": "2026-12-16T19:26:52.127Z"
+      },
+      "status": "Curt Willis plans another walk after shift change; no one has confirmed the paint (14:04) or caulk (14:26) requests."
+    },
+    {
+      "plant": "L1",
+      "title": "S1 rework R26-743 half complete",
+      "summary": "Rework of 72,288 pieces (lot 26338) covers 2 pallets, and only LPN R515312 (36,144) is done because the other is still in Springville.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-16T20:59:10.7Z"
+      },
+      "status": "Documentation stays open at 13:59 until LPN R504249 arrives and is reworked."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS metal detector blow-offs and heavy bins",
+      "summary": "The metal detector had a lot of blow-offs and heavy bins on FFS, which will eat capacity if it continues.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Jeffrey Barney",
+        "time_utc": "2026-12-16T18:02:57.945Z"
+      },
+      "status": "Maintenance was monitoring as of 11:02; no cause or fix is posted."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS waiting on maintenance, reason not posted",
+      "summary": "VFFS reported at 13:28 that it was waiting for maintenance without saying what failed.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "VFFS",
+        "time_utc": "2026-12-16T20:28:02.568Z"
+      },
+      "status": "Zack Kurtz asked \"Why?\" at 13:50 and no reply or fix is posted."
+    },
+    {
+      "plant": "L2",
+      "title": "WIP chocolate issue with no source pallet",
+      "summary": "Rose Smuin asked which shift ran WIP with reported issues, but Zack Kurtz cannot verify which pallet the chocolate pieces came from.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Rose Smuin",
+        "time_utc": "2026-12-16T01:45:43.704Z"
+      },
+      "status": "Zack Kurtz held back his photos at 23:30, and Rose Smuin will brief shift managers; the source is still unknown."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS printer roll problem",
+      "summary": "Mathew Draper reported a printer roll problem on FFS at 20:45.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Mathew Draper",
+        "time_utc": "2026-12-16T03:45:22.915Z"
+      },
+      "status": "Last message at 20:45 was \"Changing it out\"; completion is not confirmed."
+    },
+    {
+      "plant": "L2",
+      "title": "Item in grinding area needs to move inside the room",
+      "summary": "Zack Kurtz asked Dave at 22:56 to move an item into the grinding room.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-16T05:56:09.298Z"
+      },
+      "status": "No reply is posted."
+    },
+    {
+      "plant": "L2",
+      "title": "Slip sheet 40820 not found in inventory",
+      "summary": "Hershey slip sheet 40820 (430 on the record, LPN R503206) was not found during a general inventory and is staged to WO40598.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Daniel Ross",
+        "time_utc": "2026-12-16T06:14:43.542Z"
+      },
+      "status": "No follow-up is posted on locating the 430 sheets."
+    },
+    {
+      "plant": "L2",
+      "title": "Post load 9278-8 delivery moved to Friday",
+      "summary": "Receiving saw the delivery appointment for post load 9278-8 as cancelled, but Andrew Lawrence says -8 and -9 both deliver Friday.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Martin Carlos",
+        "time_utc": "2026-12-16T17:12:18.686Z"
+      },
+      "status": "Andrew Lawrence was reaching out to M2 at 10:18; no confirmation is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 hopper stirrer failure and teardown",
+      "summary": "The left hopper stirrer stopped turning, the plate leaked and the gasket was displaced, so the hopper was removed, which exposed hardened chocolate in the mixer auger and heavy buildup that all had to be cleaned.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-16T05:03:33.883Z"
+      },
+      "status": "Hopper was reassembled and the capture test began at 12:54; Imperial posted capture test results at 14:44 but the message has no readable text, and no one has said the line is running."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 back off plow faults and bad bottoms",
+      "summary": "The back off plow threw a pressure alarm and took the line down at 10:46, and a servo fault, a bin not heating and bars with bad bottoms followed.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Itzel Chavez",
+        "time_utc": "2026-12-16T17:46:31.002Z"
+      },
+      "status": "Running again at 13:19 after a servo/MLC reset at 11:43 and another maintenance pause at 13:12, but bad-bottom bars are still being scrapped and the bin heating fix is not confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 trial: nozzles depositing inconsistent cream weight",
+      "summary": "Not all depositor 2 nozzles gave consistent cream weight, so a recipe skipping depositor 3 was created.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Ray Garcia",
+        "time_utc": "2026-12-15T21:54:59.103Z"
+      },
+      "status": "The inspection of why nozzles were not depositing was assigned for the depositor pull; no result is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 trial best-by date code not matching Hershey protocol",
+      "summary": "The best-by date code on trial packaging did not match Hershey protocol, and caddies will not show the laser print.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Angel Cabrera",
+        "time_utc": "2026-12-16T01:02:33.69Z"
+      },
+      "status": "Angel Cabrera said at 18:02 they would post once it matches the protocol; no confirmation is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 trial pallets lack LPN labels, system down",
+      "summary": "No system is available to create trial labels, adjust inventory or label returns, so returns were left in the warehouse.",
+      "priority": "P2",
+      "category": "Other",
+      "first_raised": {
+        "author": "Fredy Montalvan",
+        "time_utc": "2026-12-16T05:33:32.65Z"
+      },
+      "status": "Still waiting on IT as of 07:59, and no fix is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 damaged molds and mold loading holders",
+      "summary": "Mold loading holders had issues at 11:46 and many molds were damaged by the start/stops.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Itzel Chavez",
+        "time_utc": "2026-12-16T18:46:53.644Z"
+      },
+      "status": "Frank had a mold out and was putting it back in for another round at 12:43; no confirmation it is fixed."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 white spots from cream dripping into empty molds",
+      "summary": "Some bars have white spots, confirmed as cream dripping into empty molds when the line stops, and are being pulled from the line.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Isis Oses",
+        "time_utc": "2026-12-16T20:36:00.968Z"
+      },
+      "status": "Bars are removed by hand; organoleptic testing was acceptable at 13:36 and there is no fix for the dripping."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 trial ran short of caddies and master shippers",
+      "summary": "Caddies and master shippers ran out, so wrapped bars went into master shippers without caddies and then into WIP boxes.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Marcos Montano",
+        "time_utc": "2026-12-16T02:52:59.781Z"
+      },
+      "status": "Depositing stopped at 21:05 and bars went into 60 WIP boxes; no resupply is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 two centerlines out of spec",
+      "summary": "Two centerlines were reported out of spec at 22:01, and \"two off the centerlines\" was posted again at 13:29.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-16T05:01:00.966Z"
+      },
+      "status": "No follow-up identifies the settings or confirms a correction; the 14:40 all-clear covers Bosch centerlines only."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 temper unit 2 not put into reheat",
+      "summary": "Temper unit 2 was not put into reheat after the run.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Tyson Fausett",
+        "time_utc": "2026-12-16T07:56:35.32Z"
+      },
+      "status": "No reply from Shane Olsen or Marcos Montano is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 ingredient storage tank 2 leaking",
+      "summary": "Ingredient storage tank 2 has a leak that the team is aware of.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-16T20:05:40.404Z"
+      },
+      "status": "Itzel Chavez answered \"Yes\" at 13:11 to fixing it at the next opportunity; no date is set."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 brabender needs cleaning before it runs",
+      "summary": "Preston Tregaskis does not want the brabender dirty on the line and asked for the cleaning plan.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-16T20:11:19.112Z"
+      },
+      "status": "No cleaning plan is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "Safety station fell, needs Gorilla tape",
+      "summary": "The safety station fell off its mount at 13:32 and needs Gorilla tape to be secured.",
+      "priority": "P3",
+      "category": "Safety",
+      "first_raised": {
+        "author": "Marcos Montano",
+        "time_utc": "2026-12-16T20:32:57.656Z"
+      },
+      "status": "Shawn Jewkes said \"We have gorilla tape\" at 13:33; reinstallation is not confirmed."
+    }
+  ]
+}
