@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSQA briefing — 2026-12-17 · CandyCo</title>
+<link rel="stylesheet" href="../assets/design-system/colors_and_type.css">
+<link rel="stylesheet" href="../assets/design-system/report-template/report.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+/* All cards are neutral — meaning lives in the data, not the chrome.
+   No top/left accent stripes per the CandyCo design system. */
+
+/* ---------- FSQA cover band (logo lockup at 42px) ---------- */
+.fsqa-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 16pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 10pt; margin-bottom: 12pt;
+}
+.fsqa-head h1 {
+  font-family: var(--font-display);
+  font-size: 22pt;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--fg-1);
+}
+.fsqa-head .sub {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em;
+  margin: 4pt 0 0 0;
+  text-transform: uppercase;
+}
+.fsqa-head .meta {
+  text-align: right;
+  font-size: 8.5pt; color: var(--fg-2);
+  line-height: 1.4;
+}
+.fsqa-head .meta img {
+  height: 42px; width: auto; display: block;
+  margin: -2px 0 4pt auto;
+}
+
+/* ---------- Summary block ---------- */
+.fsqa-summary {
+  font-family: var(--font-serif);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: var(--fg-1);
+  margin: 0 0 14pt 0;
+  text-wrap: pretty;
+}
+
+/* ---------- Stats strip ---------- */
+.fsqa-stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8pt;
+  margin: 0 0 14pt 0;
+}
+.fsqa-stats .stat {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8pt 10pt;
+  text-align: left;
+}
+.fsqa-stats .stat .eyebrow {
+  font-size: 7pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.fsqa-stats .stat .num {
+  font-family: var(--font-display);
+  font-size: 18pt; line-height: 1;
+  color: var(--fg-1);
+  font-variant-numeric: tabular-nums;
+  margin-top: 2pt;
+}
+
+/* ---------- Section blocks ---------- */
+.fsqa-section {
+  margin: 16pt 0 12pt 0;
+  page-break-inside: avoid;
+}
+.fsqa-section .sec-head {
+  display: flex; align-items: center; gap: 6pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 4pt; margin-bottom: 6pt;
+}
+.fsqa-section .sec-head h3 {
+  font-size: 10.5pt; font-weight: 700;
+  margin: 0; color: var(--fg-1);
+}
+.fsqa-section .sec-head .sec-icon {
+  width: 14px; height: 14px; color: var(--fg-2);
+}
+.fsqa-section .sec-head .sec-count {
+  margin-left: auto;
+  font-size: 8pt; color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Entry rows ---------- */
+.fsqa-entry {
+  display: grid;
+  grid-template-columns: 26pt 1fr auto;
+  gap: 8pt;
+  align-items: start;
+  padding: 6pt 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.fsqa-entry:last-child { border-bottom: 0; }
+.fsqa-entry .sev-col { text-align: center; padding-top: 1pt; }
+.fsqa-entry .body { min-width: 0; }
+.fsqa-entry .title-line {
+  font-weight: 600; color: var(--fg-1);
+  font-size: 9.5pt; line-height: 1.3;
+}
+.fsqa-entry .plant-tag {
+  display: inline-block;
+  font-size: 7pt; font-weight: 700;
+  color: var(--fg-2);
+  background: var(--shadow-grey-50);
+  border-radius: var(--radius-sm);
+  padding: 1pt 6pt;
+  margin-right: 6pt;
+  vertical-align: 1pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.fsqa-entry .summary {
+  display: block; font-size: 8.5pt; color: var(--fg-2);
+  margin-top: 2pt; line-height: 1.35;
+  text-wrap: pretty;
+}
+.fsqa-entry .status {
+  display: block;
+  font-family: var(--font-serif); font-style: italic;
+  font-size: 8pt; color: var(--fg-2);
+  margin-top: 3pt; line-height: 1.4;
+  text-wrap: pretty;
+}
+.fsqa-entry .status::before {
+  content: "→ "; font-style: normal; color: var(--fg-3);
+}
+.fsqa-entry .raised {
+  font-size: 7.5pt; color: var(--fg-3);
+  text-align: right; white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+.fsqa-entry .raised .author { color: var(--fg-2); font-weight: 600; display: block; }
+
+/* ---------- Empty state ---------- */
+.fsqa-section .empty {
+  padding: 6pt 0 4pt 0;
+  font-style: italic; font-size: 9pt;
+  color: var(--fg-3);
+}
+
+/* ---------- Opportunities (per-plant boxes — neutral cards) ---------- */
+.opportunities-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10pt;
+  margin: 18pt 0 12pt 0;
+  page-break-inside: avoid;
+}
+.opp-box {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 9pt 11pt 10pt 11pt;
+}
+.opp-box .eyebrow {
+  font-size: 7pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  margin-bottom: 4pt;
+}
+.opp-box h4 {
+  font-size: 9.5pt; font-weight: 700;
+  margin: 0 0 5pt 0; color: var(--fg-1);
+}
+.opp-box ul { margin: 0; padding-left: 12pt; }
+.opp-box li {
+  font-size: 8.5pt; line-height: 1.4;
+  color: var(--fg-1);
+  padding: 2pt 0;
+  text-wrap: pretty;
+}
+.opp-box .empty {
+  font-style: italic; font-size: 8.5pt;
+  color: var(--fg-3); margin: 0;
+}
+.opportunities-eyebrow {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  margin: 18pt 0 2pt 0;
+}
+
+/* ---------- Misc ---------- */
+.archive-link { color: var(--steel-blue); }
+.section-label { margin-top: 14pt; }
+</style>
+</head>
+<body>
+<div class="doc-frame">
+
+<section class="sheet">
+  <div class="fsqa-head">
+    <div>
+      <h1>FSQA briefing</h1>
+      <div class="sub">Food safety · Quality · Sanitation · Allergen</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 17, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <div class="meta-strip">
+    <div class="item"><div class="eyebrow">Window</div><div class="v">Dec 16 11:26 MT → Dec 17 11:26 MT</div></div>
+    <div class="item"><div class="eyebrow">Plants in scope</div><div class="v">L1 · L2 · L3</div></div>
+    <div class="item"><div class="eyebrow">Audience</div><div class="v">FSQA Manager</div></div>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">Missing tool</div>
+    <p class="headline">L2 ML3 shadow-board tool <span class="accent">#13</span> has been unaccounted for across 3 shifts with no recovery reported, and the line has kept running.</p>
+  </div>
+
+  <p class="fsqa-summary">Open items: the missing ML3 tool at L2, and L1 dishwash areas 2-4 closed after sanitizer and soap concentration failures, with area 1 switched from non-allergen to nuts. L1 also has 3 reworks and 2 nut-related holds awaiting disposition. The rest of the day is mostly customer-tour housekeeping findings.</p>
+
+  <div class="fsqa-stats"><div class="stat"><div class="eyebrow">Holds</div><div class="num">6</div></div><div class="stat"><div class="eyebrow">Food safety</div><div class="num">6</div></div><div class="stat"><div class="eyebrow">Quality</div><div class="num">11</div></div><div class="stat"><div class="eyebrow">Sanitation</div><div class="num">8</div></div><div class="stat"><div class="eyebrow">Allergen</div><div class="num">2</div></div><div class="stat"><div class="eyebrow">High severity</div><div class="num">2</div></div></div>
+
+  <section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="package"></i><h3>Active holds</h3><span class="sec-count">6</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Rework R26-0693-2: 360 cases awaiting release</div><span class="summary">360 cases (8 pallets) of lot 26315 were reprocessed with 0 defective and 0 waste; the chat does not state the original reason for rework.</span><span class="status">Rework complete; paperwork done by Production and QA, awaiting NetSuite release approval.</span></div><div class="raised"><span class="author">Ingrid Moreno Angarita</span><span>13:37 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Rework R26-688: wrong lot on case labels, 600 cases</div><span class="summary">Case labels carried lot 26309 against pouch lot 26302; 600 cases (4 pallets) were relabeled with original LPNs retained, 0 defective.</span><span class="status">Rework complete; release approval in NetSuite still pending.</span></div><div class="raised"><span class="author">Ingrid Moreno Angarita</span><span>13:41 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Rework R26-743: Sea Salt wrap item-code change, one pallet open</div><span class="summary">Of 2 pallets in the item-code change (72,288 units total), only one (36,144) is reworked; the other is still in Springville.</span><span class="status">Partially complete; documentation stays open until the second pallet arrives and is reworked.</span></div><div class="raised"><span class="author">Ingrid Moreno Angarita</span><span>13:59 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>QA-retained pallet used as a staging surface</div><span class="summary">A container was placed on top of a pallet of QA-retained product, compromising hold-area control.</span><span class="status">Open: request made to move the container to its designated area; no confirmation in window.</span></div><div class="raised"><span class="author">Angelica Perez</span><span>16:43 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Macadamia tote on QA retention rack with no known reason</div><span class="summary">The line is short of macadamia from approved lots and found 1 tote on the QA retention rack that nobody can explain; 4 staged pallets also had LPNs not on the approved list.</span><span class="status">Open: QA said to use only listed LPNs, and Curt Willis said to move to the next FEFO date only after the list is used up; the retained tote is unexplained.</span></div><div class="raised"><span class="author">William Beattie</span><span>22:10 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>MacNut pallets held for cap sealer fault, released</div><span class="summary">The first 2 pallets of the MacNut order were held on 3rd shift when the cap sealer was not sealing; they were re-run through the sealer and X-ray.</span><span class="status">Resolved: both pallets released to OK status after re-sealing and X-ray.</span></div><div class="raised"><span class="author">Charity Young</span><span>13:08 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="shield-alert"></i><h3>Food safety</h3><span class="sec-count">6</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap error">HIGH</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>ML3 tool #13 missing from shadow board</div><span class="summary">3rd shift received the line with key/tool #13 already missing (2nd shift could not find it) and 1st shift still reported it missing at 06:03, so a tool is unaccounted for on a running molding line.</span><span class="status">Open: no recovery or search result reported at window close.</span></div><div class="raised"><span class="author">Molding Line 3 Pack</span><span>04:11 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Peeling paint on plant entry door</div><span class="summary">Dave Rustad flagged peeling paint on the entry door at the post-handwash point as a foreign-material hazard.</span><span class="status">Open: no repair or acknowledgement seen in window.</span></div><div class="raised"><span class="author">Dave Rustad</span><span>16:29 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Blue belt on TG broke again</div><span class="summary">The blue belt on the TG broke for a repeat time on 2nd shift and was quickly replaced; all pieces of the old belt were accounted for.</span><span class="status">Belt replaced, fragments accounted for; recurrence is not yet addressed.</span></div><div class="raised"><span class="author">Caleb York</span><span>20:42 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Excess checkweigher kick-outs on S1</div><span class="summary">Kathleen Gilbert reported far too many kick-outs on the S1 checkweigher and asked Victor Romero Sr. to look at it.</span><span class="status">Open: no cause or fix reported in window.</span></div><div class="raised"><span class="author">Kathleen Gilbert</span><span>07:25 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Temporary repair on equipment handle</div><span class="summary">Kathleen Gilbert objected that a temporary repair on a piece of equipment is not acceptable and asked maintenance for a proper fix.</span><span class="status">Maintenance (William Lopez) agreed to do it; no completion reported.</span></div><div class="raised"><span class="author">Kathleen Gilbert</span><span>07:33 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>MFM cone bracket hanging loose</div><span class="summary">Shane Olsen reported the cone is still working but its bracket is just hanging, a loose-hardware risk near product.</span><span class="status">Open: no maintenance action recorded.</span></div><div class="raised"><span class="author">Shane Olsen</span><span>15:40 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="shield-check"></i><h3>Quality flags</h3><span class="sec-count">11</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>High water activity on S3 caramel</div><span class="summary">3 successive aW results on S3 were high (first at 11:42 MT) and Brix and viscosity were sampled each time; steam traps and exhaust were checked.</span><span class="status">Last result at 13:45 MT was satisfactory; root cause not found.</span></div><div class="raised"><span class="author">Constanza Araya</span><span>11:42 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Unlabeled barrels found near S3</div><span class="summary">Karla Uribe and Justin Garner found barrels with no label and could not tell whether they came from the S3 enrober.</span><span class="status">Open: source and labeling not confirmed in window.</span></div><div class="raised"><span class="author">Karla Uribe</span><span>07:51 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>Min weight lowered to 82.3 after low-weight rejects</div><span class="summary">After many bags were rejected for low weight (several opened and found to have correct piece count), production decided to lower the minimum weight to 82.3 and asked maintenance to change it.</span><span class="status">Open: no QA sign-off on the limit change visible in chat.</span></div><div class="raised"><span class="author">Marlenis Fernandez</span><span>15:47 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>ML4 licking roller 1 running without touching mold</div><span class="summary">Licking roller 1 was running without contacting the mold, a repeat of last week&#x27;s call-out, and Tyson Fausett turned it off.</span><span class="status">Roller off; Shawn Jewkes has asked maintenance whether it can be adjusted.</span></div><div class="raised"><span class="author">Tyson Fausett</span><span>03:17 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Truffle line doubles and off-standard bites</div><span class="summary">Tunnel 3 belt tracking pushed pieces into the enrober side and made doubles and off-standard bites; 7 centerlines were out at 07:12 MT and guillotine doubles returned at 10:40 MT.</span><span class="status">Belt re-tracked at 06:40 MT but guillotine belt position is still being corrected; 2 centerlines still outside at 10:58 MT.</span></div><div class="raised"><span class="author">TruffleLine Enrober</span><span>06:25 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>ML4 consumed chocolate not recorded in system</div><span class="summary">The cycle count for chocolate 10169 found 4 barrels from 1st shift and a full pallet from 3rd shift consumed but never loaded; the pallet was found in the trash.</span><span class="status">Inventory adjustments to be made; teams reminded to load consumed pallets.</span></div><div class="raised"><span class="author">Fredy Montalvan</span><span>08:37 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>S3 labeler feeding labels inconsistently</div><span class="summary">The labeler misapplied labels and the line paused at 18:35 MT; no count of affected product was given.</span><span class="status">Resolved on shift: label roll changed and production resumed at 18:50 MT.</span></div><div class="raised"><span class="author">William Beattie</span><span>18:15 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>S1 caramel failed organoleptic after reheat</div><span class="summary">The initial caramel sample after the S1 reheat tasted burnt and failed organoleptic.</span><span class="status">Resolved on shift: QA retested fresh caramel and found it good.</span></div><div class="raised"><span class="author">Angelica Perez</span><span>22:25 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>ML3 high chocolate temper at startup</div><span class="summary">Temper ran high at start; 2 consecutive +0.3 readings led to a depositor purge before depositing began at 06:03 MT.</span><span class="status">Depositing resumed after adjustment; no follow-up reading reported.</span></div><div class="raised"><span class="author">Gustavo Rodas</span><span>05:08 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>MFM print head flooded with ink</div><span class="summary">The MFM print head was full of ink and the line was stopped to clean it, which Shane Olsen had never seen before; later checks found BBD and lot code accurate.</span><span class="status">Cleaned on shift; the 10:13 MT pouch check showed correct codes.</span></div><div class="raised"><span class="author">Shane Olsen</span><span>21:00 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>No work order for Monday trial ingredients</div><span class="summary">Angel Lucero could not tell what ingredients were used in Monday&#x27;s trial because there is no work order for it, unlike the cookie butter trial.</span><span class="status">Open: awaiting answer from Ray Garcia and Shane Olsen.</span></div><div class="raised"><span class="author">Angel Lucero</span><span>09:01 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="spray-can"></i><h3>Sanitation</h3><span class="sec-count">8</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap error">HIGH</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Dishwash sanitizer and soap failed; areas 2-4 closed</div><span class="summary">Soap and sanitizer concentrations failed at wash area 2 at 08:57 MT, drains in areas 3 and 4 are clogged, and dilution systems in 2 and 3 are not working, so 3 of 4 areas are closed during a Level 4 clean.</span><span class="status">Open: heavy wash and pre/post swabs planned; the Brady technician was due in about 1.5 hours from 10:21 MT.</span></div><div class="raised"><span class="author">Mariela Gudino</span><span>08:57 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>Roller side cover removed during cleaning</div><span class="summary">Someone removed the bearing side cover on the ML3 speed rollers during cleaning; these covers are not meant to be pulled.</span><span class="status">Open: Alan Todd asked leads to brief teams and Jeffrey Barney to document which rollers can be pulled.</span></div><div class="raised"><span class="author">Fernando Flores</span><span>16:30 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>ML1 area left dirty each morning</div><span class="summary">Imperial reports the area is found dirty every morning with the tray unchanged, although it is left clean at end of 1st shift.</span><span class="status">Open: request posted; no owner or response in window.</span></div><div class="raised"><span class="author">Imperial</span><span>07:02 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>ML4 cold stamp cannot be cleaned</div><span class="summary">When the line pauses or the door opens, the cold stamp plates drop and block cleaning.</span><span class="status">Open: no fix proposed in window.</span></div><div class="raised"><span class="author">Itzel Chavez</span><span>09:49 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Dust and floor touch-ups from tour walk</div><span class="summary">Dave Rustad found dust on the tops of the cooling tunnels, stainless needing polish, and floor cleaning needed near Matrix at end of S1.</span><span class="status">Partly addressed per later walk comments; no formal closure.</span></div><div class="raised"><span class="author">Dave Rustad</span><span>16:27 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L2</span>Standing water on floor</div><span class="summary">Maria Caldera asked for standing water to be removed.</span><span class="status">Open: no confirmation of removal.</span></div><div class="raised"><span class="author">Maria Caldera</span><span>07:46 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>Pre-tour GMP walk findings</div><span class="summary">Walks found chocolate on a wall and on curtains by ML4, trash around the building, unmarked bins, exposed film, uncovered pallets, drips on a temper unit, and floors needing mopping.</span><span class="status">In progress: Kevin Del Valle took sanitation items; Chad Stone reported the floor finished at 11:05 MT.</span></div><div class="raised"><span class="author">Nathan Gevenois</span><span>00:25 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L3</span>No hand sanitizer at production entrance</div><span class="summary">Kathleen Gilbert noted there was no hand sanitizer at the entrance into production.</span><span class="status">Kevin Del Valle said he would install one immediately; installation not confirmed.</span></div><div class="raised"><span class="author">Kathleen Gilbert</span><span>10:25 MT</span></div></div></section><section class="fsqa-section"><div class="sec-head"><i class="sec-icon" data-lucide="triangle-alert"></i><h3>Allergen</h3><span class="sec-count">2</span></div><div class="fsqa-entry"><div class="sev-col"><span class="cap warning">MED</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>Dishwash area 1 switched from non-allergen to nuts-only</div><span class="summary">To keep Level 4 cleaning going, area 1 was reassigned from Non-Allergen to Nuts, leaving no non-allergen wash area while areas 2-4 are closed.</span><span class="status">Open: area 1 is nuts-only until further notice; QC to take pre/post swabs.</span></div><div class="raised"><span class="author">Cindy Alvarado</span><span>09:56 MT</span></div></div><div class="fsqa-entry"><div class="sev-col"><span class="cap neutral">LOW</span></div><div class="body"><div class="title-line"><span class="plant-tag">L1</span>S4 gluten test negative</div><span class="summary">An allergen verification on S4 returned negative for gluten.</span><span class="status">Resolved: negative result recorded.</span></div><div class="raised"><span class="author">Alfonsina Gil</span><span>21:24 MT</span></div></div></section>
+
+  <div class="opportunities-eyebrow">Opportunities — by plant</div><div class="opportunities-row"><div class="opp-box"><div class="eyebrow">L1</div><h4>L1 Caramel</h4><ul><li>Consider a start-of-shift titration check on every dishwash station with a named fallback area and allergen designation — based on the failed soap and sanitizer test at wash area 2 and the dilution failures in areas 2 and 3.</li><li>Consider a daily review of reworks awaiting NetSuite release — based on R26-688, R26-0693-2 and R26-743 all open at window close.</li><li>Consider a mandatory hold-reason tag on QA retention rack totes and a no-stacking rule for retained pallets — based on the macadamia tote retained for unknown reasons and the container placed on a retained pallet.</li></ul></div><div class="opp-box"><div class="eyebrow">L2</div><h4>L2 Moulding</h4><ul><li>Consider a stop-and-search rule when a shadow-board tool is missing at handoff, with QA notified before the line restarts — based on tool #13 missing across 2nd, 3rd and 1st shift on ML3 with no recovery reported.</li><li>Consider requiring QA sign-off before changing a checkweigher minimum weight — based on the VFFS decision to lower min weight to 82.3 after low-weight rejects.</li><li>Consider tagging or labeling bearing and roller covers that must not be removed during cleaning — based on the ML3 speed roller cover pulled by cleaning staff.</li></ul></div><div class="opp-box"><div class="eyebrow">L3</div><h4>L3 Chocolate</h4><ul><li>Consider requiring consumed pallets and barrels to be loaded in the system before the container is discarded — based on the 4 barrels and full pallet of chocolate 10169 found consumed but unrecorded.</li><li>Consider a design or procedure fix so the ML4 cold stamp can be cleaned without the plates dropping — based on the cleaning being blocked when the line pauses or the door opens.</li><li>Consider a handoff cleanliness check between 1st and 2nd shift on ML1 — based on the daily report that the area and tray are left dirty each morning.</li></ul></div></div>
+
+  <p style="font-size: 7.5pt; color: var(--fg-3); margin-top: 18pt;">
+    Production briefing for the same day:
+    <a class="archive-link" href="2026-12-17.html">reports/2026-12-17.html</a> ·
+    <a class="archive-link" href="../index.html">Archive of past briefings</a>
+  </p>
+
+  <div class="sheet-footer">
+    <span class="doc">FSQA briefing · 2026-12-17</span>
+    <span class="page-no">Page 1 of 1</span>
+  </div>
+</section>
+
+</div>
+<script>if (window.lucide) window.lucide.createIcons();</script>
+</body>
+</html>
