@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production briefing — 2026-12-19 · CandyCo</title>
+<link rel="stylesheet" href="../assets/design-system/colors_and_type.css">
+<link rel="stylesheet" href="../assets/design-system/report-template/report.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+/* All cards are neutral — meaning lives in the data, not the chrome.
+   No top/left accent stripes per the CandyCo design system. */
+
+/* ---------- Sheet 1 — plant cards ---------- */
+.plant-card {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: 10pt 12pt;
+  box-shadow: var(--shadow-sm);
+  page-break-inside: avoid;
+}
+.plant-card .head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 5pt; margin-bottom: 6pt;
+}
+.plant-card .title { font-weight: 700; font-size: 10pt; color: var(--fg-1); }
+.plant-card .scale { font-size: 7.5pt; color: var(--fg-3); letter-spacing: 0.08em; }
+.plant-card .row {
+  display: flex; justify-content: space-between;
+  padding: 2pt 0; font-size: 8.5pt;
+}
+.plant-card .row .v {
+  font-weight: 700; font-variant-numeric: tabular-nums; color: var(--fg-1);
+}
+
+/* ---------- Per-plant sheet — cover band (logo lockup at 42pt) ---------- */
+.plant-sheet-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 16pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 10pt; margin-bottom: 12pt;
+}
+.plant-sheet-head .plant-name {
+  font-family: var(--font-display);
+  font-size: 22pt;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--fg-1);
+}
+.plant-sheet-head .plant-id {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em;
+  margin: 4pt 0 0 0;
+  text-transform: uppercase;
+}
+.plant-sheet-head .meta {
+  text-align: right;
+  font-size: 8.5pt; color: var(--fg-2);
+  line-height: 1.4;
+}
+.plant-sheet-head .meta img {
+  /* Logo PNGs carry a 4% transparent margin so artwork renders at 38px when
+     the box is 42px — matches the design system's cover-head lockup. */
+  height: 42px; width: auto; display: block; margin-left: auto;
+  margin: -2px 0 4pt auto;
+}
+
+/* ---------- Plant narrative ---------- */
+.plant-narrative {
+  font-family: var(--font-serif);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: var(--fg-1);
+  margin: 0 0 12pt 0;
+  text-wrap: pretty;
+}
+
+/* ---------- Entry table (used for both resolved and needs_attention) ---------- */
+.entry-table {
+  margin-top: 4pt;
+}
+.entry-table thead th {
+  font-size: 7.5pt;
+  vertical-align: bottom;
+  padding: 5pt 6pt;
+}
+.entry-table tbody td {
+  vertical-align: top;
+  padding: 5pt 6pt;
+  font-size: 8.5pt;
+}
+.entry-table .pri-col { width: 22pt; text-align: center; }
+.entry-table .pri-num {
+  font-weight: 800; color: var(--fg-1); font-variant-numeric: tabular-nums;
+}
+.entry-table .issue-cell .title-line {
+  display: block; font-weight: 600; color: var(--fg-1);
+}
+.entry-table .issue-cell .summary {
+  display: block;
+  font-size: 8pt; color: var(--fg-2);
+  line-height: 1.35; margin-top: 2pt;
+  text-wrap: pretty;
+}
+.entry-table .issue-cell .resolution,
+.entry-table .issue-cell .status {
+  display: block;
+  font-family: var(--font-serif); font-style: italic;
+  font-size: 8pt; color: var(--fg-2);
+  margin-top: 3pt;
+  text-wrap: pretty;
+}
+/* No emoji — section heading "Resolved" and the italic resolution text
+   carry the meaning. */
+.entry-table .cat-cell { white-space: nowrap; }
+.entry-table .cat-cell .cat-icon {
+  display: inline-block; width: 12px; height: 12px;
+  vertical-align: -2px; margin-right: 4pt;
+  color: var(--fg-2);
+}
+.entry-table .raised-cell {
+  white-space: nowrap; color: var(--fg-2); font-size: 8pt;
+}
+.entry-table .raised-cell .author { color: var(--fg-1); font-weight: 600; }
+.entry-table .pri-cell { text-align: center; }
+
+/* ---------- Floor notes (sheet 1 + plant sheets) ---------- */
+.floor-notes {
+  margin: 10pt 0 14pt 0;
+  padding: 8pt 12pt;
+  background: #FAF9F4;
+  border-left: 3pt solid var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: 8.5pt;
+  page-break-inside: avoid;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  color-adjust: exact;
+}
+.floor-notes .eyebrow { margin-bottom: 4pt; }
+.floor-notes ul { margin: 0; padding-left: 14pt; }
+.floor-notes li { padding: 1pt 0; color: var(--fg-1); }
+.floor-notes li .plant-tag {
+  font-weight: 700; color: var(--fg-2); margin-right: 4pt;
+}
+
+/* ---------- Empty state for sections with no content ---------- */
+.empty-state {
+  padding: 8pt 0;
+  color: var(--fg-3); font-style: italic; font-size: 9pt;
+}
+
+/* ---------- Misc ---------- */
+.archive-link { color: var(--steel-blue); }
+.section-label { margin-top: 14pt; }
+</style>
+</head>
+<body>
+<div class="doc-frame">
+
+<!-- ========== SHEET 1 — ORG-WIDE BRIEFING SUMMARY ========== -->
+<section class="sheet">
+  <div class="cover-head">
+    <div class="brand">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+    </div>
+    <div class="doc-meta">
+      <div class="eyebrow" style="font-size: 7pt;">Production briefing</div>
+      <div>December 19, 2026 &nbsp;·&nbsp; 08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <h1>Production briefing</h1>
+  <p class="lead">Last 24 hours across Lindon 1 — Caramel, Lindon 2 — Moulding, Lindon 3 — Chocolate. Distribution: Operations, FSQA, plant leadership.</p>
+
+  <div class="meta-strip">
+    <div class="item"><div class="eyebrow">Window</div><div class="v">Dec 18 10:38 MT → Dec 19 10:38 MT</div></div>
+    <div class="item"><div class="eyebrow">Messages</div><div class="v">536 across 16 chats</div></div>
+    <div class="item"><div class="eyebrow">Plants in scope</div><div class="v">L1 · L2 · L3</div></div>
+    <div class="item"><div class="eyebrow">Items today</div><div class="v">43</div></div>
+  </div>
+
+  <h2>Executive summary</h2>
+
+  <div class="hero">
+    <div class="eyebrow">Line down</div>
+    <p class="headline">L3 truffle line was down <span class="accent">3 hours</span> on an empty buffer tank from a cracked melting-tank line — restarted at 15:58, but the crack is unrepaired and the product is on micro hold.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">22</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">21</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">1</div><div class="sub">Urgent items still live</div></div>
+    <div class="stat"><div class="eyebrow">Total raised</div><div class="num">43</div><div class="sub">All items mentioned today</div></div>
+  </div>
+
+  <h3 class="section-label">By plant</h3>
+  <div class="audience-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+    <div class="plant-card">  <div class="head"><div class="title">Lindon 1 — Caramel</div>    <div class="scale">L1</div></div>  <div class="row"><span>Resolved</span><span class="v">8</span></div>  <div class="row"><span>Needs attention</span><span class="v">5</span></div>  <div class="row"><span>P1 open</span><span class="v">0</span></div></div><div class="plant-card">  <div class="head"><div class="title">Lindon 2 — Moulding</div>    <div class="scale">L2</div></div>  <div class="row"><span>Resolved</span><span class="v">7</span></div>  <div class="row"><span>Needs attention</span><span class="v">3</span></div>  <div class="row"><span>P1 open</span><span class="v">0</span></div></div><div class="plant-card">  <div class="head"><div class="title">Lindon 3 — Chocolate</div>    <div class="scale">L3</div></div>  <div class="row"><span>Resolved</span><span class="v">7</span></div>  <div class="row"><span>Needs attention</span><span class="v">13</span></div>  <div class="row"><span>P1 open</span><span class="v">1</span></div></div>
+  </div>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li><span class="plant-tag">L1</span>Cleaning rags inventory on 18 Dec: L1 407, L2 560, L3 600.</li><li><span class="plant-tag">L1</span>S3 reported 113 bags of scrap as of 14:00.</li><li><span class="plant-tag">L2</span>Springville item 10139 is planned as 2 loads delivering Monday and/or Tuesday of next week (Kirk Nickel, 11:44).</li><li><span class="plant-tag">L2</span>Hersheys Peco arrived and was being offloaded at 13:32.</li><li><span class="plant-tag">L2</span>All components were verified and staged for 1st shift production at 04:05.</li><li><span class="plant-tag">L2</span>ML2 still has normal Level 3 clean items open: swapping the branch pump pipe and installing the drive-side WDS side panels.</li><li><span class="plant-tag">L3</span>ML4 stopped depositing on depositor 1 at 11:30 to run empty toward a 1,304-case goal (950 at mid shift), and the order was reported complete at 12:43.</li><li><span class="plant-tag">L3</span>ML4 TG5 was locked out with a red LOTO lock at 00:17 for the Level 3 clean.</li></ul></div>
+
+  <p style="font-size: 7.5pt; color: var(--fg-3); margin-top: 14pt;">
+    <a class="archive-link" href="../index.html">Archive of past briefings</a>
+  </p>
+
+  <div class="sheet-footer">
+    <span class="doc">Production briefing · 2026-12-19</span>
+    <span class="page-no">Page 1 of 4</span>
+  </div>
+</section>
+
+
+<!-- ========== SHEET 2 — Lindon 1 — Caramel ========== -->
+<section class="sheet">
+  <div class="plant-sheet-head">
+    <div>
+      <h1 class="plant-name">Lindon 1 — Caramel</h1>
+      <div class="plant-id">L1 · Production briefing</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 19, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <p class="plant-narrative">L1 ran Sollich 1 through 4 until the Level 2 clean, with everything in night mode by 07:32. S4 was paused from 16:26 until caramel tested firm at 20:28, and MM4 stopped about 36 minutes on a damaged heat-seal sensor cable. Still open: missing hardware found on Sollich 3 and caustic for the clean.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">8</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">5</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">0</div><div class="sub">Urgent items still live</div></div>
+  </div>
+
+  <h3 class="section-label">Needs attention</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Missing washer and bolt on Sollich 3 matrix</span><span class="summary">Production found a washer and nut missing on a screw at the X-R Matrix 4 at 14:00, and a small washer was rejected at X-ray 5; test cards still reject correctly and no pallets were held.</span><span class="status">Matrix 4 was cleared to run at 15:18 and Caleb York was replacing an MM3 bolt at 18:47 with no X-ray rejects, but Jorel Gourdin&#x27;s concern that CILTs missed it is unanswered.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Mariela Gudino</span><br><span>14:53 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">Caustic for S3 and S4 kettle clean not on site</span><span class="summary">The team was waiting on caustic to clean the S3 and S4 kettles, and pallets staged in Orem for L1, L2 and L3 are no longer there.</span><span class="status">Estarli Ermisz asked at 23:54 to check the trailer for the L1 pallets; no confirmation they arrived.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="package"></i>Materials</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Luis Falcon</span><br><span>23:20 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">No water pressure in wash areas</span><span class="summary">No wash area had water pressure for the first 2 hours of the shift, slowing the Level 2 clean.</span><span class="status">No cause or fix is posted, though Level 2 clean was reported complete at 07:32.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="info"></i>Other</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Joseph Scott</span><br><span>00:51 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">S1 tray logo may print cut off</span><span class="summary">Production was told to watch the trays so the logo lettering does not come out cut off.</span><span class="status">Still being monitored as of the 13:47 update with no confirmed fix.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Diana Vazquez</span><br><span>11:09 MT</span></td></tr><tr><td class="pri-col pri-num">5</td><td class="issue-cell"><span class="title-line">S3 depositor computer needs password</span><span class="summary">The Sollich 3 depositor area computer demands a password change and nobody knows the current password.</span><span class="status">Robert Villarreal said at 21:47 he would send William the password list from the supervisor toolkit; success is not confirmed.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="info"></i>Other</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">William Beattie</span><br><span>15:32 MT</span></td></tr></tbody>
+</table>
+
+  <h3 class="section-label">Resolved in the last 24 hours</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">S4 product too soft, line paused</span><span class="summary">Product came out too soft even after lowering Conbar roller and Tunnel 1 temperatures, so S4 was paused, glycol was added to the system and salt was increased to 8 lbs per batch.</span><span class="resolution">Cleared at 20:28 after about 4 hours — &quot;The caramel is coming out firm. Color and texture are good so we&#x27;re going to keep sending.&quot; (Conner Boyd)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Constanza Araya</span><br><span>15:42 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">MM4 stopping randomly on damaged sensor cable</span><span class="summary">A damaged temperature sensor cable on the heat-sealing bars gave errant readings and stopped MM4; caramel depositing stopped at 22:25.</span><span class="resolution">Cleared at 23:01 after about 36 minutes — &quot;MM4 is up and running once again&quot; (Caleb York).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">William Beattie</span><br><span>22:20 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">S4 BEQ caramel lighter than last run</span><span class="summary">Caramel was visibly lighter with a weaker taste and no taste standard; QA traced it to chocolate being added before caramel, against the trial process.</span><span class="resolution">Cleared at 15:19 — &quot;Caramel is looking great now.&quot; (Italu Martinez)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Charity Young</span><br><span>11:13 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">Only 6 Mexico-spec pallets on hand</span><span class="summary">The warehouse had 6 pallets for the Mexico product, so standard pallets were used and 14 pallets needed rework.</span><span class="resolution">Cleared at 17:15 — &quot;We have the right pallets; now we are going to start using them&quot;; rework done by 21:25 (Elizabeth Hernandez).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="package"></i>Materials</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Elizabeth Hernandez</span><br><span>15:13 MT</span></td></tr><tr><td class="pri-col pri-num">5</td><td class="issue-cell"><span class="title-line">S3 target depositor nozzles clogged</span><span class="summary">The line was paused to clear clogged nozzles on the Sollich 3 target depositor.</span><span class="resolution">Cleared at 18:37 after about 27 minutes — &quot;Line started again at 6:37pm.&quot; (William Beattie)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">William Beattie</span><br><span>18:10 MT</span></td></tr><tr><td class="pri-col pri-num">6</td><td class="issue-cell"><span class="title-line">S1 enrober sensor stuck sending chocolate</span><span class="summary">The return pipe sensor kept sending chocolate and would not switch to hold mode, forcing a 5-minute stop to clean it.</span><span class="resolution">Cleared at 12:00 — &quot;Right now line is running and sensor is working&quot; (S1 Enrober).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">S1 Enrober</span><br><span>11:59 MT</span></td></tr><tr><td class="pri-col pri-num">7</td><td class="issue-cell"><span class="title-line">S4 Theegarten belt excess and damage</span><span class="summary">Excess belt was obstructing movement on the Sollich 4 Theegarten wrapper, and maintenance replaced the damaged belt and cleaned the rollers.</span><span class="resolution">Cleared by 15:55 — &quot;The wrapper is good&quot; (S4 Pack Tablet), with wrappers tight at 21:45 (Penny Akins).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">S4 Pack Tablet</span><br><span>12:51 MT</span></td></tr><tr><td class="pri-col pri-num">8</td><td class="issue-cell"><span class="title-line">S1 crooked labels found in inspection</span><span class="summary">A few crooked labels were found during Sollich 1 inspection.</span><span class="resolution">Production was notified at 13:47 and &quot;the issue was corrected&quot; (Diana Vazquez).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Diana Vazquez</span><br><span>13:47 MT</span></td></tr></tbody>
+</table>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li>Cleaning rags inventory on 18 Dec: L1 407, L2 560, L3 600.</li><li>S3 reported 113 bags of scrap as of 14:00.</li></ul></div>
+
+  <div class="sheet-footer">
+    <span class="doc">Lindon 1 — Caramel · Production briefing · 2026-12-19</span>
+    <span class="page-no">Page 2 of 4</span>
+  </div>
+</section>
+<!-- ========== SHEET 3 — Lindon 2 — Moulding ========== -->
+<section class="sheet">
+  <div class="plant-sheet-head">
+    <div>
+      <h1 class="plant-name">Lindon 2 — Moulding</h1>
+      <div class="plant-id">L2 · Production briefing</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 19, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <p class="plant-narrative">L2 FFS lost about 46 minutes across two stops (12:29 to 12:41 and 12:54 to 13:28) and ML3 had a 2-minute mold jam. Internet was down about 73 minutes, and the ML2 Level 3 clean turned up old product under the depositor cover. Open items: the fire riser alarm, a broken WDS cover, a missing bracket and missing shadow board tools.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">7</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">3</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">0</div><div class="sub">Urgent items still live</div></div>
+  </div>
+
+  <h3 class="section-label">Needs attention</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Fire riser alarm tripped</span><span class="summary">A neighbor reported the fire riser alarm going off and William Lopez found the warehouse area fire alarm tripped.</span><span class="status">At 15:08 William Lopez said he would order a new sensor and replace it asap; replacement is not confirmed.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="triangle-alert"></i>Safety</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Alan Todd</span><br><span>15:03 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">Scissors and 2 tips missing from ML2 shadow board</span><span class="summary">At start of 3rd shift the scissors and 2 small tips were not on the shadow board.</span><span class="status">Chad Stone asked for another board photo at 06:06 and Gustavo posted an updated board at 06:18; whether the tools were found is not stated.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">ML2 FW</span><br><span>22:46 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">ML2 WDS filler room cover broken, bracket missing</span><span class="summary">One WDS cover from the filler room is broken and a missing bracket could not be found, and nobody on shift knew how the cover broke.</span><span class="status">Still open on the updated board at 06:39, along with the branch pump pipe swap and the drive-side panels.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Gustavo Rodas</span><br><span>23:34 MT</span></td></tr></tbody>
+</table>
+
+  <h3 class="section-label">Resolved in the last 24 hours</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">FFS down on film threading</span><span class="summary">Maintenance and the operator rethreaded the film after a few rollers were missed.</span><span class="resolution">Cleared at 12:41 after about 12 minutes — &quot;Line is back up&quot; (Alex Mendoza).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Alex Mendoza</span><br><span>12:29 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">FFS dancing arm faulting, line down</span><span class="summary">The same alarm returned at 12:54 and the dancing arm kept faulting while maintenance troubleshot.</span><span class="resolution">Cleared at 13:28 after about 34 minutes — &quot;Line is running. Found the back plate fingers were to tight.&quot; (Fernando Flores)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">VFFS</span><br><span>12:54 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">ML3 mold jam stopped line</span><span class="summary">Mold jam took ML3 down, with a broken label noted at the same time.</span><span class="resolution">Cleared at 15:01 after about 2 minutes — &quot;Line is running again.&quot; (Molding Line 3 Filler)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Molding Line 3 Filler</span><br><span>14:59 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">Internet down</span><span class="summary">Internet went down at 17:36 on the L2 floor.</span><span class="resolution">Cleared at 18:49 after about 73 minutes — &quot;Internet is back up&quot; (Mathew Draper).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="info"></i>Other</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Mathew Draper</span><br><span>17:36 MT</span></td></tr><tr><td class="pri-col pri-num">5</td><td class="issue-cell"><span class="title-line">Old product under ML2 depositor cover</span><span class="summary">QA had the full WDS depositor cover removed during the Level 3 clean and found aged rice, cookies and cream, milk and caramel residue amid recent micro issues.</span><span class="resolution">Cleared at 00:26 — &quot;ATP TEST on the Depositor Cover, results: PASS.&quot; (Jose Cabrera), with the cover back on at 23:53.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Fernando Flores</span><br><span>18:16 MT</span></td></tr><tr><td class="pri-col pri-num">6</td><td class="issue-cell"><span class="title-line">CNC residue in ML2 mixer</span><span class="summary">Residue was found in the mixer even though it had been cleaned and wrapped, so Level 3 cleaning needs extra attention there.</span><span class="resolution">Cleared at 19:11 — &quot;The mixer has been cleaned and passed the ATP swab test.&quot; (Wilson Amaris Cabrera)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Wilson Amaris Cabrera</span><br><span>18:47 MT</span></td></tr><tr><td class="pri-col pri-num">7</td><td class="issue-cell"><span class="title-line">FFS print mark off</span><span class="summary">The print mark drifted because the center roll was off, requiring a full readjustment.</span><span class="resolution">Adjusted at 20:41 — &quot;Print mark was off due to center roll off had to adjust everything&quot; (Fernando Flores).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Fernando Flores</span><br><span>20:41 MT</span></td></tr></tbody>
+</table>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li>Springville item 10139 is planned as 2 loads delivering Monday and/or Tuesday of next week (Kirk Nickel, 11:44).</li><li>Hersheys Peco arrived and was being offloaded at 13:32.</li><li>All components were verified and staged for 1st shift production at 04:05.</li><li>ML2 still has normal Level 3 clean items open: swapping the branch pump pipe and installing the drive-side WDS side panels.</li></ul></div>
+
+  <div class="sheet-footer">
+    <span class="doc">Lindon 2 — Moulding · Production briefing · 2026-12-19</span>
+    <span class="page-no">Page 3 of 4</span>
+  </div>
+</section>
+<!-- ========== SHEET 4 — Lindon 3 — Chocolate ========== -->
+<section class="sheet">
+  <div class="plant-sheet-head">
+    <div>
+      <h1 class="plant-name">Lindon 3 — Chocolate</h1>
+      <div class="plant-id">L3 · Production briefing</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 19, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <p class="plant-narrative">L3 truffle line stopped at 12:50 on an empty buffer tank and restarted at 15:58, running on a bucket-transfer workaround with all product since that morning on quarantine. ML1 had 3 right rotary valve clogs before maintenance fixed a sensor at 18:32, and its Dorner belt fuse cause is still unknown. Truffle line, ML1 and ML4 all reported Level 2 cleaning passed ATP by 07:28.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">7</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">13</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">1</div><div class="sub">Urgent items still live</div></div>
+  </div>
+
+  <h3 class="section-label">Needs attention</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Cracked line in truffle melting tank</span><span class="summary">A crack in the new melting tank line keeps chocolate from pumping when supply runs low, so the truffle line runs on a workaround of melting in the dark chocolate tank, adding salt at 0.087 lb per 10 lb, and transferring by bucket to the Morcos tank.</span><span class="status">Production ended at 18:30 on the workaround and no repair of the cracked line is mentioned.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Shawn Jewkes</span><br><span>11:55 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">ML4 WDS precooler DA5 faulting</span><span class="summary">DA5 faulted 4 times in 24 hours with the precooler at 2.9 against a setpoint of 8, though Matt Hatch said the PID should hold temperature and too cold is likely tolerable.</span><span class="status">At 10:40 both compressors were off with everything below target and Shawn will pull detail if it faults again.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Shawn Jewkes</span><br><span>10:39 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">ML1 Dorner belt 1 blowing fuses</span><span class="summary">The Dorner belt 1 stopped again and Nathan found a 3rd blown fuse with normal amperage under load and no extra resistance on the conveyor.</span><span class="status">As of 11:41 the cause is still unknown and no repair is confirmed.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Molding Line 1 Flow-Wrap</span><br><span>11:11 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">ML1 defective flow-wrap rolls on hold pallet</span><span class="summary">A pallet of defective rolls carries an orange tag and 2 more rolls were added at 14:25, with the plan to hold the whole lot at end of run under one hold ID.</span><span class="status">Kevin Del Valle approved holding everything at end of run at 13:12; the move to the hold area is not confirmed.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Molding Line 1 Flow-Wrap</span><br><span>12:37 MT</span></td></tr><tr><td class="pri-col pri-num">5</td><td class="issue-cell"><span class="title-line">Truffle line product on micro hold</span><span class="summary">All truffle line product since the morning of 18 Dec was placed on quarantine in NetSuite pending micro because of the melter leak, and the team asked to confirm the salt ratio held in the bucket transfers.</span><span class="status">Visual and ATP passed on the buckets at 12:47; no micro result or release is mentioned, and the salt ratio question at 16:15 got no written answer.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Preston Tregaskis</span><br><span>12:42 MT</span></td></tr><tr><td class="pri-col pri-num">6</td><td class="issue-cell"><span class="title-line">Almond pieces on ML1 Sweco screen</span><span class="summary">Pieces of almonds were found on the Sweco screen at 18:22 after an earlier filter inspection at 13:09 found no almond.</span><span class="status">No source or action is posted; the Sweco was reinstalled at 00:22 during the clean.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Kevin Del Valle</span><br><span>13:09 MT</span></td></tr><tr><td class="pri-col pri-num">7</td><td class="issue-cell"><span class="title-line">Foreign object under ML4 depositor 2 sliders</span><span class="summary">Something was found when the depositor 2 sliders were pulled; it was rinsed and inspected, showing only scratches and no cap nut damage.</span><span class="status">At 15:09 the source was still unidentified and the item was going to Maintenance.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Itzel Chavez</span><br><span>13:41 MT</span></td></tr><tr><td class="pri-col pri-num">8</td><td class="issue-cell"><span class="title-line">6 held pallets not yet rerun through xray</span><span class="summary">Six pallets on hold had not been rerun through xray as of 14:12, and Shawn suggested using the 30 minutes lost waiting on quality.</span><span class="status">Shane Olsen said at 16:47 the rework of the 6 pallets would go through xray first at the assorted changeover; completion is not confirmed.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Shawn Jewkes</span><br><span>14:12 MT</span></td></tr><tr><td class="pri-col pri-num">9</td><td class="issue-cell"><span class="title-line">Truffle pieces with poor chocolate coverage</span><span class="summary">3 lines had thin coverage and air bubbles exposing the piece, and the line also logged 8 centerlines out of range at 14:25.</span><span class="status">The line lead was told to remove affected pieces at 16:44 and Angel asked for ideas to improve; no fix is posted.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Angel Cabrera</span><br><span>16:44 MT</span></td></tr><tr><td class="pri-col pri-num">10</td><td class="issue-cell"><span class="title-line">ML1 hopper gasket damaged again</span><span class="summary">The gasket was found damaged for a repeat time while disassembling the hopper for the clean.</span><span class="status">No replacement is confirmed; the hopper, plates and rollers later passed visual and ATP at 03:43.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Imperial</span><br><span>00:58 MT</span></td></tr><tr><td class="pri-col pri-num">11</td><td class="issue-cell"><span class="title-line">MF matrix lost 30 minutes waiting on quality</span><span class="summary">The changeover finished at 13:10 and quality did not inspect until 13:45, though Kevin Del Valle puts the technician&#x27;s start at about 13:30.</span><span class="status">Kevin acknowledged the delay and committed to improving response time at 14:47; no change is posted.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="info"></i>Other</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Itzel Chavez</span><br><span>14:10 MT</span></td></tr><tr><td class="pri-col pri-num">12</td><td class="issue-cell"><span class="title-line">MF matrix printer fault</span><span class="summary">The mfmatrix feed posted a printer failure (&quot;Falla en printer&quot;) at 19:20.</span><span class="status">No follow-up or fix appears in the chat.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">mfmatrix</span><br><span>19:20 MT</span></td></tr><tr><td class="pri-col pri-num">13</td><td class="issue-cell"><span class="title-line">ML1 C6 belt tracking issue</span><span class="summary">The C6 belt is still not tracking and needs to be run and tracked Monday morning because the maintenance man had to leave.</span><span class="status">Deferred to Monday morning as of 07:28.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Tyson Fausett</span><br><span>07:28 MT</span></td></tr></tbody>
+</table>
+
+  <h3 class="section-label">Resolved in the last 24 hours</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Truffle line stopped on empty buffer tank</span><span class="summary">Chocolate stopped feeding at 12:50 because the buffer tank ran empty, and the team transferred chocolate by bucket to restart at 50% fill.</span><span class="resolution">Cleared at 15:58 after about 3 hours down — &quot;The machine is started.&quot; (TruffleLine Enrober)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Grey Boscan</span><br><span>13:00 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">ML1 right rotary valve clogging 3 times</span><span class="summary">The right rotary valve clogged at 14:28, 15:58 and 17:54, each time cleared in minutes but recurring.</span><span class="resolution">Cleared at 18:32 — &quot;But maintenance has already arrived and fixed the problem.&quot; (Imperial, after a malfunctioning sensor and chocolate buildup were found)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Imperial</span><br><span>14:28 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">ML4 gasket piece in depositor 3 ingredient tank clamp</span><span class="summary">A piece of the old gasket was found in a clamp, and a damaged gasket was found on the bottom pipe during the clean.</span><span class="resolution">Cleared at 03:47 — &quot;The small piece of gasket that was found has been collected and removed from the line&quot; and a new gasket will be used on reassembly (Jordan Serna).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Jordan Serna</span><br><span>03:47 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">ML1 product deformed after restart</span><span class="summary">Product came out deformed from the middle of the mold after downtime for the rotary valve issue and nozzle plate inspection.</span><span class="resolution">Cleared at 11:29 after a 10 to 15 minute stabilization — &quot;The line is now running properly, and the appearance of the chocolate has improved significantly.&quot; (Imperial)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Imperial</span><br><span>10:57 MT</span></td></tr><tr><td class="pri-col pri-num">5</td><td class="issue-cell"><span class="title-line">Truffle enrober cooling tunnel 2 HMI displays dead</span><span class="summary">Fans and belt green indicators were not showing on the HMI because the feedback routines were disabled.</span><span class="resolution">Fixed at 14:12 by mapping spare communication bits to the HMI tags — &quot;Working now.&quot; (Leon Brueger)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Leon Brueger</span><br><span>14:12 MT</span></td></tr><tr><td class="pri-col pri-num">6</td><td class="issue-cell"><span class="title-line">ML4 TG4 snack size recipe would not load</span><span class="summary">The snack size recipe failed to load on TG4 after the new tooling was installed.</span><span class="resolution">Cleared at 21:51 — &quot;I got it figured out. It&#x27;s loading now.&quot; (Spencer Andrus)</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Shane Olsen</span><br><span>21:47 MT</span></td></tr><tr><td class="pri-col pri-num">7</td><td class="issue-cell"><span class="title-line">ML4 North Sweco gasket needed replacing</span><span class="summary">The gasket on the North Sweco was worn and flagged for replacement during the Level 3 clean.</span><span class="resolution">Cleared at 06:24 — &quot;North Sweco gasket was replaced&quot; (Phillip Perez).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Phillip Perez</span><br><span>05:46 MT</span></td></tr></tbody>
+</table>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li>ML4 stopped depositing on depositor 1 at 11:30 to run empty toward a 1,304-case goal (950 at mid shift), and the order was reported complete at 12:43.</li><li>ML4 TG5 was locked out with a red LOTO lock at 00:17 for the Level 3 clean.</li></ul></div>
+
+  <div class="sheet-footer">
+    <span class="doc">Lindon 3 — Chocolate · Production briefing · 2026-12-19</span>
+    <span class="page-no">Page 4 of 4</span>
+  </div>
+</section>
+
+</div>
+<script>if (window.lucide) window.lucide.createIcons();</script>
+</body>
+</html>
