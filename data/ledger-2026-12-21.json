@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-21",
+  "headline": {
+    "eyebrow": "Line down",
+    "text": "L3 ML1 almond hopper stopped feeding in manual mode at 14:37, one of *18 open items* against 9 cleared."
+  },
+  "per_plant_summary": {
+    "L1": "L1 lost about 10 minutes on Sollich 3 (caramel depositor HMI error, back at 06:59) and about 54 minutes on Sollich 2 (metal detector belt, cleared at 08:39 with 5 pallets re-screened). The open items are packaging: 114 S'mores V2 trays with offset print and pallets with missing tray information.",
+    "L2": "L2 started depositing at 12:37 against a planned 06:30 start, after piston faults and locking plates coming off cost about 6 hours. The almond sorter manual re-sort of 6 pallets is nearly done, with animal bite marks found and 3 shadow board tools still missing.",
+    "L3": "L3 ML1 recovered from a glycol valve leak and chiller shutdown by 08:06, but temper is still being tuned and the almond hopper stopped feeding at 14:37. ML4 finished its changeover and started loading molds at 14:37, while MF Matrix kept stopping on a false waiting-for-product signal."
+  },
+  "notes": [
+    {
+      "plant": "L2",
+      "text": "Filler room was reassembled and the branch pipe swapped by 05:30, and the line was sanitized and passed pre-op swabs before startup."
+    },
+    {
+      "plant": "L1",
+      "text": "The team is building a visual startup standard for the PTL to prevent the Heating Enable switch being left off."
+    },
+    {
+      "plant": "L3",
+      "text": "At 07:31 the cracked glycol valve was removed with no replacement found and flagged for replacement at next downtime, then reported repaired at 07:41. Confirm whether the repair is permanent."
+    },
+    {
+      "plant": "L3",
+      "text": "ML4 depositor 4, scraper and hopper were reassembled by 13:49, the level 3 clean was completed at 14:15, and molds were loading at 14:37."
+    }
+  ],
+  "resolved": [
+    {
+      "plant": "L1",
+      "title": "Sollich 3 caramel depositor HMI error",
+      "summary": "The HMI showed the caramel depositor running when it was not and the operator could not stop, start or adjust it, so the line was paused at 06:49.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S3 Enrober",
+        "time_utc": "2026-12-21T13:49:41.756Z"
+      },
+      "resolution": "Cleared at 06:59 \u2014 \"Maintenance adjusted a sensor that got stuck inside of the caramel depositor cover... Operations have resumed as of 6:59am\" (S3 Enrober)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 stopped: metal detector belt not opening",
+      "summary": "Line 2 was paused at 07:45 because the metal detector belt would not open, and all product made in the interim was re-screened through the X-ray.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-21T14:45:46.924Z"
+      },
+      "resolution": "Cleared at 08:39 \u2014 belt tension was too high, \"They loosened the tension and tracked the belt. Everything is working,\" with 5 pallets re-sent through the X-ray and nothing on hold (Katya Farnsworth)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 1 PTL melter not heating",
+      "summary": "The PTL melter did not heat because Heating Enable was off (password required to turn on) and the agitator was off, followed by a chocolate clog in the pipe to the buffer.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-21T15:21:33.05Z"
+      },
+      "resolution": "Cleared by 08:21 \u2014 Heating Enable turned on, pipe torched clear, \"everything is flowing smoothly without any issues\" (Katya Farnsworth)."
+    },
+    {
+      "plant": "L2",
+      "title": "Depositor piston faults on purge",
+      "summary": "Pistons were hydro locked and the locking plates kept coming off during purge, which delayed startup; the team removed rotary sliders and nozzle plate, then fully disassembled and washed the depositor.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-21T13:37:15.885Z"
+      },
+      "resolution": "Cleared at 12:10 \u2014 \"we were able to purge chocolate with rice with no faults\" and at 12:37 \"We are depositing\" (Alex Mendoza)."
+    },
+    {
+      "plant": "L2",
+      "title": "High swab results on forming plates",
+      "summary": "Forming plates came back slightly high on swabs the prior afternoon and had to be washed and re-swabbed before startup.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Hervin Herrera",
+        "time_utc": "2026-12-20T23:21:40.36Z"
+      },
+      "resolution": "Cleared at 05:54 \u2014 \"swab testing conducted on the pre-operation line\u2014which yielded satisfactory results\" (Claudio Tovar)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 glycol valve leak and chiller shutdown",
+      "summary": "Glycol valves behind the hopper were found closed at startup, the C4 hose leaked on a loose connection, and the last valve was cracked, so maintenance shut down the chiller, which affected temper.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-21T13:24:05.812Z"
+      },
+      "resolution": "Cleared at 07:41 \u2014 \"Maintenance has finished repairing the damaged valve\" (Imperial), with pressure back past 2 bar at 08:06 (Nathan Ruiz)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 hopper sensor replaced",
+      "summary": "The hopper sensor was being repaired at startup and the C4/C5 belt adjustment was waiting on it.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-21T12:37:18.803Z"
+      },
+      "resolution": "Cleared at 06:11 \u2014 \"New sensor has been installed\" (Nathan Ruiz)."
+    },
+    {
+      "plant": "L3",
+      "title": "Truffle line belt alignment bar installed wrong",
+      "summary": "After a reassembly the belt alignment bar was not seated in the groove, a washer was missing and the bolt was too short, so hardware checks on reassembly need more focus.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Leon Brueger",
+        "time_utc": "2026-12-21T14:22:33.697Z"
+      },
+      "resolution": "Cleared at 07:22 \u2014 \"I replaced the bolt, washer, and installed fully in the groove\" (Leon Brueger)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 hopper stirrer popped out",
+      "summary": "The left-side hopper stirrer came out of position and stopped mixing.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-21T18:22:14.201Z"
+      },
+      "resolution": "Cleared at 11:22 \u2014 \"the operator pushed it back into place, and it began to work\" (Imperial)."
+    }
+  ],
+  "needs_attention": [
+    {
+      "plant": "L1",
+      "title": "Trays on pallet missing information",
+      "summary": "Several trays on a Sollich 1 pallet are missing required information, and Quality is still seeing them after speaking with the line lead.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Constanza Araya",
+        "time_utc": "2026-12-21T17:53:51.085Z"
+      },
+      "status": "Katya Farnsworth said \"I am on my way\" at 11:38, with no confirmation the trays were corrected."
+    },
+    {
+      "plant": "L1",
+      "title": "S'mores V2 trays with offset print",
+      "summary": "Print is offset on the V2 S'mores trays, so folding cuts off printing on one side and leaves white space on the other, and bad trays are only found as they are made.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-21T18:48:49.577Z"
+      },
+      "status": "114 bad trays counted as of 11:54, with no disposition or supplier response in the chat."
+    },
+    {
+      "plant": "L1",
+      "title": "QIsoft form not calculating weight averages",
+      "summary": "The QIsoft form does not show averages or calculations for any weight input, so Sollich 3 operators are posting averages by hand.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "S3 Enrober",
+        "time_utc": "2026-12-21T14:42:43.337Z"
+      },
+      "status": "Reported at 07:42, with no fix or response in the chat."
+    },
+    {
+      "plant": "L1",
+      "title": "Sticker missing supervisor or manager initials",
+      "summary": "A sticker was found on Sollich 2 without the required supervisor or manager initials.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-21T15:43:27.837Z"
+      },
+      "status": "Flagged to Conner Boyd and Elizabeth Hernandez at 08:43, with no reply in the chat."
+    },
+    {
+      "plant": "L1",
+      "title": "New chocolate pipework swab results pending",
+      "summary": "Jorge Carrillo asked whether the new chocolate pipework was cleaned and swabbed 3 times consecutively, a question carried over from last week.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Jorge Carrillo",
+        "time_utc": "2026-12-21T21:24:09.801Z"
+      },
+      "status": "Curt Willis confirmed it was done and is \"Just waiting for swab results\" as of 14:24."
+    },
+    {
+      "plant": "L2",
+      "title": "Almond sorter over-rejecting, manual re-sort nearly done",
+      "summary": "The sorter was rejecting about 30% with bad almonds getting through, so 3 pallets per lot are being run and every reject sifted by hand.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Hervin Herrera",
+        "time_utc": "2026-12-21T13:57:08.011Z"
+      },
+      "status": "After adjustments the reject rate dropped significantly; all 6 pallets from 2 lots are sorted with very minimal defects, waiting on the sift of the last pallet's rejects as of 14:28."
+    },
+    {
+      "plant": "L2",
+      "title": "Animal bite marks on sorted almonds",
+      "summary": "Manual sorting turned up almonds that appear to have animal bite marks, and FSQA asked about insect damage or webbing (none found).",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Maria Caldera",
+        "time_utc": "2026-12-21T16:52:51.754Z"
+      },
+      "status": "Running defect counts are being kept per lot; no lot disposition is recorded in the chat as of 14:28."
+    },
+    {
+      "plant": "L2",
+      "title": "Ingredient holding tank came out of spec",
+      "summary": "The ingredient holding tank came back out of spec on a swab and needs a wash during the week.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Hervin Herrera",
+        "time_utc": "2026-12-20T23:21:40.36Z"
+      },
+      "status": "Alex Mendoza will have his operator wash it after the line is up, with no completion reported."
+    },
+    {
+      "plant": "L2",
+      "title": "Shadow board tools missing",
+      "summary": "The first shift shadow board is missing a 10 wrench, a pick and scissors.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "ML2 FW",
+        "time_utc": "2026-12-21T13:16:29.674Z"
+      },
+      "status": "Still reported missing at 14:39 as second shift starts."
+    },
+    {
+      "plant": "L2",
+      "title": "Long belts and FW still need dialing in",
+      "summary": "Maintenance still has to dial in the long belts and FW even though the line was filled and handed to second shift.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-21T19:10:23.523Z"
+      },
+      "status": "Depositing started at 12:37, with no update on the belt and FW adjustments."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 almond hopper and mixer auger not feeding",
+      "summary": "The mixer auger pipe stopped dispensing chocolate while the inclusion hopper kept dispensing almonds, and the hopper then stopped sending almonds even in manual mode.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-21T20:43:38.141Z"
+      },
+      "status": "Nathan Ruiz found nothing mechanically wrong at 14:31 and will look again tomorrow if it recurs; at 14:37 the team was contacting maintenance again."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 belts C4 and C5 misaligned",
+      "summary": "C4 and C5 are misaligned and were to be adjusted after the hopper sensor repair.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-21T12:37:18.803Z"
+      },
+      "status": "Maintenance was notified at 05:37 and the sensor work finished at 06:11, but no belt adjustment is reported."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 temper slope unstable after chiller outage",
+      "summary": "The chiller shutdown affected temper, so crystallization temperature and pump speed are being tuned live (targets 80.3 to 80.9 and 31% pump speed).",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-21T14:06:11.773Z"
+      },
+      "status": "Shawn Jewkes said \"Lower crystallization by 0.2\" at 11:39, with no confirmation the temper has stabilized."
+    },
+    {
+      "plant": "L3",
+      "title": "MF Matrix stopping on false waiting-for-product",
+      "summary": "The machine keeps stopping with a waiting-for-product message even though it is full.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "mfmatrix",
+        "time_utc": "2026-12-21T14:18:07.993Z"
+      },
+      "status": "Maintenance was working on it at 07:18, with no fix confirmed in the chat."
+    },
+    {
+      "plant": "L3",
+      "title": "Folded sealer piece found on floor tray",
+      "summary": "A piece of the sealer was found folded on a gray tray on the floor, a possible foreign material and equipment damage concern.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "mfmatrix",
+        "time_utc": "2026-12-21T16:14:27.339Z"
+      },
+      "status": "Reported at 09:14, with no follow-up on source or product impact."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 sensor B3w rejecting chocolate",
+      "summary": "Sensor B3w rejects the chocolate whenever the line jams up with chocolate, and Nathan Ruiz said the Cavanna will not run well with the chocolate looking like this.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 1 Flow-Wrap",
+        "time_utc": "2026-12-21T17:28:13.312Z"
+      },
+      "status": "QA measured chocolate weight in range at 10:36 and the Bosch and Cavanna wrappers meet spec at 11:03, but no fix is reported."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 flow-wrap film rolls on hold",
+      "summary": "Two rolls of flow-wrap film were pulled, one with a cut in the middle and one with the cut and glue line misaligned.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-21T12:52:31.775Z"
+      },
+      "status": "Both rolls are on the hold pallet, with no disposition or supplier follow-up in the chat."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 missing 2 flat plates for TG4 and TG5",
+      "summary": "Two flat plates for TG4 and TG5 are not in the change part carts where they were last seen.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Itzel Chavez",
+        "time_utc": "2026-12-21T21:19:35.449Z"
+      },
+      "status": "Itzel Chavez asked Shane Olsen and Phillip Perez at 14:19 with no answer; molds started loading at 14:37."
+    }
+  ]
+}
