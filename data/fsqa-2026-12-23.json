@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-23",
+  "headline": {
+    "eyebrow": "Tool control",
+    "text": "L2 first-shift shadow board came up *missing a pick and scissors* at 06:10 \u2014 no recovery confirmed in chat while the flow wrapper was being worked on."
+  },
+  "summary": "No formal holds on saleable product today. The open items are the unrecovered L2 tools, a taped temporary repair on the L3 ML1 PTL after a broken cable clip, and an L1 enrober shutdown after a scheduled reheat was missed. The L3 PTL ATP failure was cleared on re-clean.",
+  "holds": [
+    {
+      "plant": "L2",
+      "title": "Rejected almonds retained for manual re-inspection (lots 74B13X174B / 74B13X274B)",
+      "summary": "Sorter rejects were higher than other lots, with heavy floor scrap and post-sort defect weights that QA said did not align, so rejected almonds are being saved for visual re-inspection and a defect percentage.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Jorel Gourdin",
+        "time_utc": "2026-12-23T05:09:11.578Z"
+      },
+      "status": "Rejected almonds held pending visual re-inspection; first tote looked good at 23:26 MT and the remaining totes are not yet reported."
+    }
+  ],
+  "food_safety": [
+    {
+      "plant": "L2",
+      "title": "Shadow board missing a pick and scissors",
+      "summary": "ML2 FW reported the first-shift shadow board short one pick and a pair of scissors, and the flow wrapper had belt replacements and repeated jams that morning, so an unaccounted tool could be in product or equipment.",
+      "severity": "high",
+      "first_raised": {
+        "author": "ML2 FW",
+        "time_utc": "2026-12-23T13:10:54.549Z"
+      },
+      "status": "Open; no chat message confirms the tools were found or that a line search was done."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 PTL cable clip broken off, connection taped as temporary fix",
+      "summary": "A clip holding the PTL cable broke off, maintenance taped the connection because no replacement clip was available, and the PTL later alarmed and stopped sending chocolate to the buffer tank with a damaged connector noted.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-23T12:27:30.399Z"
+      },
+      "status": "Open; maintenance was still working the PTL problem at 10:21 MT and the replacement clip has to be ordered. The chat does not say whether the broken clip piece was recovered."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L3",
+      "title": "ML1 Best If Used By date truncated in QiSoft setup",
+      "summary": "Entering the full Best If Used By date in the ML1 QiSoft setup reduced it to a single digit because the field was numeric-only, which risks wrong date coding.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Grey Boscan",
+        "time_utc": "2026-12-23T13:57:04.542Z"
+      },
+      "status": "Field changed to text entry at 07:32 MT; retest requested and QA later confirmed flow wrap and lot code were correct, but the date-field retest result is not posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 Depositor 4 centerline: mass supply B fill level equal to limit",
+      "summary": "Fill level and limit were set to the same value on Depositor 4 mass supply B, outside the centerline range, which could cause a fault each time the hopper fills.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Shawn Jewkes",
+        "time_utc": "2026-12-23T16:25:43.32Z"
+      },
+      "status": "Open; return to the centerline range was requested and a new Dep 4 centerline check with a production break was proposed."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 line paused for temper out of range",
+      "summary": "The line was paused at 22:51 MT because temper read 0.9, out of range.",
+      "severity": "low",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-23T05:51:51.81Z"
+      },
+      "status": "No restart or recovery message appears in the window."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 temper and centerline excursions",
+      "summary": "ML1 logged a bad temper at 17:57 MT with chocolate stopped and an adjustment made, plus '2 out of spec' at 22:06 and '3 out of centerline' at 07:17 with no detail posted.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-23T00:57:34.08Z"
+      },
+      "status": "Temper was back in range at 18:25 MT the same evening; the spec and centerline items have no stated resolution."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 bars scored 'appearance needs improvement' with no corrective action recorded",
+      "summary": "The 06:15 MT organoleptic check noted minor scratching and curved edges on some bars; Preston Tregaskis pointed out the note records the defect but not what was done to fix it.",
+      "severity": "low",
+      "first_raised": {
+        "author": "ML4 WDS",
+        "time_utc": "2026-12-23T13:15:36.74Z"
+      },
+      "status": "A QA check about an hour later rated appearance acceptable; the corrective action was still not documented at window close."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L1",
+      "title": "Sollich 3 enrober chocolate buildup after scheduled reheat was not done",
+      "summary": "The enrober wire mesh stopped without an alarm and chocolate buildup was found in the screw drive; Katya Farnsworth asked why the scheduled reheat was not done last night.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "S3 Enrober",
+        "time_utc": "2026-12-23T14:30:20.337Z"
+      },
+      "status": "Resolved on shift; full reheat finished 09:24 MT, a partial reheat followed, and the line resumed at 11:47 MT. The reason the reheat was skipped has not been answered."
+    },
+    {
+      "plant": "L2",
+      "title": "Grinding area occupied by maintenance project; area needs cleaning and QA pass-off",
+      "summary": "Equipment from a project in the grinding area has been moved behind steel, and grinding cannot start until the area is cleaned to a level QA approves, with half of 15,000-18,000 units needed tonight.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-23T05:58:37.504Z"
+      },
+      "status": "Open; Hervin Herrera is working a clean and pass-off plan with Alex Mendoza and Mathew Draper, and the project will not finish today."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 PTL failed ATP, re-cleaned and passed",
+      "summary": "After the almond changeover wash, the PTL failed ATP at 04:02 MT and was cleaned again; the Sweco, magnet and filter basket had passed earlier.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Raoul Lubain",
+        "time_utc": "2026-12-23T11:02:34.513Z"
+      },
+      "status": "Resolved; PTL passed visual and ATP at 04:42 and 04:51 MT, and the basket filter, pot and components passed at 05:24 MT."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 caramel stain on Depositor 2 during teardown",
+      "summary": "Itzel Chavez reported a large caramel stain on Depositor 2 at 12:35 MT while it was disassembled for washing; the cause and whether it is residue from cleaning are not stated.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Itzel Chavez",
+        "time_utc": "2026-12-23T19:35:19.358Z"
+      },
+      "status": "Open; no follow-up on cleaning or verification at window close."
+    },
+    {
+      "plant": "L2",
+      "title": "Sanitizer sprayers stored behind supervisor desk",
+      "summary": "Hervin Herrera said sprayers belong in the wash room and must be used over a cart or table, not stored behind the supervisor desk.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-23T05:17:20.047Z"
+      },
+      "status": "Zack Kurtz said he would move them on 2nd shift tonight; the move is not yet confirmed."
+    }
+  ],
+  "allergen": [],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider a sign-off that the scheduled enrober reheat was completed, with an escalation if it is skipped \u2014 based on the Sollich 3 buildup in the screw drive that stopped the wire mesh from about 07:30 to 11:47 MT."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider requiring a shadow board count sign-off and a documented line search before startup whenever a tool is missing \u2014 based on the first-shift shadow board shortage of a pick and scissors on the flow wrapper that was also getting belt replacements."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider adding a tare and net-weight check to the almond sorting form and recording the sorter settings at each shift start \u2014 based on the reversed gross/net weights, unsaved sorter settings and mismatched defect weights on lots 74B13X174B and 74B13X274B."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider requiring QA or FM sign-off, with a retrieval check for the broken part, on any temporary repair such as taped connections near chocolate flow \u2014 based on the taped PTL cable connection after the clip broke off."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider adding a required corrective-action field to organoleptic checks that fail and a post-change retest of QiSoft fields \u2014 based on the ML4 'appearance needs improvement' entry with no action recorded and the truncated Best If Used By field on ML1."
+    }
+  ]
+}
