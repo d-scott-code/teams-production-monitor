@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-24",
+  "headline": {
+    "eyebrow": "Metal detector failure",
+    "text": "L1 S2 *metal detector* failed to catch test cards twice in one shift, and 25 cases are on hold for rerun."
+  },
+  "summary": "The L1 Sollich 2 metal detector needed two sensitivity changes and a hard reset before it passed verification at 21:30 MT. The root cause is not documented, and the 25 held cases have no recorded disposition. L3 had two improvised equipment repairs (duct tape, glove) and an overhead leak at L1 with no known source. All ATP results at L2 and L3 passed.",
+  "holds": [
+    {
+      "plant": "L1",
+      "title": "25 cases held for rerun through metal detector",
+      "summary": "Quality placed 25 cases of MM678 CPK pouches on hold after the metal detector failed test cards, so they can be rerun through the repaired detector.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Angelica Perez",
+        "time_utc": "2026-12-24T01:37:21.813Z"
+      },
+      "status": "On hold at window close; no rerun or release is recorded in chat."
+    }
+  ],
+  "food_safety": [
+    {
+      "plant": "L1",
+      "title": "S2 metal detector missed test cards, failed twice",
+      "summary": "At 18:10 MT the detector missed the blue S/S card and did not start the conveyor; after a first fix it failed again at 19:44 MT (red and green cards not synced to the reject bin), and the cards had been tested with no product on the belt.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Angelica Perez",
+        "time_utc": "2026-12-24T01:10:05.1Z"
+      },
+      "status": "Sensitivity changed 475 to 425, then 425 to 400, plus a hard reset; verification passed with no discrepancies at 21:30 MT, but no root cause is recorded."
+    },
+    {
+      "plant": "L1",
+      "title": "Overhead leak of unknown source, worsening",
+      "summary": "Joseph Scott reported a leak that was getting worse at 05:49 MT; it appears to come from the ceiling or the white vents, but the source and the area over product or equipment are not confirmed.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Joseph Scott",
+        "time_utc": "2026-12-24T12:49:22.483Z"
+      },
+      "status": "Open; maintenance (William Lopez) was asked to investigate at 11:36 MT, with no finding reported before the long-weekend shutdown."
+    },
+    {
+      "plant": "L3",
+      "title": "PTL pump power connector repaired with duct tape, then zip ties",
+      "summary": "The PTL pump failed because its power connector was held together with duct tape, and the temporary fix is zip ties because replacement outlets are not in inventory.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Nathan Ruiz",
+        "time_utc": "2026-12-23T19:54:45Z"
+      },
+      "status": "Open; zip-tie temporary repair in place and a part request has been sent."
+    },
+    {
+      "plant": "L3",
+      "title": "Glove used to hold hoses on line",
+      "summary": "Angel Cabrera found a glove tied tight to hold hoses in place, which is a foreign-material risk, and asked for zip ties instead.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Angel Cabrera",
+        "time_utc": "2026-12-24T04:46:02.903Z"
+      },
+      "status": "Resolved; Spencer Andrus fixed it at 23:21 MT."
+    },
+    {
+      "plant": "L3",
+      "title": "Worn infeed belt 6 replaced to avoid FM risk",
+      "summary": "Operators flagged infeed belt 6 as worn on its non-product-contact side and asked maintenance to replace it to avoid foreign material.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Angel Cabrera",
+        "time_utc": "2026-12-24T05:13:37.759Z"
+      },
+      "status": "Resolved; maintenance replaced the belt and it passed ATP at 01:27 MT."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L3",
+      "title": "Temper too high stopped depositing; centerlines out of spec",
+      "summary": "Depositing stopped at 14:03 MT because the temper was too high, and crystallization was lowered from 80.6 to 80.2; the Imperial centerline report showed 3 values out of spec, then 2 at 17:04 MT.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-23T21:03:38.103Z"
+      },
+      "status": "Depositing resumed at 14:22 MT; the 3 out-of-range values were attributed to QISOFT recording PTL temperatures in standby mode, but the cause of the 2 later out-of-spec values was not explained."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L1",
+      "title": "Matrix belt cover removed and left on table",
+      "summary": "A cover installed on the Matrix machine belts for visitors was found sitting on a table, and Elizabeth Hernandez asked team leads to confirm that parts removed for cleaning are always reinstalled.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Elizabeth Hernandez",
+        "time_utc": "2026-12-23T23:13:02.072Z"
+      },
+      "status": "Open; Joseph Scott said he would follow up with team leads, and reinstallation is not confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "Truffle line melting tank swab deferred",
+      "summary": "Preston Tregaskis chose to hold the ATP swab on the melting tank until maintenance finishes, since the tank will be inspected again afterward; the tank looks clean.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-24T05:21:57Z"
+      },
+      "status": "Open; swab pending completion of maintenance work, with the holiday shutdown starting."
+    }
+  ],
+  "allergen": [
+    {
+      "plant": "L3",
+      "title": "Unidentified item stored next to wheat cabinet",
+      "summary": "Tyson Fausett left an item next to the wheat cabinet until a permanent home is found; the message does not say what it is, so cross-contact risk cannot be assessed.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Tyson Fausett",
+        "time_utc": "2026-12-24T07:16:43.014Z"
+      },
+      "status": "Open; temporary location, and no permanent storage is assigned."
+    }
+  ],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider adding a metal detector startup and changeover check that tests cards with product on the belt and confirms reject-bin sync, plus a documented root-cause step after any failed verification \u2014 based on the S2 detector missing test cards twice after the jar-to-pouch changeover, with the first tests run on an empty belt."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider adding a sign-off to the Level 2 clean and visitor-prep checklists that every removed cover or guard is reinstalled \u2014 based on the Matrix belt cover found sitting on a table."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider adding a ceiling, vent and water-source walk-through to the long-weekend shutdown checklist, with a named owner for the leak \u2014 based on the worsening leak of unknown source reported at 05:49 MT."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider a temporary-repair rule that requires FSQA sign-off and a target date for any duct tape, zip tie or improvised fixes, and stocking spare PTL pump power connectors \u2014 based on the duct-taped PTL connector and the glove used to hold hoses."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider setting separate standby and production centerline targets in QISOFT so false out-of-spec flags do not mask real temper drift \u2014 based on 3 centerline values out of spec at 14:53 MT that were traced to standby-mode recording."
+    }
+  ]
+}
