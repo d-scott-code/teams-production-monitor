@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-28",
+  "headline": {
+    "eyebrow": "Line down",
+    "text": "L2 ML2 sat idle *7 hours* (06:56 to 14:14) on a failed PTL PLC, and L3 ML1 still has 2 metal-detector hits with no confirmed source."
+  },
+  "per_plant_summary": {
+    "L1": "Sollich 2 lost time to an M14 belt hard fault from 06:05 until the servo drive was replaced at 08:39, and the line paused again at 12:42 for a loose Cavanna 3 forming plate with 3 bolts missing. Sollich 1 paused about 29 minutes (07:08 to 07:37) for IMS staffing and missing stickers.",
+    "L2": "ML2 stopped depositing at 06:56 after the PTL PLC failed and ran again at 14:14, partly because we held it through first shift to help short-staffed L1. FFS, ML3 and ML2 FW each had 3 to 6 minute stops (FFS had two, ML3 had two) and all were back running.",
+    "L3": "ML1 had a rough Monday startup: auger mixer alarm, closed glycol valves, a PTL heater left off and a broken inclusion hopper cable, plus 2 metal pieces (1mm and 2mm) rejected by the metal detector at 08:48 and 08:58. ML4 posted routine checks and shift change with no problems."
+  },
+  "notes": [
+    {
+      "plant": "L1",
+      "text": "Allergen control is keeping s'mores out of the kitchen staging area (Charity Young, 10:03)."
+    },
+    {
+      "plant": "L1",
+      "text": "Allfill capper settings are now password protected; operators can view settings but not edit them (Leon Brueger, 13:10)."
+    },
+    {
+      "plant": "L1",
+      "text": "Sollich 2 only needs 105 cases of BUC, so the line paused at 15:37 to begin changeover."
+    },
+    {
+      "plant": "L2",
+      "text": "ML2 was held down through the rest of first shift so the team could help short-staffed L1; Maria Moron Quintero approved at 08:01."
+    },
+    {
+      "plant": "L2",
+      "text": "Almond sorting process posted at 08:07; do not throw anything away without Kathleen, Ashlee, Alan or Chad approval. Item 10186 is ready and 10205 was offloaded at 11:06."
+    },
+    {
+      "plant": "L3",
+      "text": "ML1 will add post-cleaning verification steps to the Imperial and PTL shutdown checklists after today's startup problems."
+    },
+    {
+      "plant": "L3",
+      "text": "ML1 runs almond until flow wrap runs out; at 10 mpm the on-hand flow wrap lasts to 1/5/27 or earlier once scrap is counted."
+    }
+  ],
+  "resolved": [
+    {
+      "plant": "L1",
+      "title": "Sollich 2 M14 belt hard fault",
+      "summary": "The Cavanna conveyor M14 belt had a hard fault and the line was paused while maintenance troubleshot it.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-28T13:05:31.102Z"
+      },
+      "resolution": "Cleared at 08:39 \u2014 \"Maintenance identified that the servo drive was bad and got it replaced. We are starting up the line\" (Katya Farnsworth); Leon Brueger confirmed \"Now working correctly.\""
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 1 paused: no IMS staff, no stickers",
+      "summary": "Sollich 1 was paused at 07:08 for lack of IMS personnel and no stickers for production.",
+      "priority": "P1",
+      "category": "Staffing",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-28T14:08:14.645Z"
+      },
+      "resolution": "Cleared at 07:37 \u2014 \"Line is back up and running\" (Katya Farnsworth)."
+    },
+    {
+      "plant": "L1",
+      "title": "Cavanna 3 film misaligned, Cavanna 4 infeed rails off",
+      "summary": "Cavanna 3 film shifted to one side because the operator read the centerline from the back of the ring; Cavanna 4 jaw carrier height was also found at 13 instead of 20.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Erandy Garcilazo Ceja",
+        "time_utc": "2026-12-28T17:57:54.168Z"
+      },
+      "resolution": "Corrected at 10:57 \u2014 Cavanna 3 ring \"put back on CL\" with photo eye and rails realigned, and Cavanna 4 \"realigned all infeed rails\" (Erandy Garcilazo Ceja)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sucrotherm overflow valve open during weekend check",
+      "summary": "The Sucrotherm overflow valve was open and dumping water when maintenance walked by.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "William  Lopez",
+        "time_utc": "2026-12-28T02:12:13.201Z"
+      },
+      "resolution": "Cleared Sunday evening \u2014 pump power shut off, pressure released, restarted: \"No more water being dumped out\" (William Lopez)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 razor ultrasonic not working",
+      "summary": "The ultrasonic feature on the Sollich 2 razor was not working correctly at startup.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S2 Enrober",
+        "time_utc": "2026-12-28T12:19:11.303Z"
+      },
+      "resolution": "Cleared at 05:51 \u2014 \"This has been reset.\" (Chris Jeffs)"
+    },
+    {
+      "plant": "L1",
+      "title": "Coconut oil hose clogged at Sollich 3 startup",
+      "summary": "The hose was clogged after the long weekend and delayed kitchen startup; operators ask that hoses be drained before long weekends.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S3 Enrober",
+        "time_utc": "2026-12-28T15:03:08.582Z"
+      },
+      "resolution": "Hose was washed, a delay of about 15 minutes, and production started at 06:40 (S3 Enrober)."
+    },
+    {
+      "plant": "L1",
+      "title": "S'more MX spec still showing V1 pouches",
+      "summary": "The S'more MX spec still listed V1 pouches and needed updating.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-28T19:34:35.286Z"
+      },
+      "resolution": "Cleared at 13:13 \u2014 \"this is updated in SC now.\" (Candon Watt)"
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 down on failed PTL PLC",
+      "summary": "The PTL PLC failed at about 04:05; the spare from L1 was an older version that could not be programmed, so depositing stopped at 06:56 when the buffer tank hit 20%.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-28T11:05:57.893Z"
+      },
+      "resolution": "PTL running at 09:41 (\"PTL is running\"), line restarted at 14:14 \u2014 \"Line is running\" (Alex Mendoza)."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 down on broken sensor b298",
+      "summary": "ML3 went down at 06:13 on a broken sensor b298 with no spare on hand, and maintenance tried to repair the broken one.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-28T13:13:49.524Z"
+      },
+      "resolution": "Cleared at 06:16 \u2014 \"Line is running\" (Alex Mendoza)."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS late start: film routed wrong",
+      "summary": "FFS did not start at shift open because the film was routed wrong; maintenance re-threaded it and re-taught the print mark sensor.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-28T13:26:04.056Z"
+      },
+      "resolution": "Cleared at 07:04 \u2014 \"Line was up at 7am\" (Alex Mendoza)."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS film jamming on roll changes",
+      "summary": "FFS went down at 08:53 while maintenance adjusted the shoulder because film keeps jamming during roll changes.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-28T15:53:07.431Z"
+      },
+      "resolution": "Cleared at 08:56 \u2014 \"Line is back up\" (Alex Mendoza)."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 down on demolding rear cover plate",
+      "summary": "ML3 went down at 14:14 with a demolding rear cover plate issue while maintenance worked on it.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 3 Filler",
+        "time_utc": "2026-12-28T21:14:29.359Z"
+      },
+      "resolution": "Cleared at 14:26 \u2014 \"Line start running\" (Molding Line 3 Pack)."
+    },
+    {
+      "plant": "L2",
+      "title": "ML2 line stopped on sensor B19",
+      "summary": "ML2 stopped at 14:21 over problems with sensor B19.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "ML2 FW",
+        "time_utc": "2026-12-28T21:21:00.702Z"
+      },
+      "resolution": "Cleared at 14:27 \u2014 \"Line running\" (ML2 FW)."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 down on broken label",
+      "summary": "ML3 went down at 15:28 with a broken label.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 3 Pack",
+        "time_utc": "2026-12-28T22:28:46.366Z"
+      },
+      "resolution": "Cleared at 15:34 \u2014 \"Line running again\" (Molding Line 3 Pack)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 auger mixer alarm, hopper would not reset",
+      "summary": "The auger mixer alarm blocked ML1 startup even though the sensors checked out fine.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T11:37:08.79Z"
+      },
+      "resolution": "Cleared at 07:07 \u2014 \"Auger is now operational after swapping out the safety switch communication cable\" (Nathan Ruiz)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 hopper glycol valves closed",
+      "summary": "Glycol valves behind the hoppers were found closed at startup, so the hoppers could not reach temperature.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T12:07:28.231Z"
+      },
+      "resolution": "Cleared at 05:32 \u2014 \"Valves are open and haven't noticed any leaks\" (Nathan Ruiz); at 06:16 ML1 reported \"we have temper, and the hoppers are at temperature.\""
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 machine delivered with centerlines out of spec",
+      "summary": "Second shift received ML1 with 3 data points outside the control limits and later 2 centerlines out of spec.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T21:18:10.767Z"
+      },
+      "resolution": "Adjusted at 15:09 \u2014 \"Adjustment made\" (Imperial, to Shawn Jewkes)."
+    }
+  ],
+  "needs_attention": [
+    {
+      "plant": "L1",
+      "title": "Cavanna 3 forming plate loose, door fell",
+      "summary": "The Cavanna 3 door fell at 10:46 and the forming plate is missing 3 bolts with stripped threads, so the line paused for accumulation; the plate before the Cavanna had 4 loose bolts that were tightened.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Erandy Garcilazo Ceja",
+        "time_utc": "2026-12-28T17:46:51.378Z"
+      },
+      "status": "Chris was working on the Cavanna 3 plate at 12:42; no repair confirmation or restart posted."
+    },
+    {
+      "plant": "L1",
+      "title": "No experienced Cavanna operators today and tomorrow",
+      "summary": "Sollich 2 paused at 09:15 to pass accumulation (30 bins) and expects a struggle on Cavanna with no experienced operators today or tomorrow.",
+      "priority": "P2",
+      "category": "Staffing",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-28T16:15:03.287Z"
+      },
+      "status": "Most bins were passed and the line restarted at 10:25, but the operator gap still stands for today and tomorrow."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 final piece weight high",
+      "summary": "The final piece weighed 24.7 to 24.9 g against a 23 g target after a change toward 24 g was reversed; the product is going into a bulk box.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Constanza Araya",
+        "time_utc": "2026-12-28T19:45:22.957Z"
+      },
+      "status": "Katya Farnsworth said at 12:48 \"that was our mistake. Weights should be good shortly\"; no re-check posted."
+    },
+    {
+      "plant": "L1",
+      "title": "Cashews (10311) running low on Sollich 3",
+      "summary": "At 14:50 Sollich 3 had 1h30 to 2 hours of coconut cashews (10311) left plus about 30 minutes on the bed; the schedule chat says 1.5 pallets on the line last about 2 hours and to triple-check all nuts are on hand.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Curt Willis",
+        "time_utc": "2026-12-28T20:48:51.963Z"
+      },
+      "status": "Last update 14:50 with no confirmation more cashews are staged."
+    },
+    {
+      "plant": "L1",
+      "title": "MM3 thermocouple cable broken",
+      "summary": "The thermocouple cable on MM3 is broken and William Beattie was tagged for repair.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Caleb York",
+        "time_utc": "2026-12-28T23:19:05.841Z"
+      },
+      "status": "Reported at 16:19 with no response before window close."
+    },
+    {
+      "plant": "L1",
+      "title": "Kitchen 1 coconut system pipe clogged",
+      "summary": "The coconut-based system pipe in Kitchen 1 was clogged at startup.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S1 Kitchen",
+        "time_utc": "2026-12-28T12:38:57.816Z"
+      },
+      "status": "Reported at 05:38 with no clear follow-up, though Sollich 1 was running again by 07:37."
+    },
+    {
+      "plant": "L1",
+      "title": "Leak reported, asked to contain it",
+      "summary": "Estarli Ermisz asked in Spanish at 15:24 for someone to contain a leak; the location is not in the text (a photo may be attached).",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Estarli Ermisz",
+        "time_utc": "2026-12-28T22:24:10.555Z"
+      },
+      "status": "No reply before window close."
+    },
+    {
+      "plant": "L2",
+      "title": "Shadow board missing pick and scissors",
+      "summary": "The ML2 shadow board is missing one pick and the scissors.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "ML2 FW",
+        "time_utc": "2026-12-28T12:53:47.704Z"
+      },
+      "status": "Still missing at the 14:06 start of second shift."
+    },
+    {
+      "plant": "L2",
+      "title": "York pallets possibly outside L2",
+      "summary": "Alan Todd asked Luis Pino to confirm all York pallets are in L2, since one shows in SE42-02B and one in SW15-33A.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Alan Todd",
+        "time_utc": "2026-12-28T22:47:55.324Z"
+      },
+      "status": "Raised at 15:47 with no reply."
+    },
+    {
+      "plant": "L2",
+      "title": "Centerlines not posted at start of shift",
+      "summary": "Alan Todd reminded ML3, ML2 and FFS teams at 16:01 that centerlines must be posted at the start of each shift, as with the paper copies.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Alan Todd",
+        "time_utc": "2026-12-28T23:01:14.531Z"
+      },
+      "status": "Mathew Draper said \"I will follow up\"; ML2 FW posted at 16:05 and VFFS at 16:11, with no post from ML2 Depositor or ML3 for second shift."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 metal detector rejects, 1mm and 2mm metal",
+      "summary": "Metal pieces of about 1mm (08:48) and 2mm (08:58) were found in rejected bars; a third hit stops the line, and the rotary valve is the suspected source.",
+      "priority": "P1",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Jenny Medina",
+        "time_utc": "2026-12-28T15:48:03.315Z"
+      },
+      "status": "Rotary valve not confirmed (the line would need to stop to check); a screen check at 13:22 found no foreign material."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 PTL heater off, chocolate frozen",
+      "summary": "The PTL tank heater was received off, so the chocolate was solid and the screen read 0%; hoses also leaked at startup until a quick connect on a heating-loop return was found unseated at 09:48.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T13:04:48.275Z"
+      },
+      "status": "At 12:58 the buffer tank was gradually refilling from 32% while chocolate is added to the PTL a little at a time; no full recovery confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 Bosch chain loose, infeed belt broken",
+      "summary": "Flow-wrap reported the Bosch chain loose, the input/infeed belt broken and one vertical light strip dark.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 1 Flow-Wrap",
+        "time_utc": "2026-12-28T13:35:59.113Z"
+      },
+      "status": "Reported 06:35 to 06:47 with no repair confirmation."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 inclusion hopper cable failing",
+      "summary": "The inclusion hopper lost suction at 07:15 and was revived by cleaning contact points; there is no spare cable and port 3 on the communication cable is stripped.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Grey Boscan",
+        "time_utc": "2026-12-28T14:15:32.358Z"
+      },
+      "status": "Working since 07:38, but Nathan Ruiz says a new cable is needed because \"it's not going to last much longer.\""
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 Donner belt 3 vertical belt won't start",
+      "summary": "The vertical belt on Donner belt 3 won't turn on and the second-shift lead was notified.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T21:26:13.09Z"
+      },
+      "status": "Lead notified at 14:26; no fix confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "Checks logged with future timestamps, wrong lot",
+      "summary": "A temper check set to 17:29 pushed future start times onto ML1 events, so new events inherit the first-shift lot and the lot must be entered by hand on every event.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-28T21:51:51.927Z"
+      },
+      "status": "Workaround at 15:31: enter the lot manually until after 17:30 when it should self-correct; Robert Villarreal locked the time-edit option."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 bad temper stopped chocolate feed",
+      "summary": "At 15:37 ML1 stopped sending chocolate after a bad temper reading.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T22:37:23.229Z"
+      },
+      "status": "Adjustment made at 15:40 and \"Temper is better\" at 15:56; no confirmation chocolate feed resumed."
+    },
+    {
+      "plant": "L3",
+      "title": "Restroom not flushing, ceiling tile down",
+      "summary": "Weekend maintenance found a restroom not working (Efrain Rodriguez: it \"wasn't flashing water\") and a ceiling tile off.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "William  Lopez",
+        "time_utc": "2026-12-28T02:16:10.539Z"
+      },
+      "status": "Cause of the restroom fault was identified, but no repair or tile fix was reported."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 C5 belt misaligned",
+      "summary": "The C5 belt is misaligned and needs a maintenance adjustment.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 1 Flow-Wrap",
+        "time_utc": "2026-12-28T13:51:59.662Z"
+      },
+      "status": "No follow-up in the chat."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 glycol between smiling and frowning faces",
+      "summary": "The glycol indicator sits between the smiling and frowning faces at second-shift start.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T21:35:08.616Z"
+      },
+      "status": "Reported at 14:35 with no follow-up."
+    }
+  ]
+}

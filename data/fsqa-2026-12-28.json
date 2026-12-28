@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-28",
+  "headline": {
+    "eyebrow": "Metal in product",
+    "text": "L3 ML1 metal detector rejected bars holding *2 metal fragments* (1 mm and 2 mm) by 08:58, and the source is still unconfirmed."
+  },
+  "summary": "We have no formal holds logged today, but 3 food-safety items are open. They are the ML1 metal fragments at L3, 3 missing forming-plate bolts on L1 Sollich 2 Cavanna 3, and a pick and scissors missing from the L2 ML2 shadow board across two shift checks. L3 ML1 also has a lot-assignment records problem you should know about.",
+  "holds": [],
+  "food_safety": [
+    {
+      "plant": "L1",
+      "title": "Missing forming-plate bolts on Sollich 2 Cavanna 3",
+      "summary": "Cavanna 3 forming plate was loose with 3 bolts missing and stripped threads, and the plate ahead of it had 4 loose bolts that let product jump; the 3 missing bolts were not reported as located.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-28T19:42:55.855Z"
+      },
+      "status": "Maintenance was repairing the plate at 12:42 and the 4 loose bolts were tightened; no search for the missing bolts or product check is documented, and the Cavanna 3 door also fell at 10:46."
+    },
+    {
+      "plant": "L2",
+      "title": "Pick and scissors missing from ML2 shadow board",
+      "summary": "ML2 first shift reported 1 pick and scissors missing from the shadow board at 05:53, and second shift reported the same items still missing at 14:06, so the tools are unaccounted for across two shift checks.",
+      "severity": "high",
+      "first_raised": {
+        "author": "ML2 FW",
+        "time_utc": "2026-12-28T12:53:47.704Z"
+      },
+      "status": "Open: no search, line inspection, or QA sign-off is documented in chat."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 metal detector rejects bars with metal fragments",
+      "summary": "Two bars rejected by the ML1 metal detector held metal pieces (about 1 mm at 08:48 and about 2 mm at 08:58); operators and maintenance suspect the rotary valve after the hopper wash, and the line stops only on a third hit.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Jenny Medina",
+        "time_utc": "2026-12-28T15:48:03.315Z"
+      },
+      "status": "Investigation ongoing: rotary valve source unconfirmed, screen checked at 13:22 with no FM found, and second-shift metal detector reported running correctly at 14:36; no hold or disposition of other bars is documented."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L1",
+      "title": "Cavanna 3 and 4 setup errors found on Sollich 2",
+      "summary": "Cavanna 3 centerline was read from the back of the ring, which pushed the film to one side, and Cavanna 4 jaw carrier height was set at 13 instead of 20.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Erandy Garcilazo Ceja",
+        "time_utc": "2026-12-28T17:57:54.168Z"
+      },
+      "status": "Corrected on shift (ring back on centerline, photo eye and rails realigned, Cavanna 4 infeed rails realigned); disposition of product made before correction is not documented."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 final piece overweight",
+      "summary": "Final piece weight ran 24.7-24.9 g against a 23 g target after a changeover to 24 g was reversed, and the product was going into a bulk box.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Constanza Araya",
+        "time_utc": "2026-12-28T19:45:22.957Z"
+      },
+      "status": "Operator acknowledged the error at 12:48 and said weights would be good shortly; no hold or net-content check on the overweight product is documented."
+    },
+    {
+      "plant": "L2",
+      "title": "Centerlines not posted at start of shift",
+      "summary": "At 16:01-16:02 Alan Todd told ML3, ML2 and VFFS crews to post centerlines at the start of every shift, as with the paper copies.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Alan Todd",
+        "time_utc": "2026-12-28T23:01:14.531Z"
+      },
+      "status": "Partly closed: the Mathew Draper acknowledged and will follow up, and ML2 2nd shift and VFFS posted centerlines at 16:05 and 16:11."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 second-shift centerline deviations",
+      "summary": "At 14:18 the machine was delivered with 3 data points outside control limits, the flow wrap was received with 1 out of centerline at 14:37, and 2 centerlines were reported out of spec at 14:56.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T21:18:10.767Z"
+      },
+      "status": "Adjustment made at 15:09 and again at 15:40; no product impact is noted."
+    },
+    {
+      "plant": "L3",
+      "title": "Future-time stamps tie ML1 checks to wrong lot",
+      "summary": "Someone changed the time on a temper check to 17:29, so later ML1 checks and the 5S startup inherited a future time and first-shift lot number, and the shift now has to enter the lot manually on every event.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-28T21:51:51.927Z"
+      },
+      "status": "Open: the time option was locked down and manual lot entry is the workaround until after 17:30; some events could not be corrected, and the backend reportedly holds the correct timestamps."
+    },
+    {
+      "plant": "L1",
+      "title": "S'more MX spec showed V1 pouches",
+      "summary": "Sollich 3 still showed V1 pouches on the S'more MX spec while QiSoft was reported correct.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-28T19:34:35.286Z"
+      },
+      "status": "Resolved: the spec was updated in SC at 13:13."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 bad temper stopped chocolate feed",
+      "summary": "Second shift reported bad temper at 15:37 and stopped sending chocolate to the line; earlier today the PTL tank heater was found off with chocolate solid.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T22:37:23.229Z"
+      },
+      "status": "Resolved on shift: adjustment made and temper reported better at 15:56."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L3",
+      "title": "Restroom out of order and ceiling tile down after weekend",
+      "summary": "The weekend maintenance walkthrough found a restroom that was not working (not flushing water) and a ceiling tile off the ceiling, with the cause of each unknown.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "William  Lopez",
+        "time_utc": "2026-12-28T02:16:10.539Z"
+      },
+      "status": "Open: no repair or cause is confirmed in chat."
+    },
+    {
+      "plant": "L1",
+      "title": "Leak reported with no source given",
+      "summary": "Estarli Ermisz asked in Spanish at 15:24 that someone contain a leak, with an image attached that we cannot see.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Estarli Ermisz",
+        "time_utc": "2026-12-28T22:24:10.555Z"
+      },
+      "status": "Open: location, source and containment are not confirmed."
+    }
+  ],
+  "allergen": [
+    {
+      "plant": "L1",
+      "title": "S'mores banned from kitchen staging area",
+      "summary": "Allergen control is keeping s'mores out of the kitchen staging area, and Charity Young asked that teams be told.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Charity Young",
+        "time_utc": "2026-12-28T17:03:57.258Z"
+      },
+      "status": "Open: reminder posted; no cross-contact event is reported."
+    }
+  ],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider adding a fastener count and torque check on Cavanna forming plates to the startup checklist \u2014 based on 3 missing bolts on Cavanna 3 and 4 loose bolts on the preceding plate."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider a QA verification of Cavanna 3 and 4 critical settings (jaw carrier height, centerline reading point) before release to run \u2014 based on the 13 vs 20 jaw height on Cavanna 4 and the Cavanna 3 centerline read from the wrong side of the ring."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a missing-tool escalation step (search, line inspection, QA sign-off) before a shift starts with a missing shadow-board item \u2014 based on the pick and scissors missing from ML2 at both 05:53 and 14:06."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a QA check at shift start that centerlines are posted for each line \u2014 based on the same centerline reminder going to ML3, ML2 and VFFS at 16:01-16:02."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider adding a rotary valve and hopper inspection (edges and wear) to the ML1 post-cleaning and shutdown checklists, which are already being revised \u2014 based on the 1 mm and 2 mm metal pieces rejected at 08:48 and 08:58 and the suspected rotary valve."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider a shift-start check that each new ML1 event carries the correct lot and time \u2014 based on the future-time temper check that attached first-shift lot numbers to later checks."
+    }
+  ]
+}
