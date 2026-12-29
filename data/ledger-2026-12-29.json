@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-29",
+  "headline": {
+    "eyebrow": "Safety flag",
+    "text": "L1 Cavanna back doors could be opened while the machine kept *running*, and the L3 audit request has no reply, with 23 problems still open across the plants."
+  },
+  "per_plant_summary": {
+    "L1": "Sollich 3 lost MM3 to a broken thermocouple cable, slowed from 48 to 40, then stopped the caramel depositor at 16:42 when nuts ran out. Sollich 2's detailer snapped at 11:55 with the bottomer down, and we are 25 people short today.",
+    "L2": "No line stops were reported. Item 10186 is short for L2 with about 20k lbs sitting in Springville, and the sorting conveyor still has a Teflon gap waiting on maintenance.",
+    "L3": "ML1 was down about 3 hours after the chain jumped a tooth at 03:33, with a test run at 06:52, and Donner belt 3 stopped twice before a new power cord went in. ML4 ran steadily, including a 9-minute TG3 belt swap, though a washer was found in a rejected mold."
+  },
+  "notes": [
+    {
+      "plant": "L1",
+      "text": "Sollich 4 changed over from BEQ sea salt to BEQ chocolate; pre-op was ready at 12:29 and the gluten-free test came back negative at 13:39."
+    },
+    {
+      "plant": "L1",
+      "text": "The V2 flow wrap for SRS is not on hand, so the line switched to V3 SNS (Katya Farnsworth, 08:54)."
+    },
+    {
+      "plant": "L1",
+      "text": "Sollich 2 detailer passed ATP at 12:46 after repair; root cause was hardened caramel build-up."
+    },
+    {
+      "plant": "L3",
+      "text": "ML4 3rd shift hit a million pieces, per Shawn Jewkes at 07:02."
+    }
+  ],
+  "resolved": [
+    {
+      "plant": "L1",
+      "title": "S1 tunnel 1 belt slow and jerky after C4 stop",
+      "summary": "The C4 belt stopped on a frequency issue, the line paused for the pile-up, and tunnel 1 then ran slow and jerky.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Joseph Scott",
+        "time_utc": "2026-12-29T12:32:26.584Z"
+      },
+      "resolution": "Cleared at 06:04 \u2014 tunnel 1 faulted on line velocity limit, \"Reset and is running again\" (Joseph Scott)."
+    },
+    {
+      "plant": "L1",
+      "title": "S4 line stopping at metal detector",
+      "summary": "The line kept stopping at the metal detector and a cracked sensor was suspected.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S4 Pack Tablet",
+        "time_utc": "2026-12-29T15:58:30.015Z"
+      },
+      "resolution": "Cleared at 12:54 \u2014 the cause was bent knife fingers jamming film at the print image sensor, \"This has been repaired\" (Chris Jeffs); a replacement for the cracked sensor is being ordered."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 Donner belt 3 stopping, Bosch down",
+      "summary": "Vertical belt on Donner belt 3 would not turn on and stopped twice more, shutting Bosch and routing all product to the Cavanna.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T21:26:13.09Z"
+      },
+      "resolution": "Maintenance found 2 open lines in the power cord and installed a new one at 12:03; by 13:13 Imperial reported \"the Bosch unit is already running well.\""
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 chain skipping a tooth, line down",
+      "summary": "The ML1 mold chain made an unusual noise and was stopped at 03:33; the south chain jumped a tooth and a roller bearing was sliding on its shaft.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-29T10:33:00.382Z"
+      },
+      "resolution": "Cleared around 06:52 \u2014 \"Molds are level and after test running at 5 nothing out of the ordinary was noticed\" (Nathan Ruiz); no frame-rubbing concern, and the line was producing and checked by 10:57."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 bad temper, chocolate feed stopped",
+      "summary": "Chocolate sending was stopped on a bad temper and an adjustment was made.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T22:37:23.229Z"
+      },
+      "resolution": "Cleared at 15:56 \u2014 \"Temper is better\" (Imperial), after the adjustment at 15:40."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 TG3 shut down for red belt",
+      "summary": "TG3 was shut down to replace a red belt.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "ML4 TG",
+        "time_utc": "2026-12-29T10:27:11.518Z"
+      },
+      "resolution": "Back up at 03:36 \u2014 \"TG3 RUNNING\" (ML4 TG), about 9 minutes after the shutdown."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 Dorner belt 1 VFD shutting off",
+      "summary": "The VFD on Dorner belt 1 kept turning off and maintenance was called.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Raoul Lubain",
+        "time_utc": "2026-12-29T13:38:15.879Z"
+      },
+      "resolution": "Cleared at 06:42 \u2014 \"Maintenance fixed it ( Kavin) it was a connection issue\" (Raoul Lubain)."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 centerlines out of spec at 14:56",
+      "summary": "Two centerlines were out of spec after the machine arrived with 3 data points outside control limits.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-28T21:56:49.809Z"
+      },
+      "resolution": "Cleared at 15:09 \u2014 \"Adjustment made\" (Imperial) to Shawn Jewkes."
+    }
+  ],
+  "needs_attention": [
+    {
+      "plant": "L1",
+      "title": "S3 MM3 thermocouple broken, out of nuts",
+      "summary": "MM3 going down built about 10 bins of accumulation, line speed was cut from 48 to 40 (SRR is 32) on MM4 and MM5, and nuts ran out with about 150 lbs left at 16:23.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Caleb York",
+        "time_utc": "2026-12-28T23:19:05.841Z"
+      },
+      "status": "Caramel depositor stopped at 16:42 and bed emptying with line clearance began; no thermocouple repair or restart was confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "S4 paper cutter out, chiller down",
+      "summary": "The line stopped because the paper cutter was out for repair, and the chiller is down so caramel comes out soft and is being pulled.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S4 Pack Tablet",
+        "time_utc": "2026-12-29T14:37:11.136Z"
+      },
+      "status": "Production restart and changeover started at 08:06; paper cutter return and chiller repair are not confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "S2 detailer snapped, bottomer down",
+      "summary": "Maintenance pulled the detailer for repair and S2 went into reheat because the bottomer is completely down; root cause is hardened caramel build-up.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-29T18:55:12.574Z"
+      },
+      "status": "Detailer ATP passed at 12:46 and the line posted \"We are tempering\" at 13:15; no explicit restart of the bottomer was confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "Leaking tote on floor",
+      "summary": "A tote is leaking, and the area needed cleaning with a request to find a real solution.",
+      "priority": "P2",
+      "category": "Other",
+      "first_raised": {
+        "author": "Estarli Ermisz",
+        "time_utc": "2026-12-28T22:24:10.555Z"
+      },
+      "status": "Area is clean as of 06:13, but a container is left under the tote because it is still leaking."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 tunnel 2 door seals broken",
+      "summary": "Tunnel 2 teardown found a broken door seal that looks previously repaired, and a pin was also reported broken.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-29T02:36:22.804Z"
+      },
+      "status": "Caleb York found one more broken seal at 20:33 and wants all other tunnels checked so repairs can cure; no repair confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 tunnel 2 belt washer sensor broken",
+      "summary": "The operator preparing the tunnel 2 belt washer found the sensor broken.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-29T05:48:58.671Z"
+      },
+      "status": "Escalated to Caleb York, Bryant McCormick, Dakota Adair and Curt Willis at 22:48; no fix reported."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 4 short on 10318 Ciranda cocoa liquor",
+      "summary": "We have 292 lbs of 10318 against 649 lbs needed for the Sollich 4 work order and expect to run out early in 2nd shift.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Ricardo Tovar",
+        "time_utc": "2026-12-29T12:57:57.343Z"
+      },
+      "status": "Delivery is delayed to tomorrow (12/30) per Kirk Nickel at 11:24; if we run out, shut down and clean, with no return to regular BEQ."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 maintenance cannot cover teardown",
+      "summary": "Maintenance cannot help with inclusion belt and hopper teardown or the MD, so we are doing bed depositor, Z-cross conveyor and Z-cereal belt ourselves with 3 other lines running.",
+      "priority": "P2",
+      "category": "Staffing",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-29T14:17:53.108Z"
+      },
+      "status": "MD is left for the following shift as of 07:17."
+    },
+    {
+      "plant": "L1",
+      "title": "S3 enrober reclean, no soap in wash area 3",
+      "summary": "Cleaning problems were found in the enrober internal area, floor and screws, and wash area 3 had no soap with the dilution hose disconnected.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Mary Montilla",
+        "time_utc": "2026-12-29T14:32:52.427Z"
+      },
+      "status": "Jorel Gourdin said at 10:43 he would get soap over; reclean and soap restoration are not confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "25 people short, attainment at risk",
+      "summary": "L1 is 25 people short today, so hitting attainment may be difficult.",
+      "priority": "P2",
+      "category": "Staffing",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-29T14:57:38.26Z"
+      },
+      "status": "Called out at 07:57 to Curt Willis and Daniel Bringas; no backfill reported."
+    },
+    {
+      "plant": "L1",
+      "title": "S1 Sweco dumping chocolate daily",
+      "summary": "The Sweco is dumping a lot of chocolate every day and the sensor may be at fault; the tower was aligned after calibration but needs recalibration.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "S1 Enrober",
+        "time_utc": "2026-12-29T18:42:40.893Z"
+      },
+      "status": "Robert Villarreal said at 11:59 he could be out in 15 minutes; no recalibration result reported."
+    },
+    {
+      "plant": "L2",
+      "title": "Sorting conveyor Teflon gap",
+      "summary": "The Teflon piece at the bottom of the sorting conveyor is misaligned and leaves a large gap.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Gustavo Rodas",
+        "time_utc": "2026-12-29T07:57:50.528Z"
+      },
+      "status": "Maintenance was working on closing the gap as of 00:57; no completion reported."
+    },
+    {
+      "plant": "L2",
+      "title": "Item 10186 short for L2 production",
+      "summary": "L3 says all 10186 is tied to a line or on hold, while Springville shows about 20k lbs available with only 1,100 lbs on hold or expired.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Luis Pino",
+        "time_utc": "2026-12-29T18:53:21.252Z"
+      },
+      "status": "Martin Carlos posted the Springville stock at 13:02 and Luis Pino acknowledged; no transfer or ETA to L2 yet."
+    },
+    {
+      "plant": "L3",
+      "title": "Cavanna back-door interlocks failed (L1 find)",
+      "summary": "On L1 the Cavanna back doors could be opened while running without stopping the machine, and Blake is asked to audit L3 Cavannas.",
+      "priority": "P1",
+      "category": "Safety",
+      "first_raised": {
+        "author": "Benjamin Hicks",
+        "time_utc": "2026-12-29T16:50:45.296Z"
+      },
+      "status": "Audit request posted at 09:50 with no reply; neither the L1 fix nor an L3 audit is confirmed."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 QiSOFT events stamped with wrong time",
+      "summary": "A changed event time stamped later temper checks in the future, so new events inherit 1st shift's lot and need the lot changed by hand.",
+      "priority": "P2",
+      "category": "Other",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-28T21:51:51.927Z"
+      },
+      "status": "Robert locked the time option, but at 08:35 an operator still has to create a new event for each temper file and Shawn Jewkes was heading down to check."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 chocolate frozen in pipe, temper not back",
+      "summary": "Chocolate froze in the pipe and the pump alarm tripped on hardened chocolate, so the pipe went into 15 minutes of melt mode before running.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Nathan Ruiz",
+        "time_utc": "2026-12-29T13:52:46.268Z"
+      },
+      "status": "At 08:33 Grey Boscan reported a temper reading of -0.7 and was taking another; no confirmed recovery."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 depositor 1 circuit 1 below setpoint",
+      "summary": "Circuit 1 on depositor 1 hovers below setpoint (around 77, later 94), and it should hold within 5 degrees.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "ML4 WDS",
+        "time_utc": "2026-12-29T14:12:49.831Z"
+      },
+      "status": "Shawn Jewkes advised calling maintenance at 07:13; no maintenance result posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 mold heater alarm",
+      "summary": "An alarm is triggering in the mold heater and maintenance was notified.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-29T15:45:07.041Z"
+      },
+      "status": "Maintenance notified at 08:45; no diagnosis or fix reported."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 washer found in rejected mold",
+      "summary": "A washer was found inside the cavity of a dirty mold rejected in the magazine.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Itzel Chavez",
+        "time_utc": "2026-12-29T16:48:37.015Z"
+      },
+      "status": "Itzel Chavez still has the washer as of 10:25 when Rose Smuin asked; no source or follow-up reported."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 almond tote heating blanket missing",
+      "summary": "A heating blanket was found on the floor, and the line was later received without one around the almond tote and none can be found on the line.",
+      "priority": "P3",
+      "category": "Other",
+      "first_raised": {
+        "author": "Bojana McLeod",
+        "time_utc": "2026-12-29T01:04:03.026Z"
+      },
+      "status": "Imperial was still asking at 00:58 where the blanket is; no answer posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 fraying belts need trimming",
+      "summary": "Dorner belt 3, the infeed belt to Bosch and the split belt leading to Bosch are fraying.",
+      "priority": "P3",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Jordan Serna",
+        "time_utc": "2026-12-29T10:57:22.525Z"
+      },
+      "status": "Raoul Lubain said at 04:18 he will action it, and Tyson Fausett asked for trimming today or a shift-exchange action."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 unopened salted caramel barrel in scrap",
+      "summary": "An unopened salted caramel barrel was found with the scrap barrels by the line 3 conveyor, apparently left by 1st shift.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "ML4 WDS",
+        "time_utc": "2026-12-29T11:46:44.968Z"
+      },
+      "status": "Barrel set aside separately; Itzel Chavez says operators left it on the line for 2nd shift and asked Shane Olsen at 07:21 to follow up, with no answer posted."
+    },
+    {
+      "plant": "L3",
+      "title": "ML1 centerlines outside limits, no adjustment logged",
+      "summary": "Imperial reported three centerlines outside limits, and Flow-Wrap reported one data point outside control limits at receipt.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Imperial",
+        "time_utc": "2026-12-29T14:29:41.865Z"
+      },
+      "status": "Last report at 07:29 with no adjustment or recheck posted."
+    }
+  ]
+}
