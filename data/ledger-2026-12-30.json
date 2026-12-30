@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-30",
+  "headline": {
+    "eyebrow": "Line down",
+    "text": "L1 Sollich 3 stopped for *3 hours 56 minutes* because the metal detector can't catch Hershey's new 1.6 mm test cards, and restarted at 09:48 only on a 2.0 mm deviation."
+  },
+  "per_plant_summary": {
+    "L1": "Sollich 3 stopped at 05:52 on the metal detector and restarted at 09:48 under a deviation. It then paused at 10:24 for caramel sticking to the belt, and a second batch cooked at 242 C was depositing by 13:02. Sollich 2 scrapped 475 lbs of chained, heavy caramels at 22:01 on 12-29, and the Cavanna back door safety was fixed at 08:03.",
+    "L2": "ML3 lost 28 minutes at 06:16 to a roller fault and 7 minutes at 09:03 to a demolder chocolate jam. It then dropped out 3 times between 11:29 and 12:08 on a dancing arm tension fault and was reported running at 12:20. The FFS lost 6 minutes at 06:45 to a print mark sensor and almond pieces are running near 9 g against the 8.5 g target.",
+    "L3": "ML4 ran through the day, and weight is back in range but still being tuned toward target. Ingredient storage tank 1 was fully drained at 12:30 for cleaning and swabbing, with a tank borrowed from L2 as backup. Depositor 2 was pulled for washing, and maintenance was checking its water valves at 13:00."
+  },
+  "notes": [
+    {
+      "plant": "L1",
+      "text": "Almond sorting direction flipped: at 08:32 Kathleen Gilbert required every Hershey almond tote to be sorted, then at 10:29 moved to FEFO order with no further sorting at L2, with Hershey approval of the sorting recommendation still pending at 08:38."
+    },
+    {
+      "plant": "L1",
+      "text": "Screen and magnet checks for the Hershey almond run are to be recorded in both SafetyChain and QiSoft, with a note on each form naming the screen (Salt, Nut)."
+    },
+    {
+      "plant": "L1",
+      "text": "Pouches for the next run are coming by FedEx LTL, due by 14:00, and Daniel Bringas asked to wait and run them first thing next week."
+    },
+    {
+      "plant": "L1",
+      "text": "Sollich 4 kitchen used up all chocolate and stopped sending caramel at 17:55 on 12-29."
+    },
+    {
+      "plant": "L2",
+      "text": "Ingredient tank 2 was loaded onto a trailer for L3 at 11:54, unlabeled but engraved so it can't be mixed up with L3 tanks."
+    },
+    {
+      "plant": "L3",
+      "text": "Tyson Fausett asked teams to remind crews that the bags (now nearer the washroom) are for covering plugs and motors during cleaning, since the bags and tape switched places."
+    }
+  ],
+  "resolved": [
+    {
+      "plant": "L1",
+      "title": "Sollich 2 label read S Reserve, not S Select",
+      "summary": "The case label on Sollich 2 carried the old brand name, so QA and IMS had to correct it before cases were packed.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Elsie Mckay",
+        "time_utc": "2026-12-30T03:53:04.331Z"
+      },
+      "resolution": "Cleared at 21:29 \u2014 \"The label has been changed to say 'Select'... IMS made the update so no cases were affected\" (Conner Boyd)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 chained, tall caramels at startup",
+      "summary": "The initial wave of caramels came out chained and too tall on the right side of the belt, so the line was paused for adjustments and Cavanna CILTs.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Conner Boyd",
+        "time_utc": "2026-12-30T05:42:30.028Z"
+      },
+      "resolution": "Cleared at 22:49 after the shaker went from 40% to 60% \u2014 \"greatly improved the weight and height\" (Conner Boyd); 475 lbs of initial bins were scrapped and the line restarted at 23:42."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 final piece weight low, 169 pieces per box",
+      "summary": "Low final piece weight pushed boxes to 169 pieces, 10 over the spec maximum.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Constanza Araya",
+        "time_utc": "2026-12-30T10:40:34.812Z"
+      },
+      "resolution": "Cleared at 04:04 \u2014 \"Operator and Supervisor was informed and corrected the situation\" (Constanza Araya)."
+    },
+    {
+      "plant": "L1",
+      "title": "Hershey almond totes stuck in QA status",
+      "summary": "No almond totes could be loaded in the system at 04:02 and no QA supervisor was on site to change their status.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-30T11:02:37.431Z"
+      },
+      "resolution": "Cleared at 04:53 \u2014 \"These should be updated now\" (Charity Young); only 3 sorted LPNs per lot were available at first."
+    },
+    {
+      "plant": "L1",
+      "title": "Cavanna back door safety logic",
+      "summary": "The Cavanna door safety circuit needed reprogramming, which paused the line at 07:20 while the vendor worked remotely.",
+      "priority": "P2",
+      "category": "Safety",
+      "first_raised": {
+        "author": "Leon Brueger",
+        "time_utc": "2026-12-30T13:50:41.904Z"
+      },
+      "resolution": "Cleared at 08:03 \u2014 \"Cavanna Back Door safety is now fixed. Locks are removed\"; doors 31 and 32 tested on both machines (Leon Brueger)."
+    },
+    {
+      "plant": "L1",
+      "title": "Hershey almond code UCB vs UCC on Sollich 3",
+      "summary": "Troy Baxter found a spec showing UCB while the printers were set to UCC for the Hershey almond code.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Troy Baxter",
+        "time_utc": "2026-12-29T22:08:26.021Z"
+      },
+      "resolution": "Cleared at 15:18 \u2014 \"Sollich 3 code is C. UCC is correct\"; UCB applies only on Sollich 2 (Charity Young)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 flow wrap roll with bad edges",
+      "summary": "One of the last flow wrap rolls lost the edge at the eye and wrapped incorrectly.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Joseph Scott",
+        "time_utc": "2026-12-30T12:44:27.416Z"
+      },
+      "resolution": "Worked around at 05:49 \u2014 \"We ran all the floor wrap we had that wasn't damaged and we made 186,650 pieces\" (Joseph Scott)."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 line stopped, roller not working",
+      "summary": "ML3 stopped at 06:16 with the roller not running while maintenance worked on it.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 3 Pack",
+        "time_utc": "2026-12-30T13:16:04.426Z"
+      },
+      "resolution": "Cleared at 06:44 \u2014 \"The line is running again\" (Molding Line 3 Pack), about 28 minutes down."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS print mark sensor not reading",
+      "summary": "The FFS went down at 06:45 because the print mark sensor stopped reading.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Jeffrey Barney",
+        "time_utc": "2026-12-30T13:45:15.561Z"
+      },
+      "resolution": "Cleared at 06:51 \u2014 \"Line is back up\" (Jeffrey Barney), about 6 minutes down."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 stopped on chocolate jam in demolder",
+      "summary": "Chocolate jammed in the demolder at 09:03 and the line waited on maintenance.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 3 Pack",
+        "time_utc": "2026-12-30T16:03:20.462Z"
+      },
+      "resolution": "Cleared at 09:10 \u2014 \"Line is back up\" (Alex Mendoza), about 7 minutes down."
+    },
+    {
+      "plant": "L2",
+      "title": "Black cleaning tools on line running almonds",
+      "summary": "Black tools were found in use on the FFS at the start of 3rd shift when blue allergen tools are required for almonds.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-30T05:33:10.273Z"
+      },
+      "resolution": "Cleared at 22:33 \u2014 \"We have since changed them out with blue\" (Zack Kurtz), with a reminder to use the blue tote for pouch accumulation."
+    },
+    {
+      "plant": "L3",
+      "title": "Brittle yellow tray on ML4",
+      "summary": "A yellow tray was brittle and breaking, a hard plastic foreign material risk near product.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Chad Stone",
+        "time_utc": "2026-12-30T17:53:16.666Z"
+      },
+      "resolution": "Cleared at 11:22 \u2014 \"Broken tray has been thrown away\" (Itzel Chavez)."
+    }
+  ],
+  "needs_attention": [
+    {
+      "plant": "L1",
+      "title": "Sollich 3 metal detector misses Hershey 1.6 mm test cards",
+      "summary": "The metal detector would not reject the new Hershey test cards (1.6 mm and smaller) at its 2.0 mm setting, and raising sensitivity made it trip on ambient noise.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-30T12:52:32.778Z"
+      },
+      "status": "Line restarted at 09:48 under a deviation running the 2.0 mm standard (Kathleen Gilbert, 09:29), with Candon contacting Hershey at 08:02 and the cards also failing on the Sollich 2 detector."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 caramel too thin, sticking to belt",
+      "summary": "Caramel at 33,400 cp against a 48,000-84,000 spec seeped through the nuts and stuck to the belt, forcing repeated pauses to clean catch pans and scrapers.",
+      "priority": "P1",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-30T17:24:19.721Z"
+      },
+      "status": "Cook temp raised from 240 C to 242 C and a new section ran with almost no sticking at 13:13, but viscosity tests were still low at 37,800 and 26,800 cp (13:15)."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 4 chiller condensate fans disconnected",
+      "summary": "Both chillers are running and the unit is at temperature, but 3 condensate fans were disconnected as a workaround.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Chris Jeffs",
+        "time_utc": "2026-12-29T21:06:35.894Z"
+      },
+      "status": "Sollich is aware and will look into it when their technicians are on site next week."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 out of chocolate 10169",
+      "summary": "Only 2 pallets of chocolate 10169 were on hand and the warehouse had none left, so the decorator and MT1 were filled only 30% and 50%.",
+      "priority": "P2",
+      "category": "Materials",
+      "first_raised": {
+        "author": "S3 Enrober",
+        "time_utc": "2026-12-29T21:47:48.486Z"
+      },
+      "status": "Plan at 14:47 was to take chocolate from the Sollich 2 decorator, with barrels on the way from L3; no confirmation of arrival."
+    },
+    {
+      "plant": "L1",
+      "title": "Matrix X-rays previously marked green in error",
+      "summary": "The X-rays for the Matrix were recorded green in error before the Hershey almond run.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-29T22:14:22.006Z"
+      },
+      "status": "No follow-up on correction; a Hershey almond bag was left to train the X-rays at 15:40 on 12-29."
+    },
+    {
+      "plant": "L1",
+      "title": "Tunnel 2 belt washer alarm after sensor swap",
+      "summary": "The Tunnel 2 belt washer sensor was replaced the night before but the washer alarms when turned on.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-29T22:33:45.555Z"
+      },
+      "status": "Maintenance was tagged at 15:33 on 12-29 and no fix was reported; Tunnel 1 belt washer was used and its belt was ready for testing at 23:43."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 caramel falling off bottom drum, doubling over",
+      "summary": "Caramel fell off the bottom drum and doubled over, so bottom drum temperatures were dropped well below centerlines.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Joseph Scott",
+        "time_utc": "2026-12-30T08:43:51.654Z"
+      },
+      "status": "Maintenance topped up low coolant and caramel was clinging and releasing \"for the moment\" at 02:44, with drum temps still below centerline."
+    },
+    {
+      "plant": "L1",
+      "title": "Salt Hapman screen not working on Sollich 3",
+      "summary": "The Salt Hapman screen doesn't work, so the Nut Hapman was used instead per the 22:30 meeting, and start-of-shift screen checks were queried by QA.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-30T12:07:02.672Z"
+      },
+      "status": "Team started with that configuration at 05:24 to see nut usage; no repair of the Salt Hapman reported."
+    },
+    {
+      "plant": "L1",
+      "title": "Sani wipes found in Sollich 1 caramel hopper",
+      "summary": "Two caramel-covered sani wipes were in the caramel hopper and a small piece was sticking out of a nozzle.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-30T16:02:50.292Z"
+      },
+      "status": "Supervisors were asked to have operators inspect the hopper and keep nothing nearby that can fall in; no product hold was mentioned."
+    },
+    {
+      "plant": "L1",
+      "title": "Doubles at matrixes clogging filling funnels",
+      "summary": "A large number of doubles reached the matrixes and the filling funnels clog frequently; only 1 double per pouch is allowed.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Troy Baxter",
+        "time_utc": "2026-12-30T18:26:17.857Z"
+      },
+      "status": "Katya Farnsworth replied \"We are working on it\" at 11:26 and asked Karla Uribe to coach operators on separating clusters before the enrober."
+    },
+    {
+      "plant": "L1",
+      "title": "Pouches for L3 not entered in NetSuite",
+      "summary": "Pouches sent to L3 were still not entered in NetSuite and it was unclear if they had transferred.",
+      "priority": "P3",
+      "category": "Materials",
+      "first_raised": {
+        "author": "Ira Robison",
+        "time_utc": "2026-12-29T23:29:38.169Z"
+      },
+      "status": "Ira Robison asked Tiffanee Taylor and Ethan Bean at 08:57 whether they reached L3; no answer in the window."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 dancing arm tension fault dropping line",
+      "summary": "ML3 went down on a dancing arm tension fault at 11:29, 11:48 and 12:08 despite a prox sensor adjustment.",
+      "priority": "P1",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Alex Mendoza",
+        "time_utc": "2026-12-30T18:29:30.7Z"
+      },
+      "status": "Alan Todd reported \"Line is running again\" at 12:20 after moving the sensor to read 0.5 (0.9 when running), but two earlier \"back up\" calls failed within minutes."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 label breaking on changeover",
+      "summary": "ML3 labels came loose or broke repeatedly after switching, requiring printer readjustments and at least one line stop.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Molding Line 3 Pack",
+        "time_utc": "2026-12-29T23:56:26.517Z"
+      },
+      "status": "Last report was broken label at 20:23 on 12-29 after a 10-minute stop at 17:12 and a line down at 17:47; no root-cause fix reported."
+    },
+    {
+      "plant": "L2",
+      "title": "FFS almond pieces running heavy",
+      "summary": "Almond pieces on the FFS are averaging about 9 g against the 8.5 g target, so teams adjust to keep 10 pieces per pouch in spec.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Wilson Amaris Cabrera",
+        "time_utc": "2026-12-30T01:34:52.851Z"
+      },
+      "status": "At 07:51 lot 74AUC1-2 averaged 8.93 g on a 25-piece sample, pouch weight and count in spec, and L3 is aware."
+    },
+    {
+      "plant": "L2",
+      "title": "Panning first visual inspection failed",
+      "summary": "The first visual inspection after a level 4 cleaning failed, with missed areas and the stairs also needing cleaning.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Victor Mejia",
+        "time_utc": "2026-12-30T04:37:26.098Z"
+      },
+      "status": "Victor Mejia talked to the cleaning crew at 21:37; no re-inspection result was posted."
+    },
+    {
+      "plant": "L3",
+      "title": "Ingredient storage tank 1 pending micro results",
+      "summary": "Tank 1 was taken out of service for cleaning and swabbing, and a clean L2 tank is being sent over as backup for the Monday startup.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Chad Stone",
+        "time_utc": "2026-12-30T17:34:28.246Z"
+      },
+      "status": "Tank 1 was fully drained at 12:30 and L2's unlabeled tank 2 was loading on a trailer at 11:54; electrical neutral wiring, signal compatibility and cleaning on arrival still need checking."
+    },
+    {
+      "plant": "L3",
+      "title": "Depositor 2 licking roller and water valves",
+      "summary": "Depositing at Dep 1 and Dep 2 stopped so licking roller 2 could be inspected, then Dep 2 was disassembled for washing.",
+      "priority": "P2",
+      "category": "Machine",
+      "first_raised": {
+        "author": "Shawn Jewkes",
+        "time_utc": "2026-12-30T18:58:52.477Z"
+      },
+      "status": "Remaining product ran on TG4 and 5; maintenance was looking at Dep 2 water valves at 13:00."
+    },
+    {
+      "plant": "L3",
+      "title": "Gap above overhead door near pest traps 16 and 17",
+      "summary": "A large gap above the overhead door between pest control traps 17 and 16 leaves a pest entry path.",
+      "priority": "P2",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-30T19:54:09.994Z"
+      },
+      "status": "Preston Tregaskis asked Blake Heward and William Lopez at 12:54 how to seal it; no answer yet."
+    },
+    {
+      "plant": "L3",
+      "title": "Skittles wrapper found near IMS desk",
+      "summary": "Another candy wrapper turned up by the IMS desk, a repeat foreign material and GMP concern.",
+      "priority": "P3",
+      "category": "Quality",
+      "first_raised": {
+        "author": "Tyson Fausett",
+        "time_utc": "2026-12-30T07:31:39.707Z"
+      },
+      "status": "No response or corrective action posted in the chat."
+    }
+  ]
+}

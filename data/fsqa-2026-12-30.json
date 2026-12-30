@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-30",
+  "headline": {
+    "eyebrow": "CCP gap",
+    "text": "L1 Sollich 3 metal detector can't detect Hershey's new *1.6 mm* test cards. The line restarted at 09:48 under a 2.0 mm deviation, and customer contact is still in progress."
+  },
+  "summary": "The L1 Sollich 3 metal detector (CCP) failed verification for about 4 hours, then was run under a 2.0 mm deviation. A second metal-detector issue came up on S2. Hershey almond sorting direction reversed in 2 hours, and 2 sani wipes were found in the S1 caramel hopper. L2 and L3 had smaller sanitation and allergen-tool items.",
+  "holds": [
+    {
+      "plant": "L1",
+      "title": "Hershey almond totes held in QA status, sorting rule reversed",
+      "summary": "Almond totes sat in QA/sorter status until released to OK in batches, and 3 unsorted LPs were pulled off the line and sent back to L2. The 08:32 directive to sort all almonds was reversed at 10:29 to FEFO with belt visual review, and Hershey approval of the sorting plan was still pending at 08:38.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-30T11:02:37.431Z"
+      },
+      "status": "Partially released: 18 sorted totes are available, and L2 stopped sorting at 10:22. Hershey sign-off on the FEFO and visual-review approach is not confirmed in chat."
+    }
+  ],
+  "food_safety": [
+    {
+      "plant": "L1",
+      "title": "Sollich 3 metal detector can't detect Hershey's new test cards",
+      "summary": "The MD failed to reject QA test cards at 05:52. A fix at 06:19 failed again at 06:35, and raising sensitivity caused ambient false rejects. Hershey's new cards (1.6 mm SS, 1.2 mm F) are smaller than the 2.0 mm reject setting and don't work on the S2 MD either. Maintenance lacked access to change sensitivity, and an incorrect 2.8 minimum was posted before being corrected.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-30T12:52:32.778Z"
+      },
+      "status": "Line restarted 09:48 under an FSQA-approved deviation at 2.0 mm. Customer contact was started at 08:02, but Hershey's acceptance is not confirmed."
+    },
+    {
+      "plant": "L1",
+      "title": "Sani wipes found in Sollich 1 caramel hopper",
+      "summary": "The operator found 2 caramel-covered sani wipes in the hopper and a small piece sticking out of a nozzle when emptying it. No product disposition was posted for caramel run before the find.",
+      "severity": "high",
+      "first_raised": {
+        "author": "Katya Farnsworth",
+        "time_utc": "2026-12-30T16:02:50.292Z"
+      },
+      "status": "Wipes removed. Operators are being told to inspect hoppers and keep items away from openings; whether any product needs review is not addressed in chat."
+    },
+    {
+      "plant": "L1",
+      "title": "Matrix X-rays previously marked green in error",
+      "summary": "Production reported the Matrix X-ray status had been marked green in error, which means a verification status was wrong on the board or record.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "William Beattie",
+        "time_utc": "2026-12-29T22:14:22.006Z"
+      },
+      "status": "Error acknowledged. Correction and any impact review are not described in chat."
+    },
+    {
+      "plant": "L1",
+      "title": "Salt Hapman not working, screen and magnet checks unconfirmed",
+      "summary": "The salt Hapman screen was reported inoperable and the nut Hapman was used instead, per the 22:30 meeting. At 04:57 QA asked whether the start-of-shift screen and magnet checks (salt and nut Hapman, Russell Finex, chocolate inline) were done in both SafetyChain and QiSoft. The operator said he was only starting and was doing the inline checks.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Luis Falcon",
+        "time_utc": "2026-12-30T12:07:02.672Z"
+      },
+      "status": "Open. The operator reported 'they're ready' at 05:40, but full completion of all four checks is not documented in chat."
+    },
+    {
+      "plant": "L3",
+      "title": "Gap above overhead door between pest traps 16 and 17",
+      "summary": "Quality flagged a large gap above the overhead door between traps 17 and 16 and asked how to seal it; this is a pest-entry weak point.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Preston Tregaskis",
+        "time_utc": "2026-12-30T19:54:09.994Z"
+      },
+      "status": "Open. Facilities was tagged and no sealing plan is posted yet."
+    },
+    {
+      "plant": "L3",
+      "title": "Brittle yellow plastic tray discarded on ML4",
+      "summary": "The brittle yellow plastic tray was spotted at the line and the operator was told to throw it away and get a new one.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Chad Stone",
+        "time_utc": "2026-12-30T17:53:16.666Z"
+      },
+      "status": "Resolved. The tray was thrown away at 11:22; no product check is mentioned."
+    }
+  ],
+  "quality": [
+    {
+      "plant": "L1",
+      "title": "Sollich 2 start-up scrap, 475 lb of heavy, doubled pieces",
+      "summary": "The initial accumulation bins were scrapped at 475 lb because there were too many doubles and the pieces were heavy. Raising the shaker from 40% to 60% improved weight and height.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Conner Boyd",
+        "time_utc": "2026-12-30T06:01:24.517Z"
+      },
+      "status": "Resolved. Process adjusted and line restarted at 23:42."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 box count 10 pieces over spec max",
+      "summary": "A box held 169 pieces, 10 over the spec maximum, because final piece weight was low. Caramel was already at the 15 maximum pre-piece weight, averaging 22.8 g.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Constanza Araya",
+        "time_utc": "2026-12-30T11:04:35.524Z"
+      },
+      "status": "Operator and supervisor corrected it on shift; the product disposition for the over-count boxes is not described."
+    },
+    {
+      "plant": "L1",
+      "title": "Doubles and clusters at Sollich 3 matrixes",
+      "summary": "A large number of doubles at the matrixes were clogging the filling funnels, and cluster separation and loose nuts are also concerns; the limit is 1 double per pouch.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Troy Baxter",
+        "time_utc": "2026-12-30T18:26:17.857Z"
+      },
+      "status": "Open. Supervisors were asked to coach employees on cluster separation before the enrober."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 3 caramel viscosity below spec",
+      "summary": "Caramel viscosity was 33,400 cps, then 37,800 after the cook temp rise from 240 to 242. A second test read 26,800 cps, against a spec of 48,000 to 84,000. Caramel was sticking to the belt and the line was drained and paused.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Curt Willis",
+        "time_utc": "2026-12-30T18:44:39.031Z"
+      },
+      "status": "Open. New caramel shows almost no belt sticking, but the latest viscosity is still well below spec and the line was being restarted at window close."
+    },
+    {
+      "plant": "L2",
+      "title": "ML3 labels breaking repeatedly during changeover",
+      "summary": "ML3 pack reported label breaks or loose labels 6 times during second shift at 16:56, 17:03, 17:47, 18:53, 20:00 and 20:23, each requiring printer readjustment and a line stop.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Molding Line 3 Pack",
+        "time_utc": "2026-12-29T23:56:26.517Z"
+      },
+      "status": "Open. The line kept running with adjustments and no root cause was posted."
+    },
+    {
+      "plant": "L2",
+      "title": "Almond pieces running heavy on VFFS",
+      "summary": "Almond pieces from lot 74AUC1-2 averaged about 9 g (8.93 g on a 25-piece sample) against an 8.5 g target; pouches still meet spec at 10 pieces each.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Wilson Amaris Cabrera",
+        "time_utc": "2026-12-30T01:34:52.851Z"
+      },
+      "status": "Open. The team is adjusting to keep pouches in spec, and L3 is aware of the upstream weight."
+    },
+    {
+      "plant": "L1",
+      "title": "Hershey almond date code disputed, UCC vs UCB",
+      "summary": "An operator found a different code in the spec from SafetyChain (UCB) than the one supplied for the printers (UCC), because he is not trained on QiSoft. Sollich 3 correctly uses C and Sollich 2 uses B.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Troy Baxter",
+        "time_utc": "2026-12-29T22:08:26.021Z"
+      },
+      "status": "Resolved. The code is UCC on S3, and a link to the QiSoft spec library was sent."
+    },
+    {
+      "plant": "L1",
+      "title": "Two S2 pecan products have no spec review yet",
+      "summary": "The two products scheduled on S2 on Jan 5 and Jan 11 use the same pecans, but their spec review has not happened because the schedule moved up.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Ashlee Davis",
+        "time_utc": "2026-12-29T22:18:58.713Z"
+      },
+      "status": "Open. Review is planned for Monday."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 2 case label said S Reserve instead of S Select",
+      "summary": "The new spec says 'S Select', which is a branding change, but the case label did not match. QA caught it before product was packed.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Elsie Mckay",
+        "time_utc": "2026-12-30T03:53:04.331Z"
+      },
+      "status": "Resolved. IMS updated the label and no cases were affected; the shift exchange missed the change."
+    },
+    {
+      "plant": "L3",
+      "title": "ML4 start-up weight out of range",
+      "summary": "Bar weight was adjusted early on and is now in range, with work continuing to get closer to target so the WIP box does not run short.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Mirella Mamani",
+        "time_utc": "2026-12-30T15:16:19.416Z"
+      },
+      "status": "In range at 08:16; still being tuned toward target."
+    }
+  ],
+  "sanitation": [
+    {
+      "plant": "L2",
+      "title": "Panning area failed first visual inspection after level 4 clean",
+      "summary": "QA reported the first visual inspection failed and the sanitation crew was told about the missed areas; the stairs also need cleaning as part of the level 4 clean.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Victor Mejia",
+        "time_utc": "2026-12-30T04:37:26.098Z"
+      },
+      "status": "Open. Re-clean was communicated at 21:37; the re-inspection result is not posted."
+    },
+    {
+      "plant": "L3",
+      "title": "Another candy wrapper found near IMS desk",
+      "summary": "Quality reported finding 'another' Skittles wrapper by the IMS desk, which points to repeat GMP or housekeeping lapses.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Tyson Fausett",
+        "time_utc": "2026-12-30T07:31:39.707Z"
+      },
+      "status": "Open. No corrective action is posted."
+    },
+    {
+      "plant": "L3",
+      "title": "Ingredient tank 1 out of service for cleaning and micro swabs",
+      "summary": "Tank 1 was taken out of service for cleaning and swabbing, and a borrowed L2 tank will be used while L3 waits for micro results. L2's tank has no label (it is ingredient tank 2) and must be cleaned again on arrival.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Chad Stone",
+        "time_utc": "2026-12-30T17:34:28.246Z"
+      },
+      "status": "Tank 1 fully drained at 12:30. The L2 tank is being loaded onto a trailer, and the electrical and signal compatibility check and re-clean are still to do."
+    },
+    {
+      "plant": "L1",
+      "title": "ATP and allergen tests passed on Sollich 3 wash areas 2 and 3",
+      "summary": "Cleaning verification passed after the changeover, so there is no gap to act on.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-30T16:02:19.012Z"
+      },
+      "status": "Resolved. The line started up after lunch."
+    }
+  ],
+  "allergen": [
+    {
+      "plant": "L2",
+      "title": "Black cleaning tools used on the line while running almonds",
+      "summary": "At the start of 3rd shift the black tools were in use instead of the blue nut-allergen tools, and the blue accumulation tote was being used for panning and sorting storage.",
+      "severity": "medium",
+      "first_raised": {
+        "author": "Zack Kurtz",
+        "time_utc": "2026-12-30T05:33:10.273Z"
+      },
+      "status": "The tools were swapped for blue at 3rd shift start and teams were reminded of the tote rules; whether product made with black tools was reviewed is not stated."
+    },
+    {
+      "plant": "L1",
+      "title": "Sollich 4 gluten-free verification result reported negative",
+      "summary": "A negative test result was reported supporting gluten-free status.",
+      "severity": "low",
+      "first_raised": {
+        "author": "Ingrid Moreno Angarita",
+        "time_utc": "2026-12-29T20:39:39.246Z"
+      },
+      "status": "Resolved. Informational result."
+    }
+  ],
+  "opportunities": [
+    {
+      "plant": "L1",
+      "text": "Consider confirming that each customer-issued metal detector test card can be detected before it becomes a start-up requirement, and giving off-shift maintenance the access to change sensitivity \u2014 based on the Sollich 3 MD failing Hershey's new 1.6 mm cards and maintenance lacking access for hours."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider naming one system of record (SafetyChain or QiSoft) for screen and magnet checks and spec lookups \u2014 based on conflicting direction on where to record the Hershey almond checks and the UCC/UCB code question."
+    },
+    {
+      "plant": "L1",
+      "text": "Consider adding a hopper and nozzle inspection with a sani-wipe count to Sollich 1 cleanup and start-up \u2014 based on the 2 caramel-covered sani wipes found in the hopper."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a start-of-shift check that nut-allergen tools and the blue tote are staged before almonds run \u2014 based on black tools being found in use at the start of 3rd shift."
+    },
+    {
+      "plant": "L2",
+      "text": "Consider a standard-work changeover step for the ML3 label printer \u2014 based on 6 label breaks during second shift."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider labeling and logging borrowed equipment, such as the unlabeled L2 ingredient tank 2, before it arrives at L3 \u2014 based on the missing tank label and the planned tank swap."
+    },
+    {
+      "plant": "L3",
+      "text": "Consider a quick pest-trap and door-seal walk after the gap above the overhead door and the repeated wrapper finds at the IMS desk \u2014 based on both being flagged within hours of each other."
+    }
+  ]
+}

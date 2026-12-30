@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production briefing — 2026-12-30 · CandyCo</title>
+<link rel="stylesheet" href="../assets/design-system/colors_and_type.css">
+<link rel="stylesheet" href="../assets/design-system/report-template/report.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+/* All cards are neutral — meaning lives in the data, not the chrome.
+   No top/left accent stripes per the CandyCo design system. */
+
+/* ---------- Sheet 1 — plant cards ---------- */
+.plant-card {
+  background: var(--bg-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: 10pt 12pt;
+  box-shadow: var(--shadow-sm);
+  page-break-inside: avoid;
+}
+.plant-card .head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 5pt; margin-bottom: 6pt;
+}
+.plant-card .title { font-weight: 700; font-size: 10pt; color: var(--fg-1); }
+.plant-card .scale { font-size: 7.5pt; color: var(--fg-3); letter-spacing: 0.08em; }
+.plant-card .row {
+  display: flex; justify-content: space-between;
+  padding: 2pt 0; font-size: 8.5pt;
+}
+.plant-card .row .v {
+  font-weight: 700; font-variant-numeric: tabular-nums; color: var(--fg-1);
+}
+
+/* ---------- Per-plant sheet — cover band (logo lockup at 42pt) ---------- */
+.plant-sheet-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 16pt;
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 10pt; margin-bottom: 12pt;
+}
+.plant-sheet-head .plant-name {
+  font-family: var(--font-display);
+  font-size: 22pt;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--fg-1);
+}
+.plant-sheet-head .plant-id {
+  font-size: 8pt; color: var(--fg-3);
+  letter-spacing: 0.08em;
+  margin: 4pt 0 0 0;
+  text-transform: uppercase;
+}
+.plant-sheet-head .meta {
+  text-align: right;
+  font-size: 8.5pt; color: var(--fg-2);
+  line-height: 1.4;
+}
+.plant-sheet-head .meta img {
+  /* Logo PNGs carry a 4% transparent margin so artwork renders at 38px when
+     the box is 42px — matches the design system's cover-head lockup. */
+  height: 42px; width: auto; display: block; margin-left: auto;
+  margin: -2px 0 4pt auto;
+}
+
+/* ---------- Plant narrative ---------- */
+.plant-narrative {
+  font-family: var(--font-serif);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: var(--fg-1);
+  margin: 0 0 12pt 0;
+  text-wrap: pretty;
+}
+
+/* ---------- Entry table (used for both resolved and needs_attention) ---------- */
+.entry-table {
+  margin-top: 4pt;
+}
+.entry-table thead th {
+  font-size: 7.5pt;
+  vertical-align: bottom;
+  padding: 5pt 6pt;
+}
+.entry-table tbody td {
+  vertical-align: top;
+  padding: 5pt 6pt;
+  font-size: 8.5pt;
+}
+.entry-table .pri-col { width: 22pt; text-align: center; }
+.entry-table .pri-num {
+  font-weight: 800; color: var(--fg-1); font-variant-numeric: tabular-nums;
+}
+.entry-table .issue-cell .title-line {
+  display: block; font-weight: 600; color: var(--fg-1);
+}
+.entry-table .issue-cell .summary {
+  display: block;
+  font-size: 8pt; color: var(--fg-2);
+  line-height: 1.35; margin-top: 2pt;
+  text-wrap: pretty;
+}
+.entry-table .issue-cell .resolution,
+.entry-table .issue-cell .status {
+  display: block;
+  font-family: var(--font-serif); font-style: italic;
+  font-size: 8pt; color: var(--fg-2);
+  margin-top: 3pt;
+  text-wrap: pretty;
+}
+/* No emoji — section heading "Resolved" and the italic resolution text
+   carry the meaning. */
+.entry-table .cat-cell { white-space: nowrap; }
+.entry-table .cat-cell .cat-icon {
+  display: inline-block; width: 12px; height: 12px;
+  vertical-align: -2px; margin-right: 4pt;
+  color: var(--fg-2);
+}
+.entry-table .raised-cell {
+  white-space: nowrap; color: var(--fg-2); font-size: 8pt;
+}
+.entry-table .raised-cell .author { color: var(--fg-1); font-weight: 600; }
+.entry-table .pri-cell { text-align: center; }
+
+/* ---------- Floor notes (sheet 1 + plant sheets) ---------- */
+.floor-notes {
+  margin: 10pt 0 14pt 0;
+  padding: 8pt 12pt;
+  background: #FAF9F4;
+  border-left: 3pt solid var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: 8.5pt;
+  page-break-inside: avoid;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  color-adjust: exact;
+}
+.floor-notes .eyebrow { margin-bottom: 4pt; }
+.floor-notes ul { margin: 0; padding-left: 14pt; }
+.floor-notes li { padding: 1pt 0; color: var(--fg-1); }
+.floor-notes li .plant-tag {
+  font-weight: 700; color: var(--fg-2); margin-right: 4pt;
+}
+
+/* ---------- Empty state for sections with no content ---------- */
+.empty-state {
+  padding: 8pt 0;
+  color: var(--fg-3); font-style: italic; font-size: 9pt;
+}
+
+/* ---------- Misc ---------- */
+.archive-link { color: var(--steel-blue); }
+.section-label { margin-top: 14pt; }
+</style>
+</head>
+<body>
+<div class="doc-frame">
+
+<!-- ========== SHEET 1 — ORG-WIDE BRIEFING SUMMARY ========== -->
+<section class="sheet">
+  <div class="cover-head">
+    <div class="brand">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+    </div>
+    <div class="doc-meta">
+      <div class="eyebrow" style="font-size: 7pt;">Production briefing</div>
+      <div>December 30, 2026 &nbsp;·&nbsp; 08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <h1>Production briefing</h1>
+  <p class="lead">Last 24 hours across Lindon 1 — Caramel, Lindon 2 — Moulding, Lindon 3 — Chocolate. Distribution: Operations, FSQA, plant leadership.</p>
+
+  <div class="meta-strip">
+    <div class="item"><div class="eyebrow">Window</div><div class="v">Dec 29 13:15 MT → Dec 30 13:15 MT</div></div>
+    <div class="item"><div class="eyebrow">Messages</div><div class="v">1173 across 18 chats</div></div>
+    <div class="item"><div class="eyebrow">Plants in scope</div><div class="v">L1 · L2 · L3</div></div>
+    <div class="item"><div class="eyebrow">Items today</div><div class="v">31</div></div>
+  </div>
+
+  <h2>Executive summary</h2>
+
+  <div class="hero">
+    <div class="eyebrow">Line down</div>
+    <p class="headline">L1 Sollich 3 stopped for <span class="accent">3 hours 56 minutes</span> because the metal detector can&#x27;t catch Hershey&#x27;s new 1.6 mm test cards, and restarted at 09:48 only on a 2.0 mm deviation.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">12</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">19</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">3</div><div class="sub">Urgent items still live</div></div>
+    <div class="stat"><div class="eyebrow">Total raised</div><div class="num">31</div><div class="sub">All items mentioned today</div></div>
+  </div>
+
+  <h3 class="section-label">By plant</h3>
+  <div class="audience-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+    <div class="plant-card">  <div class="head"><div class="title">Lindon 1 — Caramel</div>    <div class="scale">L1</div></div>  <div class="row"><span>Resolved</span><span class="v">7</span></div>  <div class="row"><span>Needs attention</span><span class="v">11</span></div>  <div class="row"><span>P1 open</span><span class="v">2</span></div></div><div class="plant-card">  <div class="head"><div class="title">Lindon 2 — Moulding</div>    <div class="scale">L2</div></div>  <div class="row"><span>Resolved</span><span class="v">4</span></div>  <div class="row"><span>Needs attention</span><span class="v">4</span></div>  <div class="row"><span>P1 open</span><span class="v">1</span></div></div><div class="plant-card">  <div class="head"><div class="title">Lindon 3 — Chocolate</div>    <div class="scale">L3</div></div>  <div class="row"><span>Resolved</span><span class="v">1</span></div>  <div class="row"><span>Needs attention</span><span class="v">4</span></div>  <div class="row"><span>P1 open</span><span class="v">0</span></div></div>
+  </div>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li><span class="plant-tag">L1</span>Almond sorting direction flipped: at 08:32 Kathleen Gilbert required every Hershey almond tote to be sorted, then at 10:29 moved to FEFO order with no further sorting at L2, with Hershey approval of the sorting recommendation still pending at 08:38.</li><li><span class="plant-tag">L1</span>Screen and magnet checks for the Hershey almond run are to be recorded in both SafetyChain and QiSoft, with a note on each form naming the screen (Salt, Nut).</li><li><span class="plant-tag">L1</span>Pouches for the next run are coming by FedEx LTL, due by 14:00, and Daniel Bringas asked to wait and run them first thing next week.</li><li><span class="plant-tag">L1</span>Sollich 4 kitchen used up all chocolate and stopped sending caramel at 17:55 on 12-29.</li><li><span class="plant-tag">L2</span>Ingredient tank 2 was loaded onto a trailer for L3 at 11:54, unlabeled but engraved so it can&#x27;t be mixed up with L3 tanks.</li><li><span class="plant-tag">L3</span>Tyson Fausett asked teams to remind crews that the bags (now nearer the washroom) are for covering plugs and motors during cleaning, since the bags and tape switched places.</li></ul></div>
+
+  <p style="font-size: 7.5pt; color: var(--fg-3); margin-top: 14pt;">
+    <a class="archive-link" href="../index.html">Archive of past briefings</a>
+  </p>
+
+  <div class="sheet-footer">
+    <span class="doc">Production briefing · 2026-12-30</span>
+    <span class="page-no">Page 1 of 4</span>
+  </div>
+</section>
+
+
+<!-- ========== SHEET 2 — Lindon 1 — Caramel ========== -->
+<section class="sheet">
+  <div class="plant-sheet-head">
+    <div>
+      <h1 class="plant-name">Lindon 1 — Caramel</h1>
+      <div class="plant-id">L1 · Production briefing</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 30, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <p class="plant-narrative">Sollich 3 stopped at 05:52 on the metal detector and restarted at 09:48 under a deviation. It then paused at 10:24 for caramel sticking to the belt, and a second batch cooked at 242 C was depositing by 13:02. Sollich 2 scrapped 475 lbs of chained, heavy caramels at 22:01 on 12-29, and the Cavanna back door safety was fixed at 08:03.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">7</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">11</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">2</div><div class="sub">Urgent items still live</div></div>
+  </div>
+
+  <h3 class="section-label">Needs attention</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Sollich 3 metal detector misses Hershey 1.6 mm test cards</span><span class="summary">The metal detector would not reject the new Hershey test cards (1.6 mm and smaller) at its 2.0 mm setting, and raising sensitivity made it trip on ambient noise.</span><span class="status">Line restarted at 09:48 under a deviation running the 2.0 mm standard (Kathleen Gilbert, 09:29), with Candon contacting Hershey at 08:02 and the cards also failing on the Sollich 2 detector.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Luis Falcon</span><br><span>05:52 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">Sollich 3 caramel too thin, sticking to belt</span><span class="summary">Caramel at 33,400 cp against a 48,000-84,000 spec seeped through the nuts and stuck to the belt, forcing repeated pauses to clean catch pans and scrapers.</span><span class="status">Cook temp raised from 240 C to 242 C and a new section ran with almost no sticking at 13:13, but viscosity tests were still low at 37,800 and 26,800 cp (13:15).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Katya Farnsworth</span><br><span>10:24 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">Sollich 4 chiller condensate fans disconnected</span><span class="summary">Both chillers are running and the unit is at temperature, but 3 condensate fans were disconnected as a workaround.</span><span class="status">Sollich is aware and will look into it when their technicians are on site next week.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Chris Jeffs</span><br><span>14:06 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">Sollich 3 out of chocolate 10169</span><span class="summary">Only 2 pallets of chocolate 10169 were on hand and the warehouse had none left, so the decorator and MT1 were filled only 30% and 50%.</span><span class="status">Plan at 14:47 was to take chocolate from the Sollich 2 decorator, with barrels on the way from L3; no confirmation of arrival.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="package"></i>Materials</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">S3 Enrober</span><br><span>14:47 MT</span></td></tr><tr><td class="pri-col pri-num">5</td><td class="issue-cell"><span class="title-line">Matrix X-rays previously marked green in error</span><span class="summary">The X-rays for the Matrix were recorded green in error before the Hershey almond run.</span><span class="status">No follow-up on correction; a Hershey almond bag was left to train the X-rays at 15:40 on 12-29.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">William Beattie</span><br><span>15:14 MT</span></td></tr><tr><td class="pri-col pri-num">6</td><td class="issue-cell"><span class="title-line">Tunnel 2 belt washer alarm after sensor swap</span><span class="summary">The Tunnel 2 belt washer sensor was replaced the night before but the washer alarms when turned on.</span><span class="status">Maintenance was tagged at 15:33 on 12-29 and no fix was reported; Tunnel 1 belt washer was used and its belt was ready for testing at 23:43.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">William Beattie</span><br><span>15:33 MT</span></td></tr><tr><td class="pri-col pri-num">7</td><td class="issue-cell"><span class="title-line">Sollich 2 caramel falling off bottom drum, doubling over</span><span class="summary">Caramel fell off the bottom drum and doubled over, so bottom drum temperatures were dropped well below centerlines.</span><span class="status">Maintenance topped up low coolant and caramel was clinging and releasing &quot;for the moment&quot; at 02:44, with drum temps still below centerline.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Joseph Scott</span><br><span>01:43 MT</span></td></tr><tr><td class="pri-col pri-num">8</td><td class="issue-cell"><span class="title-line">Salt Hapman screen not working on Sollich 3</span><span class="summary">The Salt Hapman screen doesn&#x27;t work, so the Nut Hapman was used instead per the 22:30 meeting, and start-of-shift screen checks were queried by QA.</span><span class="status">Team started with that configuration at 05:24 to see nut usage; no repair of the Salt Hapman reported.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Luis Falcon</span><br><span>05:07 MT</span></td></tr><tr><td class="pri-col pri-num">9</td><td class="issue-cell"><span class="title-line">Sani wipes found in Sollich 1 caramel hopper</span><span class="summary">Two caramel-covered sani wipes were in the caramel hopper and a small piece was sticking out of a nozzle.</span><span class="status">Supervisors were asked to have operators inspect the hopper and keep nothing nearby that can fall in; no product hold was mentioned.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Katya Farnsworth</span><br><span>09:02 MT</span></td></tr><tr><td class="pri-col pri-num">10</td><td class="issue-cell"><span class="title-line">Doubles at matrixes clogging filling funnels</span><span class="summary">A large number of doubles reached the matrixes and the filling funnels clog frequently; only 1 double per pouch is allowed.</span><span class="status">Katya Farnsworth replied &quot;We are working on it&quot; at 11:26 and asked Karla Uribe to coach operators on separating clusters before the enrober.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Troy Baxter</span><br><span>11:26 MT</span></td></tr><tr><td class="pri-col pri-num">11</td><td class="issue-cell"><span class="title-line">Pouches for L3 not entered in NetSuite</span><span class="summary">Pouches sent to L3 were still not entered in NetSuite and it was unclear if they had transferred.</span><span class="status">Ira Robison asked Tiffanee Taylor and Ethan Bean at 08:57 whether they reached L3; no answer in the window.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="package"></i>Materials</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Ira Robison</span><br><span>16:29 MT</span></td></tr></tbody>
+</table>
+
+  <h3 class="section-label">Resolved in the last 24 hours</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Sollich 2 label read S Reserve, not S Select</span><span class="summary">The case label on Sollich 2 carried the old brand name, so QA and IMS had to correct it before cases were packed.</span><span class="resolution">Cleared at 21:29 — &quot;The label has been changed to say &#x27;Select&#x27;... IMS made the update so no cases were affected&quot; (Conner Boyd).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Elsie Mckay</span><br><span>20:53 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">Sollich 2 chained, tall caramels at startup</span><span class="summary">The initial wave of caramels came out chained and too tall on the right side of the belt, so the line was paused for adjustments and Cavanna CILTs.</span><span class="resolution">Cleared at 22:49 after the shaker went from 40% to 60% — &quot;greatly improved the weight and height&quot; (Conner Boyd); 475 lbs of initial bins were scrapped and the line restarted at 23:42.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Conner Boyd</span><br><span>22:42 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">Sollich 2 final piece weight low, 169 pieces per box</span><span class="summary">Low final piece weight pushed boxes to 169 pieces, 10 over the spec maximum.</span><span class="resolution">Cleared at 04:04 — &quot;Operator and Supervisor was informed and corrected the situation&quot; (Constanza Araya).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Constanza Araya</span><br><span>03:40 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">Hershey almond totes stuck in QA status</span><span class="summary">No almond totes could be loaded in the system at 04:02 and no QA supervisor was on site to change their status.</span><span class="resolution">Cleared at 04:53 — &quot;These should be updated now&quot; (Charity Young); only 3 sorted LPNs per lot were available at first.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="package"></i>Materials</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Luis Falcon</span><br><span>04:02 MT</span></td></tr><tr><td class="pri-col pri-num">5</td><td class="issue-cell"><span class="title-line">Cavanna back door safety logic</span><span class="summary">The Cavanna door safety circuit needed reprogramming, which paused the line at 07:20 while the vendor worked remotely.</span><span class="resolution">Cleared at 08:03 — &quot;Cavanna Back Door safety is now fixed. Locks are removed&quot;; doors 31 and 32 tested on both machines (Leon Brueger).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="triangle-alert"></i>Safety</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Leon Brueger</span><br><span>06:50 MT</span></td></tr><tr><td class="pri-col pri-num">6</td><td class="issue-cell"><span class="title-line">Hershey almond code UCB vs UCC on Sollich 3</span><span class="summary">Troy Baxter found a spec showing UCB while the printers were set to UCC for the Hershey almond code.</span><span class="resolution">Cleared at 15:18 — &quot;Sollich 3 code is C. UCC is correct&quot;; UCB applies only on Sollich 2 (Charity Young).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Troy Baxter</span><br><span>15:08 MT</span></td></tr><tr><td class="pri-col pri-num">7</td><td class="issue-cell"><span class="title-line">Sollich 2 flow wrap roll with bad edges</span><span class="summary">One of the last flow wrap rolls lost the edge at the eye and wrapped incorrectly.</span><span class="resolution">Worked around at 05:49 — &quot;We ran all the floor wrap we had that wasn&#x27;t damaged and we made 186,650 pieces&quot; (Joseph Scott).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="package"></i>Materials</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Joseph Scott</span><br><span>05:44 MT</span></td></tr></tbody>
+</table>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li>Almond sorting direction flipped: at 08:32 Kathleen Gilbert required every Hershey almond tote to be sorted, then at 10:29 moved to FEFO order with no further sorting at L2, with Hershey approval of the sorting recommendation still pending at 08:38.</li><li>Screen and magnet checks for the Hershey almond run are to be recorded in both SafetyChain and QiSoft, with a note on each form naming the screen (Salt, Nut).</li><li>Pouches for the next run are coming by FedEx LTL, due by 14:00, and Daniel Bringas asked to wait and run them first thing next week.</li><li>Sollich 4 kitchen used up all chocolate and stopped sending caramel at 17:55 on 12-29.</li></ul></div>
+
+  <div class="sheet-footer">
+    <span class="doc">Lindon 1 — Caramel · Production briefing · 2026-12-30</span>
+    <span class="page-no">Page 2 of 4</span>
+  </div>
+</section>
+<!-- ========== SHEET 3 — Lindon 2 — Moulding ========== -->
+<section class="sheet">
+  <div class="plant-sheet-head">
+    <div>
+      <h1 class="plant-name">Lindon 2 — Moulding</h1>
+      <div class="plant-id">L2 · Production briefing</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 30, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <p class="plant-narrative">ML3 lost 28 minutes at 06:16 to a roller fault and 7 minutes at 09:03 to a demolder chocolate jam. It then dropped out 3 times between 11:29 and 12:08 on a dancing arm tension fault and was reported running at 12:20. The FFS lost 6 minutes at 06:45 to a print mark sensor and almond pieces are running near 9 g against the 8.5 g target.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">4</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">4</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">1</div><div class="sub">Urgent items still live</div></div>
+  </div>
+
+  <h3 class="section-label">Needs attention</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">ML3 dancing arm tension fault dropping line</span><span class="summary">ML3 went down on a dancing arm tension fault at 11:29, 11:48 and 12:08 despite a prox sensor adjustment.</span><span class="status">Alan Todd reported &quot;Line is running again&quot; at 12:20 after moving the sensor to read 0.5 (0.9 when running), but two earlier &quot;back up&quot; calls failed within minutes.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Alex Mendoza</span><br><span>11:29 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">ML3 label breaking on changeover</span><span class="summary">ML3 labels came loose or broke repeatedly after switching, requiring printer readjustments and at least one line stop.</span><span class="status">Last report was broken label at 20:23 on 12-29 after a 10-minute stop at 17:12 and a line down at 17:47; no root-cause fix reported.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Molding Line 3 Pack</span><br><span>16:56 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">FFS almond pieces running heavy</span><span class="summary">Almond pieces on the FFS are averaging about 9 g against the 8.5 g target, so teams adjust to keep 10 pieces per pouch in spec.</span><span class="status">At 07:51 lot 74AUC1-2 averaged 8.93 g on a 25-piece sample, pouch weight and count in spec, and L3 is aware.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Wilson Amaris Cabrera</span><br><span>18:34 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">Panning first visual inspection failed</span><span class="summary">The first visual inspection after a level 4 cleaning failed, with missed areas and the stairs also needing cleaning.</span><span class="status">Victor Mejia talked to the cleaning crew at 21:37; no re-inspection result was posted.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Victor Mejia</span><br><span>21:37 MT</span></td></tr></tbody>
+</table>
+
+  <h3 class="section-label">Resolved in the last 24 hours</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">ML3 line stopped, roller not working</span><span class="summary">ML3 stopped at 06:16 with the roller not running while maintenance worked on it.</span><span class="resolution">Cleared at 06:44 — &quot;The line is running again&quot; (Molding Line 3 Pack), about 28 minutes down.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Molding Line 3 Pack</span><br><span>06:16 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">FFS print mark sensor not reading</span><span class="summary">The FFS went down at 06:45 because the print mark sensor stopped reading.</span><span class="resolution">Cleared at 06:51 — &quot;Line is back up&quot; (Jeffrey Barney), about 6 minutes down.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Jeffrey Barney</span><br><span>06:45 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">ML3 stopped on chocolate jam in demolder</span><span class="summary">Chocolate jammed in the demolder at 09:03 and the line waited on maintenance.</span><span class="resolution">Cleared at 09:10 — &quot;Line is back up&quot; (Alex Mendoza), about 7 minutes down.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap error">P1</span></td><td class="raised-cell"><span class="author">Molding Line 3 Pack</span><br><span>09:03 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">Black cleaning tools on line running almonds</span><span class="summary">Black tools were found in use on the FFS at the start of 3rd shift when blue allergen tools are required for almonds.</span><span class="resolution">Cleared at 22:33 — &quot;We have since changed them out with blue&quot; (Zack Kurtz), with a reminder to use the blue tote for pouch accumulation.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Zack Kurtz</span><br><span>22:33 MT</span></td></tr></tbody>
+</table>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li>Ingredient tank 2 was loaded onto a trailer for L3 at 11:54, unlabeled but engraved so it can&#x27;t be mixed up with L3 tanks.</li></ul></div>
+
+  <div class="sheet-footer">
+    <span class="doc">Lindon 2 — Moulding · Production briefing · 2026-12-30</span>
+    <span class="page-no">Page 3 of 4</span>
+  </div>
+</section>
+<!-- ========== SHEET 4 — Lindon 3 — Chocolate ========== -->
+<section class="sheet">
+  <div class="plant-sheet-head">
+    <div>
+      <h1 class="plant-name">Lindon 3 — Chocolate</h1>
+      <div class="plant-id">L3 · Production briefing</div>
+    </div>
+    <div class="meta">
+      <img src="../assets/design-system/assets/logo/candyco-logo-black.png" alt="CandyCo">
+      <div>December 30, 2026</div>
+      <div>08:00 America/Denver</div>
+    </div>
+  </div>
+
+  <p class="plant-narrative">ML4 ran through the day, and weight is back in range but still being tuned toward target. Ingredient storage tank 1 was fully drained at 12:30 for cleaning and swabbing, with a tank borrowed from L2 as backup. Depositor 2 was pulled for washing, and maintenance was checking its water valves at 13:00.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="eyebrow">Resolved</div><div class="num">1</div><div class="sub">Cleared in the last 24 hours</div></div>
+    <div class="stat"><div class="eyebrow">Needs attention</div><div class="num">4</div><div class="sub">Raised, not yet cleared</div></div>
+    <div class="stat"><div class="eyebrow">P1 open</div><div class="num">0</div><div class="sub">Urgent items still live</div></div>
+  </div>
+
+  <h3 class="section-label">Needs attention</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Ingredient storage tank 1 pending micro results</span><span class="summary">Tank 1 was taken out of service for cleaning and swabbing, and a clean L2 tank is being sent over as backup for the Monday startup.</span><span class="status">Tank 1 was fully drained at 12:30 and L2&#x27;s unlabeled tank 2 was loading on a trailer at 11:54; electrical neutral wiring, signal compatibility and cleaning on arrival still need checking.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Chad Stone</span><br><span>10:34 MT</span></td></tr><tr><td class="pri-col pri-num">2</td><td class="issue-cell"><span class="title-line">Depositor 2 licking roller and water valves</span><span class="summary">Depositing at Dep 1 and Dep 2 stopped so licking roller 2 could be inspected, then Dep 2 was disassembled for washing.</span><span class="status">Remaining product ran on TG4 and 5; maintenance was looking at Dep 2 water valves at 13:00.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="cog"></i>Machine</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Shawn Jewkes</span><br><span>11:58 MT</span></td></tr><tr><td class="pri-col pri-num">3</td><td class="issue-cell"><span class="title-line">Gap above overhead door near pest traps 16 and 17</span><span class="summary">A large gap above the overhead door between pest control traps 17 and 16 leaves a pest entry path.</span><span class="status">Preston Tregaskis asked Blake Heward and William Lopez at 12:54 how to seal it; no answer yet.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap warning">P2</span></td><td class="raised-cell"><span class="author">Preston Tregaskis</span><br><span>12:54 MT</span></td></tr><tr><td class="pri-col pri-num">4</td><td class="issue-cell"><span class="title-line">Skittles wrapper found near IMS desk</span><span class="summary">Another candy wrapper turned up by the IMS desk, a repeat foreign material and GMP concern.</span><span class="status">No response or corrective action posted in the chat.</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Tyson Fausett</span><br><span>00:31 MT</span></td></tr></tbody>
+</table>
+
+  <h3 class="section-label">Resolved in the last 24 hours</h3>
+  
+<table class="actions entry-table">
+  <thead>
+    <tr>
+      <th class="pri-col">#</th>
+      <th>Issue</th>
+      <th>Category</th>
+      <th class="pri-cell">Priority</th>
+      <th>First raised</th>
+    </tr>
+  </thead>
+  <tbody><tr><td class="pri-col pri-num">1</td><td class="issue-cell"><span class="title-line">Brittle yellow tray on ML4</span><span class="summary">A yellow tray was brittle and breaking, a hard plastic foreign material risk near product.</span><span class="resolution">Cleared at 11:22 — &quot;Broken tray has been thrown away&quot; (Itzel Chavez).</span></td><td class="cat-cell"><i class="cat-icon" data-lucide="shield-check"></i>Quality</td><td class="pri-cell"><span class="cap neutral">P3</span></td><td class="raised-cell"><span class="author">Chad Stone</span><br><span>10:53 MT</span></td></tr></tbody>
+</table>
+
+  <div class="floor-notes"><div class="eyebrow">Floor notes</div><ul><li>Tyson Fausett asked teams to remind crews that the bags (now nearer the washroom) are for covering plugs and motors during cleaning, since the bags and tape switched places.</li></ul></div>
+
+  <div class="sheet-footer">
+    <span class="doc">Lindon 3 — Chocolate · Production briefing · 2026-12-30</span>
+    <span class="page-no">Page 4 of 4</span>
+  </div>
+</section>
+
+</div>
+<script>if (window.lucide) window.lucide.createIcons();</script>
+</body>
+</html>
